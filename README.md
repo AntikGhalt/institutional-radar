@@ -12,9 +12,9 @@ All times are **Europe/Rome** (local time, including daylight saving). The weekl
 
 ```mermaid
 flowchart TD
-  subgraph SUN["SUNDAY — collection, two independent reviews and delivery"]
+  subgraph SUN["WEEKEND — collection, two independent reviews and delivery"]
     direction TB
-    A["20:20 · GitHub Actions / Python<br/>Fetch 16 sources; extract dated candidates"] --> B[("collection.json<br/>Immutable snapshot + parser diagnostics")]
+    A["SAT 22:00 · GitHub Actions / Python<br/>SUN 10:20 · collection fallback<br/>Fetch 16 sources; extract dated candidates"] --> B[("collection.json<br/>Immutable snapshot + parser diagnostics")]
     B --> C["≈20:58 · Claude routine<br/>Official research + editorial selection<br/>Check previous edition and date changes"]
     C --> D["Same-repository data-only PR<br/>claude/ branch · review.json"]
     D --> E["GitHub Actions · on PR/update<br/>Trusted main validates JSON, dates, domains, hash<br/>Read-only: never merges"]
@@ -24,8 +24,9 @@ flowchart TD
     G -->|No / unavailable| I["No audit approval<br/>Validated Claude PR or reviewed main fallback"]
     B -. "Raw candidates if review missing" .-> J
     E -. "Valid data-only PR fallback" .-> J
-    H --> J["23:30 · GitHub Actions / Python<br/>Build once: compare editions, metrics, HTML, Excel, ICS"]
+    H --> J["On approved audit commit · immediate finalization<br/>SUN 23:30 · scheduled backup<br/>MON 07:15 · final recovery<br/>Build once: compare editions, metrics, HTML, Excel, ICS"]
     I --> J
+    F -. "Monday 05:45 recovery audit if still pending" .-> H
     J --> K{"Verified independent audit?"}
     K -->|Yes| L["Normal digest if stages healthy<br/>Audited confirmed calendar events"]
     K -->|No| M["Partial / critical digest as appropriate<br/>No verified ICS"]
@@ -49,14 +50,18 @@ flowchart TD
 
 | When | Executor | Result |
 | --- | --- | --- |
-| Sunday 20:20 | GitHub collection | Immutable candidate snapshot |
+| Saturday 22:00 | GitHub collection | Immutable candidate snapshot for the following Sunday |
+| Sunday 10:20 | GitHub collection fallback | Collect only if the current snapshot is missing |
 | Sunday ~20:58 | Claude routine | Reviewed data-only pull request |
 | On PR/update | GitHub validation and CI | Structural checks against trusted collection |
 | Sunday 22:00 | ChatGPT audit | Independent evidence check, validated data merge, exact-hash approval |
-| Sunday 23:30 | GitHub finalization | HTML digest + Excel + optional verified ICS; reservation and SMTP receipt |
+| On valid audit commit | GitHub finalization | Immediate verified digest; no wait for cron |
+| Sunday 23:30 | GitHub finalization backup | Prefer approved audit; defer if missing before Monday 07:15 |
+| Monday 05:45 | ChatGPT recovery audit | Only if the current edition is not approved or reserved/delivered |
+| Monday 07:15 | GitHub final recovery | Deliver once, partial/critical if stages remain missing |
 | Monday ~09:00 | ChatGPT watchdog / maintenance | Alert on missing delivery or actionable issue; separate maintenance PR if reproducible |
 
-External schedulers and GitHub jobs may start late. The finalizer handles missing stages without inventing approval; the Monday check covers even a finalizer that never started. Neither AI agent sends mail. Public research artifacts, not private email or personal calendars, are the handoff.
+External schedulers and GitHub jobs may start late or be skipped. Saturday collection targets the following Sunday; Sunday/Monday retries use the same ID. A valid audit commit can trigger delivery immediately, and scheduled finalization remains a fallback. The Sunday cron defers an unaudited digest until the Monday recovery window; Monday 07:15 can send a clearly labelled partial digest if necessary. Duplicate reservations are blocked, and the Monday watchdog covers even a finalizer that never started. Neither AI agent sends mail. Public research artifacts, not private email or personal calendars, are the handoff.
 
 ## Data collection and editorial policy
 

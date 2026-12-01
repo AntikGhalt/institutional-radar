@@ -10,7 +10,10 @@ on:
         description: Sunday run ID (YYYY-MM-DD)
         type: string
   schedule:
-    - cron: '20 20 * * 0'
+    # Saturday primary, Sunday catch-up; immutable snapshot makes retry harmless.
+    - cron: '0 22 * * 6'
+      timezone: Europe/Rome
+    - cron: '20 10 * * 0'
       timezone: Europe/Rome
 permissions:
   contents: write
@@ -24,6 +27,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'

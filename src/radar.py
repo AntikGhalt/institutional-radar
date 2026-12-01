@@ -1,7 +1,7 @@
 """CLI and orchestration; the data, rendering and delivery contracts live in dedicated modules."""
 import argparse, datetime as dt, os
 from pathlib import Path
-from src.common import ROOT,TZ,SOURCES,SOURCE_MAP,read,load,write,digest,run_date,scheduled_sunday,allowed,allowed_source
+from src.common import ROOT,TZ,SOURCES,SOURCE_MAP,read,load,write,digest,run_date,scheduled_sunday,scheduled_run_date,defer_delivery,allowed,allowed_source
 from src.validation import validate_collection,validate_review
 from src.collection import collect as _collect,collect_one
 from src.rendering import render as _render,event_uid,event_lines,ics_bytes
@@ -63,7 +63,9 @@ def prepare(date,persist=False):
     return raw,review,health,audit_ok
 
 def main():
-    p=argparse.ArgumentParser(); p.add_argument("command",choices=["collect","demo-review","finalize","hash","validate"]); p.add_argument("--date",type=dt.date.fromisoformat,default=(scheduled_sunday(dt.datetime.now(TZ).date()) if os.getenv("RADAR_SCHEDULED")=="true" else run_date())); p.add_argument("--demo",action="store_true"); p.add_argument("--send",action="store_true"); p.add_argument("--reserve",action="store_true"); p.add_argument("--test-email",action="store_true"); p.add_argument("--review-file",type=Path); a=p.parse_args()
+    p=argparse.ArgumentParser(); p.add_argument("command",choices=["collect","demo-review","finalize","hash","validate"]); p.add_argument("--date",type=dt.date.fromisoformat,default=None); p.add_argument("--demo",action="store_true"); p.add_argument("--send",action="store_true"); p.add_argument("--reserve",action="store_true"); p.add_argument("--test-email",action="store_true"); p.add_argument("--review-file",type=Path); p.add_argument("--require-audit",action="store_true"); p.add_argument("--prefer-audit",action="store_true"); a=p.parse_args()
+    if a.date is None:
+        a.date=scheduled_run_date(a.command,dt.datetime.now(TZ).date()) if os.getenv("RADAR_SCHEDULED")=="true" else run_date()
     if a.date.weekday()!=6: p.error("Run date must be a Sunday")
     directory=ROOT/"data"/str(a.date)
     if a.command=="collect":
@@ -89,7 +91,12 @@ def main():
         send(raw,None,ROOT/"output"/str(a.date),""); return
     if a.reserve and (directory/"delivery.json").exists() and load(directory/"delivery.json").get("status")=="sent":
         print("Already delivered; no duplicate email."); return
-    raw,review,health,audited=prepare(a.date,persist=not a.test_email and (a.reserve or os.getenv("RADAR_SCHEDULED")=="true"))
+    raw,review,health,audited=prepare(a.date,persist=False)
+    if a.reserve and defer_delivery(dt.datetime.now(TZ),a.date,audited,a.require_audit,a.prefer_audit):
+        print("Delivery deferred: independent audit not yet available; scheduled recovery remains eligible.")
+        raise SystemExit(75)
+    if health is not None and not a.test_email and (a.reserve or os.getenv("RADAR_SCHEDULED")=="true") and not (directory/"delivery.json").exists():
+        write(directory/"health.json",health)
     out,title=render(raw,review,health,audited,publish_links=a.reserve); print(out)
     if a.test_email: send_test(raw,review,out,title)
     if a.reserve: send(raw,review,out,title,reserve_only=True)

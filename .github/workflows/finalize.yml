@@ -13,8 +13,14 @@ on:
         description: Send a labelled test using an existing reviewed week
         type: boolean
         default: false
+  push:
+    branches: [main]
+    paths:
+      - 'data/**/audit.json'
   schedule:
     - cron: '30 23 * * 0'
+      timezone: Europe/Rome
+    - cron: '15 7 * * 1'
       timezone: Europe/Rome
 permissions:
   contents: write
@@ -29,7 +35,7 @@ jobs:
     timeout-minutes: 15
     env:
       GH_TOKEN: ${{ github.token }}
-      RADAR_SCHEDULED: ${{ github.event_name == 'schedule' }}
+      RADAR_SCHEDULED: ${{ github.event_name != 'workflow_dispatch' }}
       RUN_DATE: ${{ inputs.date }}
     steps:
       - name: Validate manual mode
@@ -37,19 +43,42 @@ jobs:
         run: exit 1
       - uses: actions/checkout@v4
         id: checkout
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: python -m pip install -r requirements.txt
+      - name: Resolve edition once
+        id: edition
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [[ -n "$RUN_DATE" ]]; then
+            echo "RUN_DATE=$RUN_DATE" >> "$GITHUB_ENV"
+          elif [[ "$EVENT" == workflow_dispatch ]]; then
+            echo "RUN_DATE=$(python -c 'from src.common import run_date; print(run_date())')" >> "$GITHUB_ENV"
+          else
+            # Do not deliver a historical audit outside the edition window.
+            if ! date=$(python -c 'from src.common import scheduled_run_date,TZ; import datetime as d; print(scheduled_run_date("finalize",d.datetime.now(TZ).date()))'); then
+              echo "skip=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            echo "RUN_DATE=$date" >> "$GITHUB_ENV"
+          fi
+          echo "skip=false" >> "$GITHUB_OUTPUT"
       - name: Build preview only
-        if: inputs.test_email != true && !(vars.ENABLE_EMAIL == 'true' && (github.event_name == 'schedule' || inputs.send == true))
+        if: steps.edition.outputs.skip == 'false' && inputs.test_email != true && !(vars.ENABLE_EMAIL == 'true' && (github.event_name != 'workflow_dispatch' || inputs.send == true))
         run: |
           args=()
           if [[ -n "$RUN_DATE" ]]; then args+=(--date "$RUN_DATE"); fi
           python -m src.radar finalize "${args[@]}"
       - name: Build and reserve production digest
-        if: vars.ENABLE_EMAIL == 'true' && (github.event_name == 'schedule' || inputs.send == true)
+        id: reserve
+        if: steps.edition.outputs.skip == 'false' && vars.ENABLE_EMAIL == 'true' && (github.event_name != 'workflow_dispatch' || inputs.send == true)
         env:
+          EVENT: ${{ github.event_name }}
+          CRON: ${{ github.event.schedule }}
           ENABLE_EMAIL: ${{ vars.ENABLE_EMAIL }}
           RADAR_DELIVERY_TOKEN: ${{ github.run_id }}-${{ github.run_attempt }}
           SMTP_USER: ${{ secrets.SMTP_USER }}
@@ -58,7 +87,17 @@ jobs:
         run: |
           args=()
           if [[ -n "$RUN_DATE" ]]; then args+=(--date "$RUN_DATE"); fi
-          python -m src.radar finalize "${args[@]}" --reserve
+          if [[ "$EVENT" == push ]]; then args+=(--require-audit); fi
+          if [[ "$EVENT" == schedule && "$CRON" == '30 23 * * 0' ]]; then args+=(--prefer-audit); fi
+          rc=0
+          python -m src.radar finalize "${args[@]}" --reserve || rc=$?
+          if [[ "$rc" == 75 ]]; then
+            echo "deferred=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          elif [[ "$rc" != 0 ]]; then
+            exit "$rc"
+          fi
+          echo "deferred=false" >> "$GITHUB_OUTPUT"
           git config user.name 'institutional-radar[bot]'
           git config user.email 'institutional-radar[bot]@users.noreply.github.com'
           git add data/
@@ -67,7 +106,7 @@ jobs:
             git push
           fi
       - name: Deliver reserved digest
-        if: vars.ENABLE_EMAIL == 'true' && (github.event_name == 'schedule' || inputs.send == true)
+        if: steps.reserve.outputs.deferred == 'false' && vars.ENABLE_EMAIL == 'true' && (github.event_name != 'workflow_dispatch' || inputs.send == true)
         env:
           ENABLE_EMAIL: ${{ vars.ENABLE_EMAIL }}
           RADAR_DELIVERY_TOKEN: ${{ github.run_id }}-${{ github.run_attempt }}
@@ -81,7 +120,7 @@ jobs:
           if [[ -n "$RUN_DATE" ]]; then args+=(--date "$RUN_DATE"); fi
           python -m src.radar finalize "${args[@]}" --send
       - name: Send labelled test (no production state)
-        if: github.event_name == 'workflow_dispatch' && inputs.test_email == true && vars.ENABLE_EMAIL == 'true'
+        if: steps.edition.outputs.skip == 'false' && github.event_name == 'workflow_dispatch' && inputs.test_email == true && vars.ENABLE_EMAIL == 'true'
         env:
           ENABLE_EMAIL: ${{ vars.ENABLE_EMAIL }}
           SMTP_HOST: ${{ vars.SMTP_HOST }}

@@ -31,3 +31,18 @@ def repository():
     return os.getenv("RADAR_REPOSITORY") or os.getenv("GITHUB_REPOSITORY") or "AntikGhalt/institutional-radar"
 def scheduled_sunday(today):
     return today-dt.timedelta(days=(today.weekday()+1)%7)
+
+
+def scheduled_run_date(command,today):
+    """Saturday collection targets tomorrow; Sunday/Monday share one edition."""
+    if command=="collect" and today.weekday()==5:
+        return today+dt.timedelta(days=1)
+    if today.weekday() in (6,0):
+        return scheduled_sunday(today)
+    raise ValueError("Scheduled run outside weekend edition window")
+
+def defer_delivery(now,date,audited,require_audit=False,prefer_audit=False):
+    if audited: return False
+    if require_audit: return True
+    deadline=dt.datetime.combine(date+dt.timedelta(days=1),dt.time(7,15),tzinfo=TZ)
+    return prefer_audit and now<deadline
