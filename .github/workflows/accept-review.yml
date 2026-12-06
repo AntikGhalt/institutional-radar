@@ -6,19 +6,23 @@ on:
   workflow_dispatch:
     inputs:
       pr_number:
-        description: Review pull request number
-        required: true
-        type: number
+        description: Review pull request number (optional; otherwise discover open review PRs)
+        required: false
+        type: string
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/accept-review.yml'
+      - 'src/accept_review.py'
 permissions:
   contents: read
   pull-requests: read
 jobs:
   validate:
-    if: github.event_name == 'workflow_dispatch' && github.ref_name == 'main' || (github.event_name == 'pull_request_target' && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.user.login == github.repository_owner && startsWith(github.event.pull_request.head.ref, 'claude/'))
+    if: ${{ github.event_name != 'pull_request_target' || (github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.user.login == github.repository_owner && startsWith(github.event.pull_request.head.ref, 'claude/')) }}
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
-      # Never execute the pull request branch.
       - uses: actions/checkout@v4
         with:
           ref: main
@@ -26,8 +30,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Validate data-only review
+      - name: Validate data-only review on trusted main
         env:
           GH_TOKEN: ${{ github.token }}
           PR_NUMBER: ${{ github.event.pull_request.number || inputs.pr_number }}
-        run: python -m src.accept_review
+        run: |
+          if [[ -n "$PR_NUMBER" ]]; then
+            python -m src.accept_review
+          else
+            python -m src.validate_pending
+          fi
