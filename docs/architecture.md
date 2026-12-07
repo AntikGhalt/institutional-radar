@@ -8,3 +8,5 @@ Saturday 22:00 collects the following Sunday; Sunday 10:20 retries a missing col
 The finalizer uses trusted code only, renders once, publishes individual calendar files and persists a reservation before SMTP. An existing sent receipt makes retries no-ops; reserved/attempting or ambiguous receipts require manual inspection. Preview/test modes cannot alter production receipts. SMTP acceptance is not proof of inbox receipt.
 
 Metrics measure exact normalized institution/date/title differences, not causal credit or correctness. Python candidates, Claude selections and independently integrated differences are distinguished. A date change may count as addition/removal. Calendar imports do not guarantee changes/deletions in clients. Excel keeps only the two narrow numbering columns and header frozen.
+
+The read-only real-digest preview uses the latest delivered live edition to check generated HTML, calendar links, MIME attachment names and compact Excel freeze panes. It does not publish ICS URLs or alter production data. The finalizer's push trigger accepts only the current edition's handoff or a validated current recovery request; code-only pushes cannot send mail.

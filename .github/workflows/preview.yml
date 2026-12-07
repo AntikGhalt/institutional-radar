@@ -1,0 +1,39 @@
+name: Preview real digest (no email)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'src/preview_check.py'
+      - 'src/rendering.py'
+      - 'src/spreadsheet.py'
+      - 'src/findings.py'
+      - 'src/digest.py'
+      - 'src/delivery.py'
+      - '.github/workflows/preview.yml'
+permissions:
+  contents: read
+  pull-requests: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: Render delivered edition without SMTP
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -m src.preview_check
+      - uses: actions/upload-artifact@v4
+        with:
+          name: real-digest-preview
+          path: output/
+          if-no-files-found: warn
+          retention-days: 14

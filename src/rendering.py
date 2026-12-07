@@ -33,6 +33,7 @@ def render(root,raw,review,health=None,audited=False,publish_links=True):
     findings=(health or {}).get("findings",{})
     verified_keys={tuple(k) for k in findings.get("verified_keys",[])}
     blocked={tuple(k) for k in findings.get("blocked_keys",[])}
+    blocked.update(key({"institution":c["institution"],"date":c["previous_date"],"title":c["title"]}) for c in (review or {}).get("changes",[]))
     blocked.update(key(e) for s in raw.get("sources",[]) for e in s.get("cancelled_candidates",[]) if all(k in e for k in ("institution","date","title")))
     def verified(e): return (audited or key(e) in verified_keys) and e["certainty"]=="confirmed" and novelty.get(key(e))!="date_changed_unverified" and key(e) not in blocked
     baseline,novelty,uids,notices=compare(root/"data",raw["run_date"],events,review,audited or findings.get("agreed_changes",False)) if raw["mode"]=="live" else (None,{},{},[])
@@ -55,7 +56,7 @@ def render(root,raw,review,health=None,audited=False,publish_links=True):
     rows=full_rows(raw,review,audited,lambda url,name: name in SOURCE_MAP and allowed_source(url,SOURCE_MAP[name],legacy_demo=raw["mode"]=="demo"),individual,numbering,novelty,notices,verified_keys=verified_keys,blocked_keys=blocked)
     title=f"Radar istituzionale | {start:%d/%m/%Y} – {start+dt.timedelta(days=29):%d/%m/%Y}"
     warning="DEMO — nessun evento reale." if raw["mode"]=="demo" else ("Nessuna selezione editoriale disponibile. Il calendario allegato contiene soltanto i candidati recuperati." if review is None else "Selezione verificata dall’audit indipendente, nei limiti indicati." if audited else "Selezione disponibile, ma audit indipendente assente: date non ricontrollate dal secondo agente.")
-    if findings: warning="Risultati indipendenti integrati ("+findings["status"]+"). Le date ricontrollate da entrambi sono distinte dalle date di una sola revisione. Limiti: "+findings["limitations"]
+    if findings: warning="Risultati indipendenti integrati ("+("completi per le verifiche prioritarie" if findings["status"]=="complete" else "parziali")+"). Le date ricontrollate da entrambi sono distinte dalle date di una sola revisione. Limiti: "+findings["limitations"]
     if health and health["critical"]: title="[CRITICO] "+title
     elif health and health["degraded"]: title="[PARZIALE] "+title
     h=[f'<!doctype html><html lang="it"><meta charset="utf-8"><body style="font-family:Arial,sans-serif;max-width:780px;margin:auto"><h1>{esc(title)}</h1><p><strong>{esc(warning)}</strong></p>']

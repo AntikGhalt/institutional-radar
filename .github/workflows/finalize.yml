@@ -19,8 +19,6 @@ on:
       - 'data/**/audit.json'
       - 'data/**/audit-findings.json'
       - 'data/**/recovery-request.json'
-      # A trusted main-branch delivery repair can also recover the current edition.
-      - '.github/workflows/finalize.yml'
   schedule:
     - cron: '30 23 * * 0'
       timezone: Europe/Rome
@@ -51,6 +49,7 @@ jobs:
         id: checkout
         with:
           ref: main
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -59,6 +58,8 @@ jobs:
         id: edition
         env:
           EVENT: ${{ github.event_name }}
+          BEFORE: ${{ github.event.before }}
+          TRIGGER_SHA: ${{ github.sha }}
         run: |
           if [[ -n "$RUN_DATE" ]]; then
             echo "RUN_DATE=$RUN_DATE" >> "$GITHUB_ENV"
@@ -69,6 +70,15 @@ jobs:
             if ! date=$(python -c 'from src.common import scheduled_run_date,TZ; import datetime as d; print(scheduled_run_date("finalize",d.datetime.now(TZ).date()))'); then
               echo "skip=true" >> "$GITHUB_OUTPUT"
               exit 0
+            fi
+            if [[ "$EVENT" == push ]]; then
+              changed=$(git diff --name-only "$BEFORE" "$TRIGGER_SHA")
+              if grep -Fxq "data/$date/recovery-request.json" <<< "$changed"; then
+                python -m src.recovery "$date"
+              elif ! grep -Fxq "data/$date/audit-findings.json" <<< "$changed" && ! grep -Fxq "data/$date/audit.json" <<< "$changed"; then
+                echo "skip=true" >> "$GITHUB_OUTPUT"
+                exit 0
+              fi
             fi
             echo "RUN_DATE=$date" >> "$GITHUB_ENV"
           fi
