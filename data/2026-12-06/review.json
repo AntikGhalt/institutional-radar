@@ -1,0 +1,341 @@
+{
+ "schema": 1,
+ "mode": "live",
+ "run_date": "2026-12-06",
+ "collection_sha256": "edad658f389471b81a282b3609270baab68f21e9316d8b40892290af8145d6a9",
+ "coverage": [
+  {
+   "institution": "ISTAT",
+   "status": "checked",
+   "note": "PDF ufficiale «Calendario dei comunicati stampa 2026» (agg. 10/11/2026) scaricato e confrontato con i feed iCal della raccolta: date di dicembre coincidenti. Nessun comunicato del 2027 calendarizzato (calendario 2027 non ancora pubblicato), quindi nessuna data per 1–5 gennaio. Escluse dall'email produzione industriale, prezzi alla produzione, costruzioni, commercio estero, Noi Italia e fragilità comunale (già nella raccolta grezza)."
+  },
+  {
+   "institution": "Eurostat",
+   "status": "checked",
+   "note": "Feed iCal ufficiale scaricato e filtrato per 07/12/2026–05/01/2027: rilasci su lavoro, prezzi, PIL e povertà coerenti con la raccolta. Disoccupazione mensile di novembre e stima flash HICP di dicembre non cadono nell'orizzonte. Escluse dall'email serie di settore, turismo, trasporti, energia e services turnover/production a livello UE (calendar_only nella raccolta)."
+  },
+  {
+   "institution": "INPS",
+   "status": "checked",
+   "note": "Calendario Osservatori statistici (agg. 17/11/2026) consultato direttamente: aggiunto l'Osservatorio Imprese del 14/12, non estratto dalla raccolta automatica (formato «Lunedì - 14 Dicembre»). Mese di gennaio 2027 non ancora calendarizzato. Lavoratori pubblici/enti pubblici (11/12), AUU (16/12) e prestazioni famiglia (23/12) lasciati alla raccolta grezza."
+  },
+  {
+   "institution": "MLPS",
+   "status": "partial",
+   "note": "Calendario SISCO 2026 conferma la Nota CO III trimestre al 07/12/2026; calendario SISCO 2027 non ancora pubblicato (HTTP 404 nella raccolta). Nessun altro rapporto ministeriale con data futura individuato."
+  },
+  {
+   "institution": "INAPP",
+   "status": "partial",
+   "note": "Pagine eventi in HTTP 403 alla verifica diretta (nessun aggiramento). Date tratte dall'elenco eventi ufficiale acquisito dalla raccolta del 06/12/2026: Gender Policy Report 15/12, servizi sociali e CPI 10/12, formazione continua 09/12, IA 14/12. Esclusa la visita della delegazione coreana (09/12), non di rilievo economico."
+  },
+  {
+   "institution": "Unioncamere",
+   "status": "partial",
+   "note": "Notizie Excelsior consultate: ultimo bollettino pubblicato quello di novembre. Il bollettino di dicembre non ha data annunciata; nessuna data inserita."
+  },
+  {
+   "institution": "INAIL",
+   "status": "checked",
+   "note": "Calendario open data consultato: solo periodicità indicative (dati semestrali «Luglio / Dicembre», mensili «entro il mese successivo»). Nessuna data puntuale nell'orizzonte."
+  },
+  {
+   "institution": "ILO",
+   "status": "unavailable",
+   "note": "Calendario ILOSTAT in errore HTTP nella raccolta; nessuna data verificabile su fonte primaria nell'orizzonte (eventuale WESO Trends atteso solo a gennaio inoltrato)."
+  },
+  {
+   "institution": "Banca d’Italia",
+   "status": "checked",
+   "note": "Agenda ufficiale con filtri mensili acquisita dalla raccolta (dicembre 2026–gennaio 2027). Inserita «L'economia italiana in breve» (10/12); escluse statistiche monetarie, finanza pubblica, bilancia dei pagamenti, turismo internazionale e convegni."
+  },
+  {
+   "institution": "MEF",
+   "status": "partial",
+   "note": "Calendario pubblicazioni del Dipartimento Finanze consultato: elenco filtrabile solo tramite interfaccia dinamica, senza nuove voci pertinenti al lavoro identificabili per l'orizzonte. Nessun evento inserito."
+  },
+  {
+   "institution": "OECD",
+   "status": "unavailable",
+   "note": "Calendario OCSE e pagine dei rilasci in HTTP 403 (anche via fetch). L'aggiornamento dei tassi di disoccupazione armonizzati di dicembre (indicato provvisoriamente al 10/12 nel digest precedente) non è stato riconfermato da fonte primaria: escluso, senza implicare cancellazione."
+  },
+  {
+   "institution": "World Bank",
+   "status": "partial",
+   "note": "Elenco eventi generato via JavaScript, nessun candidato estraibile; nessun evento pertinente al lavoro italiano individuato con ricerche (Global Economic Prospects atteso oltre l'orizzonte)."
+  },
+  {
+   "institution": "CNEL",
+   "status": "partial",
+   "note": "Pagina eventi consultata senza appuntamenti futuri estraibili. La presentazione del rapporto sull'attrattività dell'Italia per i giovani (indicata come provvisoria al 09/12 nel digest precedente) non è stata riconfermata da fonti ufficiali: esclusa, senza implicare cancellazione."
+  },
+  {
+   "institution": "ADAPT",
+   "status": "checked",
+   "note": "Pagina eventi bollettinoadapt.it consultata: «Nessun evento in programma»."
+  },
+  {
+   "institution": "Fondazione Studi CdL",
+   "status": "partial",
+   "note": "Home consultata: nessuna pubblicazione o evento della Fondazione Studi con data nell'orizzonte."
+  },
+  {
+   "institution": "DG EMPL",
+   "status": "partial",
+   "note": "Nessun candidato dalla raccolta. Il lancio della Coalition Against Poverty (indicato come provvisorio all'08/12 nel digest precedente) non è stato riconfermato: le fonti indicizzate parlano di un lancio previsto in autunno, senza data ufficiale. Escluso, senza implicare cancellazione."
+  }
+ ],
+ "events": [
+  {
+   "institution": "Eurostat",
+   "title": "GDP main aggregates and employment",
+   "date": "2026-12-07",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+   "relevance": "high",
+   "certainty": "confirmed",
+   "why": "Stima completa di PIL e occupazione dell'area euro/UE per il III trimestre 2026: quadro macro e dinamica dell'input di lavoro.",
+   "evidence": "Feed iCal ufficiale del release calendar Eurostat (eventsIcal), consultato il 06/12/2026: 07/12/2026."
+  },
+  {
+   "institution": "MLPS",
+   "title": "Nota sulle Comunicazioni Obbligatorie III trimestre 2026",
+   "date": "2026-12-07",
+   "url": "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/calendario-diffusione-dati-sisco-2026",
+   "relevance": "high",
+   "certainty": "confirmed",
+   "why": "Flussi amministrativi di attivazioni e cessazioni dei rapporti di lavoro (SISCO) nel III trimestre 2026.",
+   "evidence": "Calendario di diffusione dati SISCO 2026 del Ministero del Lavoro: «Nota sulle Comunicazioni Obbligatorie III trimestre 2026 – 7 dicembre 2026»."
+  },
+  {
+   "institution": "Eurostat",
+   "title": "Labour productivity",
+   "date": "2026-12-08",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+   "relevance": "high",
+   "certainty": "confirmed",
+   "why": "Produttività del lavoro trimestrale nell'UE: confronto internazionale utile per la lettura di salari e costo del lavoro.",
+   "evidence": "Feed iCal ufficiale del release calendar Eurostat (eventsIcal), consultato il 06/12/2026: 08/12/2026."
+  },
+  {
+   "institution": "Eurostat",
+   "title": "Research and development (R&D) - expenditure preliminary",
+   "date": "2026-12-08",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+   "relevance": "medium",
+   "certainty": "confirmed",
+   "why": "Spesa in R&S preliminare 2025 nell'UE: indicatore strutturale di innovazione con confronto per Paese.",
+   "evidence": "Feed iCal ufficiale del release calendar Eurostat (eventsIcal), consultato il 06/12/2026: 08/12/2026."
+  },
+  {
+   "institution": "Eurostat",
+   "title": "Subjective poverty",
+   "date": "2026-12-08",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+   "relevance": "medium",
+   "certainty": "confirmed",
+   "why": "Povertà soggettiva (difficoltà ad arrivare a fine mese) nei Paesi UE: complemento alle misure di povertà e condizioni di vita.",
+   "evidence": "Feed iCal ufficiale del release calendar Eurostat (eventsIcal), consultato il 06/12/2026: 08/12/2026."
+  },
+  {
+   "institution": "INAPP",
+   "title": "Workshop sulle azioni di formazione continua",
+   "date": "2026-12-09",
+   "url": "https://www.inapp.gov.it/eventi/workshop-sulle-azioni-di-formazione-continua",
+   "relevance": "calendar_only",
+   "certainty": "confirmed",
+   "why": "Workshop online INAPP sulla formazione continua: riferimento di calendario.",
+   "evidence": "Elenco eventi ufficiale inapp.gov.it acquisito dalla raccolta del 06/12/2026: «09 Dic 2026 … 10:00 - 12:30 Online»."
+  },
+  {
+   "institution": "Banca d’Italia",
+   "title": "L'economia italiana in breve",
+   "date": "2026-12-10",
+   "url": "https://www.bancaditalia.it/media/agenda/index.html",
+   "relevance": "medium",
+   "certainty": "confirmed",
+   "why": "Sintesi mensile della congiuntura italiana, incluso mercato del lavoro e prezzi.",
+   "evidence": "Agenda ufficiale Banca d'Italia, dicembre 2026: 10/12/2026."
+  },
+  {
+   "institution": "INAPP",
+   "title": "Dalle politiche alle esperienze territoriali. Processi innovativi nei servizi sociali e nei centri per l’impiego",
+   "date": "2026-12-10",
+   "url": "https://www.inapp.gov.it/eventi/dalle-politiche-alle-esperienze-territoriali-processi-innovativi-nei-servizi-sociali-e-nei-centri-per-limpiego",
+   "relevance": "medium",
+   "certainty": "confirmed",
+   "why": "Evento INAPP su politiche attive, centri per l'impiego e servizi sociali: evidenza sull'attuazione delle politiche del lavoro.",
+   "evidence": "Elenco eventi ufficiale inapp.gov.it acquisito dalla raccolta del 06/12/2026: «10 Dic 2026 … Auditorium Inapp - Roma 09:15». Pagine dirette in HTTP 403 alla verifica manuale."
+  },
+  {
+   "institution": "INPS",
+   "title": "Osservatorio sugli stranieri – 2016 - 2025",
+   "date": "2026-12-10",
+   "url": "https://www.inps.it/it/it/dati-e-bilanci/osservatori-statistici-e-altre-statistiche/calendario-osservatori-statistici.html",
+   "relevance": "medium",
+   "certainty": "confirmed",
+   "why": "Lavoratori e pensionati stranieri: composizione dell'occupazione e retribuzioni per cittadinanza fino al 2025.",
+   "evidence": "Calendario degli aggiornamenti 2026 degli Osservatori statistici INPS (agg. 17/11/2026), sezione dicembre: «Osservatorio sugli stranieri 2016 - 2025 – Giovedì 10»."
+  },
+  {
+   "institution": "Eurostat",
+   "title": "EU labour market",
+   "date": "2026-12-11",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+   "relevance": "high",
+   "certainty": "confirmed",
+   "why": "Indicatori trimestrali LFS dell'UE (occupazione, slack) per il III trimestre 2026: confronto europeo per l'Italia.",
+   "evidence": "Feed iCal ufficiale del release calendar Eurostat (eventsIcal), consultato il 06/12/2026: 11/12/2026."
+  },
+  {
+   "institution": "Eurostat",
+   "title": "Labour market flow statistics in the EU",
+   "date": "2026-12-11",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+   "relevance": "high",
+   "certainty": "confirmed",
+   "why": "Transizioni trimestrali tra occupazione, disoccupazione e inattività nell'UE.",
+   "evidence": "Feed iCal ufficiale del release calendar Eurostat (eventsIcal), consultato il 06/12/2026: 11/12/2026."
+  },
+  {
+   "institution": "ISTAT",
+   "title": "Il mercato del lavoro | III Trimestre 2026",
+   "date": "2026-12-11",
+   "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+   "relevance": "high",
+   "certainty": "confirmed",
+   "why": "Nota trimestrale congiunta su occupazione, ore, costo del lavoro, posti vacanti e flussi nel III trimestre 2026.",
+   "evidence": "PDF ufficiale «Calendario dei comunicati stampa 2026» (agg. 10/11/2026) e feed iCal ISTAT: venerdì 11/12/2026 ore 11."
+  },
+  {
+   "institution": "INAPP",
+   "title": "IA e ambienti informativi strutturati",
+   "date": "2026-12-14",
+   "url": "https://www.inapp.gov.it/eventi/ia-e-ambienti-informativi-strutturati-la-valorizzazione-della-conoscenza-pubblica-e-il-supporto-allintelligenza-collettiva",
+   "relevance": "calendar_only",
+   "certainty": "confirmed",
+   "why": "Evento INAPP su intelligenza artificiale e conoscenza pubblica: riferimento di calendario.",
+   "evidence": "Elenco eventi ufficiale inapp.gov.it acquisito dalla raccolta del 06/12/2026: «14 Dic 2026 … Auditorium Inapp - Roma 10:00 - 12:00»."
+  },
+  {
+   "institution": "INPS",
+   "title": "Osservatorio Imprese – 2015 - 2025",
+   "date": "2026-12-14",
+   "url": "https://www.inps.it/it/it/dati-e-bilanci/osservatori-statistici-e-altre-statistiche/calendario-osservatori-statistici.html",
+   "relevance": "medium",
+   "certainty": "confirmed",
+   "why": "Struttura delle imprese con dipendenti e relativa occupazione per settore e dimensione, fino al 2025.",
+   "evidence": "Calendario degli aggiornamenti 2026 degli Osservatori statistici INPS (agg. 17/11/2026), sezione dicembre: «Imprese 2015 - 2025 – Lunedì 14 Dicembre». Voce non estratta dalla raccolta automatica."
+  },
+  {
+   "institution": "INAPP",
+   "title": "Gender Policy Report 2026",
+   "date": "2026-12-15",
+   "url": "https://www.inapp.gov.it/eventi/gender-policy-report-2026",
+   "relevance": "high",
+   "certainty": "confirmed",
+   "why": "Rapporto annuale INAPP sui divari di genere nel mercato del lavoro e sulle politiche di conciliazione.",
+   "evidence": "Elenco eventi ufficiale inapp.gov.it acquisito dalla raccolta del 06/12/2026: «15 Dic 2026 Gender Policy Report 2026 Auditorium Inapp - Roma 10:00 - 13:00». Data di presentazione."
+  },
+  {
+   "institution": "INPS",
+   "title": "Osservatorio Lavoratori dipendenti e indipendenti – 2014 - 2025",
+   "date": "2026-12-15",
+   "url": "https://www.inps.it/it/it/dati-e-bilanci/osservatori-statistici-e-altre-statistiche/calendario-osservatori-statistici.html",
+   "relevance": "high",
+   "certainty": "confirmed",
+   "why": "Quadro annuale 2025 di lavoratori dipendenti e indipendenti, con giornate e retribuzioni medie.",
+   "evidence": "Calendario degli aggiornamenti 2026 degli Osservatori statistici INPS (agg. 17/11/2026), sezione dicembre: «Martedì 15»."
+  },
+  {
+   "institution": "Eurostat",
+   "title": "Job vacancy",
+   "date": "2026-12-16",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+   "relevance": "high",
+   "certainty": "confirmed",
+   "why": "Tasso di posti vacanti UE nel III trimestre 2026: indicatore di tensione del mercato del lavoro.",
+   "evidence": "Feed iCal ufficiale del release calendar Eurostat (eventsIcal), consultato il 06/12/2026: 16/12/2026."
+  },
+  {
+   "institution": "ISTAT",
+   "title": "Prezzi al consumo | Novembre 2026",
+   "date": "2026-12-16",
+   "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+   "relevance": "high",
+   "certainty": "confirmed",
+   "why": "Dati definitivi sull'inflazione italiana di novembre 2026: riferimento per salari reali e potere d'acquisto.",
+   "evidence": "PDF ufficiale «Calendario dei comunicati stampa 2026» (agg. 10/11/2026) e feed iCal ISTAT: mercoledì 16/12/2026 ore 10."
+  },
+  {
+   "institution": "Eurostat",
+   "title": "Inflation (HICP)",
+   "date": "2026-12-17",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+   "relevance": "high",
+   "certainty": "confirmed",
+   "why": "Inflazione armonizzata definitiva di novembre 2026 per area euro e UE.",
+   "evidence": "Feed iCal ufficiale del release calendar Eurostat (eventsIcal), consultato il 06/12/2026: 17/12/2026."
+  },
+  {
+   "institution": "Eurostat",
+   "title": "Labour cost index",
+   "date": "2026-12-17",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+   "relevance": "high",
+   "certainty": "confirmed",
+   "why": "Indice del costo del lavoro UE per il III trimestre 2026, con componente salariale.",
+   "evidence": "Feed iCal ufficiale del release calendar Eurostat (eventsIcal), consultato il 06/12/2026: 17/12/2026."
+  },
+  {
+   "institution": "ISTAT",
+   "title": "Popolazione residente e dinamica demografica | Anno 2025",
+   "date": "2026-12-17",
+   "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+   "relevance": "high",
+   "certainty": "confirmed",
+   "why": "Bilancio demografico 2025 della popolazione residente: dinamica naturale, migratoria e struttura per età.",
+   "evidence": "PDF ufficiale «Calendario dei comunicati stampa 2026» (agg. 10/11/2026) e feed iCal ISTAT: giovedì 17/12/2026 ore 10."
+  },
+  {
+   "institution": "Eurostat",
+   "title": "Job vacancy and unemployment rates - Beveridge curve",
+   "date": "2026-12-18",
+   "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+   "relevance": "medium",
+   "certainty": "confirmed",
+   "why": "Curva di Beveridge UE aggiornata al III trimestre 2026: efficienza del matching tra posti vacanti e disoccupazione.",
+   "evidence": "Feed iCal ufficiale del release calendar Eurostat (eventsIcal), consultato il 06/12/2026: 18/12/2026."
+  },
+  {
+   "institution": "ISTAT",
+   "title": "Fatturato dell’industria e dei servizi | Ottobre 2026",
+   "date": "2026-12-18",
+   "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+   "relevance": "medium",
+   "certainty": "confirmed",
+   "why": "Fatturato congiunto di industria e servizi in Italia a ottobre 2026: indicatore della domanda nei servizi di mercato.",
+   "evidence": "PDF ufficiale «Calendario dei comunicati stampa 2026» (agg. 10/11/2026) e feed iCal ISTAT: venerdì 18/12/2026 ore 10."
+  },
+  {
+   "institution": "INPS",
+   "title": "Osservatorio sul mercato del lavoro - Assunzioni, trasformazioni e cessazioni di rapporti di lavoro - Dati cartacei – 2025 – Settembre 2026",
+   "date": "2026-12-22",
+   "url": "https://www.inps.it/it/it/dati-e-bilanci/osservatori-statistici-e-altre-statistiche/calendario-osservatori-statistici.html",
+   "relevance": "high",
+   "certainty": "confirmed",
+   "why": "Flussi di assunzioni, trasformazioni e cessazioni nel settore privato fino a settembre 2026, per tipologia contrattuale.",
+   "evidence": "Calendario degli aggiornamenti 2026 degli Osservatori statistici INPS (agg. 17/11/2026), sezione dicembre: «Martedì 22» (pubblicati lo stesso giorno anche i dati navigabili)."
+  },
+  {
+   "institution": "ISTAT",
+   "title": "Fiducia dei consumatori e delle imprese | Dicembre 2026",
+   "date": "2026-12-30",
+   "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+   "relevance": "high",
+   "certainty": "confirmed",
+   "why": "Clima di fiducia di famiglie e imprese a dicembre 2026, incluse aspettative sull'occupazione.",
+   "evidence": "PDF ufficiale «Calendario dei comunicati stampa 2026» (agg. 10/11/2026) e feed iCal ISTAT: mercoledì 30/12/2026 ore 10."
+  }
+ ],
+ "changes": []
+}
