@@ -24,7 +24,7 @@ flowchart TD
     G -->|No / unavailable| I["No audit approval<br/>Validated Claude PR or reviewed main fallback"]
     B -. "Raw candidates if review missing" .-> J
     E -. "Valid data-only PR fallback" .-> J
-    H --> J["On approved audit commit · immediate finalization<br/>SUN 23:30 · scheduled backup<br/>MON 07:15 · final recovery<br/>Build once: compare editions, metrics, HTML, Excel, ICS"]
+    H --> J["On approved audit commit · immediate finalization<br/>SUN 23:30 · delivery deadline<br/>MON 07:15 / 10:25 · recovery<br/>Build once: compare editions, metrics, HTML, Excel, ICS"]
     I --> J
     F -. "Monday 05:45 recovery audit if still pending" .-> H
     J --> K{"Verified independent audit?"}
@@ -56,12 +56,12 @@ flowchart TD
 | On PR/update | GitHub validation and CI | Structural checks against trusted collection |
 | Sunday 22:00 | ChatGPT audit | Independent evidence check, validated data merge, exact-hash approval |
 | On valid audit commit | GitHub finalization | Immediate verified digest; no wait for cron |
-| Sunday 23:30 | GitHub finalization backup | Prefer approved audit; defer if missing before Monday 07:15 |
+| Sunday 23:30 | GitHub finalization deadline | Deliver even if independent audit is missing; clearly label partial output |
 | Monday 05:45 | ChatGPT recovery audit | Only if the current edition is not approved or reserved/delivered |
-| Monday 07:15 | GitHub final recovery | Deliver once, partial/critical if stages remain missing |
+| Monday 07:15 and 10:25 | GitHub recovery | Retry only an unreserved, undelivered edition; partial/critical if stages remain missing |
 | Monday ~09:00 | ChatGPT watchdog / maintenance | Alert on missing delivery or actionable issue; separate maintenance PR if reproducible |
 
-External schedulers and GitHub jobs may start late or be skipped. Saturday collection targets the following Sunday; Sunday/Monday retries use the same ID. A valid audit commit can trigger delivery immediately, and scheduled finalization remains a fallback. The Sunday cron defers an unaudited digest until the Monday recovery window; Monday 07:15 can send a clearly labelled partial digest if necessary. Duplicate reservations are blocked, and the Monday watchdog covers even a finalizer that never started. Neither AI agent sends mail. Public research artifacts, not private email or personal calendars, are the handoff.
+External schedulers and GitHub jobs may start late or be skipped. Saturday collection targets the following Sunday; Sunday/Monday retries use the same ID. A valid audit commit can trigger delivery immediately, and scheduled finalization remains a fallback. The audit is optional for delivery after the Sunday 23:30 deadline: a validated Claude review is used if available, otherwise raw candidates and diagnostics. Missing audit means no verified ICS. Monday 07:15 and 10:25 are independent scheduled recovery attempts for a missed delivery. A trusted main change to the finalizer can trigger recovery of the current edition after the deadline, subject to the same enable flags and reservation rules. Duplicate reservations are blocked, and the Monday watchdog covers even a finalizer that never started. Neither AI agent sends mail. Public research artifacts, not private email or personal calendars, are the handoff.
 
 ## Data collection and editorial policy
 

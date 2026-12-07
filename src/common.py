@@ -44,5 +44,5 @@ def scheduled_run_date(command,today):
 def defer_delivery(now,date,audited,require_audit=False,prefer_audit=False):
     if audited: return False
     if require_audit: return True
-    deadline=dt.datetime.combine(date+dt.timedelta(days=1),dt.time(7,15),tzinfo=TZ)
+    deadline=dt.datetime.combine(date,dt.time(23,30),tzinfo=TZ)
     return prefer_audit and now<deadline

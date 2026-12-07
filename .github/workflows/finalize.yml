@@ -17,10 +17,14 @@ on:
     branches: [main]
     paths:
       - 'data/**/audit.json'
+      # A trusted main-branch delivery repair can also recover the current edition.
+      - '.github/workflows/finalize.yml'
   schedule:
     - cron: '30 23 * * 0'
       timezone: Europe/Rome
     - cron: '15 7 * * 1'
+      timezone: Europe/Rome
+    - cron: '25 10 * * 1'
       timezone: Europe/Rome
 permissions:
   contents: write
@@ -87,8 +91,9 @@ jobs:
         run: |
           args=()
           if [[ -n "$RUN_DATE" ]]; then args+=(--date "$RUN_DATE"); fi
-          if [[ "$EVENT" == push ]]; then args+=(--require-audit); fi
-          if [[ "$EVENT" == schedule && "$CRON" == '30 23 * * 0' ]]; then args+=(--prefer-audit); fi
+          # Before the deadline only a valid audit can trigger delivery; after it,
+          # use the validated Claude handoff or a labelled raw-candidate fallback.
+          if [[ "$EVENT" != workflow_dispatch ]]; then args+=(--prefer-audit); fi
           rc=0
           python -m src.radar finalize "${args[@]}" --reserve || rc=$?
           if [[ "$rc" == 75 ]]; then
