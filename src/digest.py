@@ -28,7 +28,7 @@ def weekly_health(data,run,stages):
         result[name]={"status":state,"note":note,"missed_weeks":streak}
     return {"schema":1,"run_date":run,"stages":result,"critical":any(v["missed_weeks"]>=2 for v in result.values()),"degraded":any(v["status"]!="ok" for k,v in result.items() if k!="parser_quality")}
 
-def full_rows(raw,review,audited,allow,individual=None,numbering=None,novelty=None,notices=()):
+def full_rows(raw,review,audited,allow,individual=None,numbering=None,novelty=None,notices=(),verified_keys=(),blocked_keys=()):
     rows={}
     for e in raw.get("events",[]):
         try:
@@ -37,7 +37,8 @@ def full_rows(raw,review,audited,allow,individual=None,numbering=None,novelty=No
         except (KeyError,TypeError,ValueError): continue
     for e in (review or {}).get("events",[]):
         status=("Data provvisoria" if e["certainty"]=="tentative" else "Confermata nella revisione")
-        if not audited: status+=" – audit indipendente assente"
+        if not audited and key(e) not in verified_keys: status+=" – audit indipendente assente per questa voce"
+        elif key(e) in verified_keys: status="Confermata da entrambe le revisioni"
         old=rows.get(key(e),{})
         rows[key(e)]={"date":e["date"],"institution":e["institution"],"title":e["title"],"url":e["url"],"status":status,"selected":"No" if e.get("relevance")=="calendar_only" else "Sì","relevance":{"high":"Alta","medium":"Media","calendar_only":"Solo calendario"}.get(e.get("relevance"),"Non valutata"),"method":old.get("method","Revisione"),"evidence":e["evidence"]}
     for notice in notices:
@@ -47,9 +48,11 @@ def full_rows(raw,review,audited,allow,individual=None,numbering=None,novelty=No
             rows[oldkey]["status"]="Cancellato" if notice["status"]=="cancelled" else "Data superata – "+notice["new_date"]
             rows[oldkey]["selected"]="No"; rows[oldkey]["relevance"]="Solo riferimento"
     for row in rows.values():
+        if key(row) in blocked_keys:
+            row["status"]="Data contestata o superata – importazione sospesa"; continue
         if raw.get("mode")=="demo" or row["status"]=="Cancellato" or row["status"].startswith("Data superata"): continue
         try:
-            row.update(calendar_links(row,verified=audited and row["status"]=="Confermata nella revisione" and (novelty or {}).get(key(row))!="date_changed_unverified"))
+            row.update(calendar_links(row,verified=(audited and row["status"]=="Confermata nella revisione" or key(row) in verified_keys) and (novelty or {}).get(key(row))!="date_changed_unverified"))
             row["ics"]=(individual or {}).get(key(row),"")
         except (ValueError,KeyError,TypeError): pass
     ordered=sorted(rows.values(),key=lambda e:(e["date"],e["institution"],e["title"]))

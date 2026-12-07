@@ -5,7 +5,7 @@ from openpyxl.styles import Alignment,Font,PatternFill
 from openpyxl.utils import get_column_letter
 
 FIELDS=[
- ("calendar_number","N. calendario",13),("digest_number","N. email",11),("novelty","Novità",24),
+ ("calendar_number","N. calendario",10),("digest_number","N. email",9),("novelty","Novità",24),
  ("date","Data",14),("institution","Ente",24),("title","Titolo",64),("status","Stato verifica",44),
  ("selected","Nel digest",12),("relevance","Rilevanza",18),("url","Fonte ufficiale",22),("google","Google Calendar",20),
  ("outlook","Outlook",16),("ics","ICS individuale",17),("method","Metodo",24),("evidence","Evidenza",70)
@@ -16,7 +16,7 @@ def literal(c,value):
     c.data_type="s"  # no formula evaluation of external text
 
 def decorate(ws,widths):
-    ws.freeze_panes="G2" if ws.title=="Calendario" else "A2"
+    ws.freeze_panes="C2" if ws.title=="Calendario" else "A2"
     ws.auto_filter.ref=ws.dimensions
     ws.row_dimensions[1].height=29
     for c in ws[1]:

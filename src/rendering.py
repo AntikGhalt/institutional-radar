@@ -30,7 +30,12 @@ def render(root,raw,review,health=None,audited=False,publish_links=True):
     from src.spreadsheet import write_xlsx
     start=dt.date.fromisoformat(raw["run_date"])+dt.timedelta(days=1)
     events=sorted((e for e in (review or {}).get("events",[]) if e["relevance"]!="calendar_only"),key=lambda e:(e["date"],e["institution"],e["title"]))
-    baseline,novelty,uids,notices=compare(root/"data",raw["run_date"],events,review,audited) if raw["mode"]=="live" else (None,{},{},[])
+    findings=(health or {}).get("findings",{})
+    verified_keys={tuple(k) for k in findings.get("verified_keys",[])}
+    blocked={tuple(k) for k in findings.get("blocked_keys",[])}
+    blocked.update(key(e) for s in raw.get("sources",[]) for e in s.get("cancelled_candidates",[]) if all(k in e for k in ("institution","date","title")))
+    def verified(e): return (audited or key(e) in verified_keys) and e["certainty"]=="confirmed" and novelty.get(key(e))!="date_changed_unverified" and key(e) not in blocked
+    baseline,novelty,uids,notices=compare(root/"data",raw["run_date"],events,review,audited or findings.get("agreed_changes",False)) if raw["mode"]=="live" else (None,{},{},[])
     events=[dict(e,uid=uids.get(key(e),stable_uid(e))) for e in events]
     numbering={key(e):i for i,e in enumerate(events,1)}
     out=root/"output"/raw["run_date"]; out.mkdir(parents=True,exist_ok=True)
@@ -38,15 +43,19 @@ def render(root,raw,review,health=None,audited=False,publish_links=True):
     if individual_dir.exists(): shutil.rmtree(individual_dir)
     individual_dir.mkdir()
     stamp=dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
-    eligible=[e for e in events if raw["mode"]=="live" and audited and e["certainty"]=="confirmed" and novelty.get(key(e))!="date_changed_unverified"]
+    eligible=[dict(e,title=e["title"] if verified(e) else "[Da verificare] "+e["title"],why=e["why"] if verified(e) else "Data confermata da una sola revisione; verifica indipendente assente o incompleta. "+e["why"]) for e in events if raw["mode"]=="live" and e["certainty"]=="confirmed" and novelty.get(key(e))!="date_changed_unverified" and key(e) not in blocked]
+    # The export title may carry a warning; retain original identity via UID.
+    eligible_by_uid={e["uid"]:e for e in eligible}
     individual={}
-    for e in eligible:
+    for e in events:
         uid=event_uid(e)
-        (individual_dir/(uid+".ics")).write_bytes(ics_bytes([e],stamp))
+        if uid not in eligible_by_uid: continue
+        (individual_dir/(uid+".ics")).write_bytes(ics_bytes([eligible_by_uid[uid]],stamp))
         if publish_links: individual[key(e)]=individual_ics_url(raw["run_date"],uid)
-    rows=full_rows(raw,review,audited,lambda url,name: name in SOURCE_MAP and allowed_source(url,SOURCE_MAP[name],legacy_demo=raw["mode"]=="demo"),individual,numbering,novelty,notices)
+    rows=full_rows(raw,review,audited,lambda url,name: name in SOURCE_MAP and allowed_source(url,SOURCE_MAP[name],legacy_demo=raw["mode"]=="demo"),individual,numbering,novelty,notices,verified_keys=verified_keys,blocked_keys=blocked)
     title=f"Radar istituzionale | {start:%d/%m/%Y} – {start+dt.timedelta(days=29):%d/%m/%Y}"
     warning="DEMO — nessun evento reale." if raw["mode"]=="demo" else ("Nessuna selezione editoriale disponibile. Il calendario allegato contiene soltanto i candidati recuperati." if review is None else "Selezione verificata dall’audit indipendente, nei limiti indicati." if audited else "Selezione disponibile, ma audit indipendente assente: date non ricontrollate dal secondo agente.")
+    if findings: warning="Risultati indipendenti integrati ("+findings["status"]+"). Le date ricontrollate da entrambi sono distinte dalle date di una sola revisione. Limiti: "+findings["limitations"]
     if health and health["critical"]: title="[CRITICO] "+title
     elif health and health["degraded"]: title="[PARZIALE] "+title
     h=[f'<!doctype html><html lang="it"><meta charset="utf-8"><body style="font-family:Arial,sans-serif;max-width:780px;margin:auto"><h1>{esc(title)}</h1><p><strong>{esc(warning)}</strong></p>']
@@ -72,10 +81,13 @@ def render(root,raw,review,health=None,audited=False,publish_links=True):
         if not group: h.append("<p>Nessun appuntamento selezionato in questa sezione.</p>")
         for e in group:
             extras=""
-            if raw["mode"]=="live" and audited and e["certainty"]=="confirmed" and novelty.get(key(e))!="date_changed_unverified":
-                link=calendar_links(e,verified=True)
-                extras=f' · Aggiungi: <a href="{esc(link["google"])}">Google Calendar</a> | <a href="{esc(link["outlook"])}">Outlook</a>'
+            if raw["mode"]=="live" and key(e) not in blocked:
+                is_verified=verified(e)
+                link=calendar_links(e,verified=is_verified)
+                label="Aggiungi" if is_verified else "Aggiungi (da verificare)"
+                extras=f' · {label}: <a href="{esc(link["google"])}">Google Calendar</a> | <a href="{esc(link["outlook"])}">Outlook</a>'
                 if key(e) in individual: extras+=f' | <a href="{esc(individual[key(e)])}">.ics</a>'
+            elif key(e) in blocked: extras=" · Data contestata o superata: importazione sospesa"
             flag=novelty.get(key(e))
             marker=' <strong style="color:#1463a3">[NUOVO]</strong>' if flag=="new" else ' <span style="color:#666">[Già segnalato]</span>' if flag=="already_reported" else ""
             if flag in ("postponed","advanced","date_changed_unverified"):
@@ -94,9 +106,10 @@ def render(root,raw,review,health=None,audited=False,publish_links=True):
     metrics=(health or {}).get("metrics",{})
     if metrics:
         h.append(f"<h2>Contributo delle fasi</h2><p>Python: {metrics.get('python_candidates',0)} candidati distinti; Claude: {esc(metrics.get('claude_selected') if metrics.get('claude_selected') is not None else 'non misurabile')} selezioni; audit: {esc(metrics.get('audit_added_selected') if metrics.get('audit_added_selected') is not None else 'non misurabile')} aggiunte. Dettagli nel file Excel.</p>")
-    h.append(f"<p>Excel: {len(rows)} appuntamenti recuperati, con stato e collegamenti per aggiungere singole voci. I candidati non verificati aprono bozze contrassegnate «Da verificare». L’ICS cumulativo include solo eventi selezionati di alta rilevanza con data confermata e audit valido. I link individuali .ics sono pubblicati con l’invio.</p></body></html>")
+    h.append(f"<p>Excel: {len(rows)} appuntamenti recuperati, con stato e collegamenti per aggiungere singole voci. I candidati non verificati aprono bozze contrassegnate «Da verificare». L’ICS cumulativo include gli eventi selezionati di alta rilevanza con data confermata nella revisione; quelli senza doppia verifica sono contrassegnati «Da verificare». Date provvisorie, controverse o superate non entrano nell’ICS. I link individuali .ics sono pubblicati con l’invio.</p></body></html>")
     (out/"report.html").write_text("\n".join(h),encoding="utf-8")
-    (out/"calendar.ics").write_bytes(ics_bytes([e for e in eligible if e["relevance"]=="high"],stamp))
+    bulk=[e for e in eligible if e["relevance"]=="high"]
+    (out/"calendar.ics").write_bytes(ics_bytes(bulk,stamp))
     write_csv(out/"full-calendar.csv",rows) # machine-readable artifact, not emailed
     write_xlsx(out/"full-calendar.xlsx",rows,notices,metrics)
     write(out/"metrics.json",metrics)

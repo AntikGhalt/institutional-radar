@@ -38,7 +38,7 @@ def prepare(date,persist=False):
     except (ValueError,KeyError,TypeError,OSError):
         raw={"schema":1,"mode":"live","run_date":str(date),"sources":[],"events":[]}
         python_state=("invalid","Raccolta non leggibile o non valida.")
-    review=None; audit_ok=False; original=None; origin=None; audit=None
+    review=None; audit_ok=False; original=None; origin=None; audit=None; findings=None; baseline_review=None
     if python_state[0]=="ok":
         try: review=validate_review(raw,load(directory/"review.json"))
         except (FileNotFoundError,ValueError,KeyError,TypeError,OSError): pass
@@ -52,12 +52,21 @@ def prepare(date,persist=False):
         from src.handoff import find_review
         review,claude_status,claude_note,original,origin=find_review(raw,validate_review,review,preferred=(audit or {}).get("claude_review_commit") if audit_ok else None)
         claude_state=(claude_status,claude_note)
+        baseline_review=review if claude_status=="ok" else original
+        if not audit_ok:
+            try:
+                from src.findings import integrate
+                review,findings=integrate(raw,review,load(directory/"audit-findings.json"),directory/"collection.json")
+                audit_state=("ok" if findings["status"]=="complete" else "partial", findings["summary"]+" | Limiti: "+findings["limitations"])
+            except FileNotFoundError: pass
+            except (ValueError,KeyError,TypeError,OSError) as exc: audit_state=("invalid","Risultati indipendenti non validi: "+type(exc).__name__)
     else:
         claude_state=("missing","Raccolta necessaria alla revisione assente o non valida.")
         audit_state=("missing","Raccolta necessaria all’audit assente o non valida.")
     quality=collection_quality(raw) if python_state[0]=="ok" else ("unknown","Qualità non valutabile senza raccolta valida.")
     health=weekly_health(ROOT/"data",str(date),{"python":python_state,"parser_quality":quality,"claude":claude_state,"chatgpt":audit_state})
-    health["metrics"]=contributions(raw,original,review,audit_ok,origin)
+    health["metrics"]=contributions(raw,baseline_review if findings is not None else original,review,audit_ok or findings is not None,("Exact Claude handoff used before integration" if findings is not None and baseline_review is not None else origin))
+    if findings is not None: health["findings"]=findings
     # A delivered or reserved run's recorded health must not be silently rewritten.
     if persist and not (directory/"delivery.json").exists(): write(directory/"health.json",health)
     return raw,review,health,audit_ok
@@ -92,7 +101,7 @@ def main():
     if a.reserve and (directory/"delivery.json").exists() and load(directory/"delivery.json").get("status")=="sent":
         print("Already delivered; no duplicate email."); return
     raw,review,health,audited=prepare(a.date,persist=False)
-    if a.reserve and defer_delivery(dt.datetime.now(TZ),a.date,audited,a.require_audit,a.prefer_audit):
+    if a.reserve and defer_delivery(dt.datetime.now(TZ),a.date,audited or bool(health and health.get("findings",{}).get("status")=="complete" and health["stages"]["claude"]["status"]=="ok"),a.require_audit,a.prefer_audit):
         print("Delivery deferred: independent audit not yet available; scheduled recovery remains eligible.")
         raise SystemExit(75)
     if health is not None and not a.test_email and (a.reserve or os.getenv("RADAR_SCHEDULED")=="true") and not (directory/"delivery.json").exists():

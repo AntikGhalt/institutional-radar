@@ -43,7 +43,9 @@ def build_message(out,title,env):
     msg.add_alternative(read(out/"report.html"),subtype="html")
     msg.add_attachment((out/"full-calendar.xlsx").read_bytes(),maintype="application",subtype="vnd.openxmlformats-officedocument.spreadsheetml.sheet",filename="calendario-completo.xlsx")
     if b"BEGIN:VEVENT" in (out/"calendar.ics").read_bytes():
-        msg.add_attachment((out/"calendar.ics").read_bytes(),maintype="text",subtype="calendar",filename="appuntamenti-selezionati.ics")
+        data=(out/"calendar.ics").read_bytes()
+        filename="appuntamenti-selezionati-da-verificare.ics" if b"[Da verificare]" in data else "appuntamenti-selezionati.ics"
+        msg.add_attachment(data,maintype="text",subtype="calendar",filename=filename)
     return msg
 
 def smtp_deliver(msg,env):

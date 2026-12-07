@@ -18,18 +18,18 @@ flowchart TD
     B --> C["≈20:58 · Claude routine<br/>Official research + editorial selection<br/>Check previous edition and date changes"]
     C --> D["Same-repository data-only PR<br/>claude/ branch · review.json"]
     D --> E["GitHub Actions · on PR/update<br/>Trusted main validates JSON, dates, domains, hash<br/>Read-only: never merges"]
-    E --> F["22:00 · ChatGPT scheduler<br/>Independent research, coverage, dates and relevance<br/>Capture original Claude SHA; correct review"]
-    F --> G{"Independent checks<br/>and exact revision valid?"}
-    G -->|Yes| H[("main · merged review.json<br/>audit.json + exact blob SHAs")]
-    G -->|No / unavailable| I["No audit approval<br/>Validated Claude PR or reviewed main fallback"]
+    E --> F["22:00 · ChatGPT scheduler<br/>Independent research, coverage, dates and relevance<br/>Write audit-findings.json (partial accepted)"]
+    F --> G{"Independent findings available?"}
+    G -->|Yes| H[("main · audit-findings.json<br/>Python validates and integrates")]
+    G -->|No / unavailable| I["No findings<br/>Validated Claude PR or raw fallback"]
     B -. "Raw candidates if review missing" .-> J
     E -. "Valid data-only PR fallback" .-> J
-    H --> J["On approved audit commit · immediate finalization<br/>SUN 23:30 · delivery deadline<br/>MON 07:15 / 10:25 · recovery<br/>Build once: compare editions, metrics, HTML, Excel, ICS"]
+    H --> J["On complete findings · immediate finalization<br/>SUN 23:30 · delivery deadline<br/>MON 07:15 / 10:25 · recovery<br/>Build once: compare editions, metrics, HTML, Excel, ICS"]
     I --> J
     F -. "Monday 05:45 recovery audit if still pending" .-> H
-    J --> K{"Verified independent audit?"}
-    K -->|Yes| L["Normal digest if stages healthy<br/>Audited confirmed calendar events"]
-    K -->|No| M["Partial / critical digest as appropriate<br/>No verified ICS"]
+    J --> K{"Both handoffs complete?"}
+    K -->|Yes| L["Normal digest if stages healthy<br/>Per-event verification labels"]
+    K -->|No| M["Partial / critical digest as appropriate<br/>Single-review ICS labelled da verificare"]
     L --> N["Commit delivery reservation<br/>Publish event files + manifest + metrics"]
     M --> N
     N --> O["SMTP · send once<br/>Record delivery.json"]
@@ -37,7 +37,7 @@ flowchart TD
   O --> P["MONDAY ≈09:00 · ChatGPT watchdog<br/>Check delivery, handoffs, parser quality, regressions"]
   P --> Q{"Actionable failure?"}
   Q -->|No| R["No alert"]
-  Q -->|Yes| S["Notify owner / propose maintenance PR<br/>Regression test; owner reviews and merges"]
+  Q -->|Yes| S["Request recovery if safe / notify owner / maintenance PR<br/>Regression test; owner reviews and merges"]
   classDef machine fill:#e8f3f5,stroke:#347786,color:#183e46
   classDef ai fill:#f1ecf9,stroke:#7960a8,color:#39255d
   classDef data fill:#f5f5f5,stroke:#999,color:#333
@@ -54,14 +54,14 @@ flowchart TD
 | Sunday 10:20 | GitHub collection fallback | Collect only if the current snapshot is missing |
 | Sunday ~20:58 | Claude routine | Reviewed data-only pull request |
 | On PR/update | GitHub validation and CI | Structural checks against trusted collection |
-| Sunday 22:00 | ChatGPT audit | Independent evidence check, validated data merge, exact-hash approval |
-| On valid audit commit | GitHub finalization | Immediate verified digest; no wait for cron |
+| Sunday 22:00 | ChatGPT audit | Bounded independent research; single JSON handoff |
+| On complete findings + Claude handoff | GitHub finalization | Immediate digest with per-event verification labels |
 | Sunday 23:30 | GitHub finalization deadline | Deliver even if independent audit is missing; clearly label partial output |
-| Monday 05:45 | ChatGPT recovery audit | Only if the current edition is not approved or reserved/delivered |
+| Monday 05:45 | ChatGPT recovery audit | Only if findings are absent and edition is not reserved/delivered |
 | Monday 07:15 and 10:25 | GitHub recovery | Retry only an unreserved, undelivered edition; partial/critical if stages remain missing |
-| Monday ~09:00 | ChatGPT watchdog / maintenance | Alert on missing delivery or actionable issue; separate maintenance PR if reproducible |
+| Monday ~09:00 | ChatGPT watchdog / maintenance | Request safe recovery on missing delivery; alert on actionable issue; separate maintenance PR if reproducible |
 
-External schedulers and GitHub jobs may start late or be skipped. Saturday collection targets the following Sunday; Sunday/Monday retries use the same ID. A valid audit commit can trigger delivery immediately, and scheduled finalization remains a fallback. The audit is optional for delivery after the Sunday 23:30 deadline: a validated Claude review is used if available, otherwise raw candidates and diagnostics. Missing audit means no verified ICS. Monday 07:15 and 10:25 are independent scheduled recovery attempts for a missed delivery. A trusted main change to the finalizer can trigger recovery of the current edition after the deadline, subject to the same enable flags and reservation rules. Duplicate reservations are blocked, and the Monday watchdog covers even a finalizer that never started. Neither AI agent sends mail. Public research artifacts, not private email or personal calendars, are the handoff.
+External schedulers and GitHub jobs may start late or be skipped. Saturday collection targets the following Sunday; Sunday/Monday retries use the same ID. A complete findings commit with a valid Claude handoff can trigger delivery immediately, and scheduled finalization remains a fallback. The audit is optional for delivery after the Sunday 23:30 deadline: a validated Claude review is used if available, otherwise raw candidates and diagnostics. Missing independent findings means single-review dates and ICS are explicitly labelled da verificare. Monday 07:15 and 10:25 are independent scheduled recovery attempts for a missed delivery. A trusted main change to the finalizer can trigger recovery of the current edition after the deadline, subject to the same enable flags and reservation rules. Duplicate reservations are blocked, and the Monday watchdog covers even a finalizer that never started. The watchdog may create one recovery-request.json after the deadline when no receipt or active finalizer exists; this triggers GitHub without a server or code changes. Neither AI agent sends mail. Public research artifacts, not private email or personal calendars, are the handoff.
 
 ## Data collection and editorial policy
 
@@ -74,14 +74,14 @@ External schedulers and GitHub jobs may start late or be skipped. Saturday colle
 | Banca d’Italia | Monthly agenda HTML |
 | Other sources | Official candidate links and independent research |
 
-Python candidates are leads, not approved events. Claude researches official calendars and off-calendar announcements, and selects useful high/medium events for days 1–7, 8–21 and 22–30. ChatGPT independently audits omissions, dates and evidence. Calendar-only discoveries are preserved without cluttering the email.
+Python candidates are leads, not approved events. Claude researches official calendars and off-calendar announcements, and selects useful high/medium events for days 1–7, 8–21 and 22–30. ChatGPT independently researches omissions, dates and evidence, then writes a single bounded findings JSON. Python validates the collection binding and combines the handoffs without editing or merging Claude’s PR. Same-title/date matches can corroborate dates; conflicting dates are tentative and excluded from calendar import. Calendar-only discoveries are preserved without cluttering the email.
 
 ## What arrives
 
 - **HTML digest:** numbered items, official links, date certainty, relevance, and **NEW / ALREADY REPORTED / POSTPONED / ADVANCED / DATE TO VERIFY** markers (in Italian), compared with the last sent nonempty edition.
-- **Excel workbook (`calendario-completo.xlsx`):** three sheets — Calendario, Variazioni, Metriche — with real calendar dates, filters and native clickable source / Google Calendar / Outlook / individual ICS links where available. CSV remains a machine-readable workflow artifact, not a mail attachment.
-- **ICS:** confirmed, audited, high-relevance events in a bulk file; confirmed audited high/medium editorial items can have individual ICS downloads. Unverified raw candidates have clearly labelled draft links only. Cancelled or superseded dates are not offered for import. A cancellation or reschedule is confirmed only with official evidence. Silence does not prove cancellation; exact-title date conflicts are flagged for verification. Previously imported items are not automatically deleted or modified in the recipient's calendar.
-- **Metrics:** distinct Python candidates, Claude selections and unmatched additions, final audit additions/removals/changed fields, final selected count. The audit records the exact pre-edit Claude commit where possible; unknown counts stay unknown. Matching uses normalized institution/date/title and measures recorded differences, not causal credit or truth.
+- **Excel workbook (`calendario-completo.xlsx`):** three sheets — Calendario, Variazioni, Metriche — with real calendar dates, compact frozen first two columns and header, filters and native clickable source / Google Calendar / Outlook / individual ICS links where available. CSV remains a machine-readable workflow artifact, not a mail attachment.
+- **ICS:** confirmed high-relevance events in a bulk file; confirmed high/medium items have individual ICS downloads. Single-review dates are labelled da verificare in event titles and the attachment name. Unverified raw candidates have clearly labelled draft links only. Cancelled or superseded dates are not offered for import. A cancellation or reschedule is confirmed only with official evidence. Silence does not prove cancellation; exact-title date conflicts are flagged for verification. Previously imported items are not automatically deleted or modified in the recipient's calendar.
+- **Metrics:** distinct Python candidates, Claude selections and unmatched additions, final audit additions/removals/changed fields, final selected count. Original Claude data remain unchanged and integration differences are measured even for partial findings; unknown counts stay unknown. Matching uses normalized institution/date/title and measures recorded differences, not causal credit or truth.
 - **Health:** stage handoffs, parser quality, and coverage gaps. A missing/invalid stage produces a partial digest; two consecutive recorded missing handoffs trigger a critical header. Parser quality is reported separately, not misrepresented as a failed agent. No stale previous collection is substituted.
 
 ## Repository layout
@@ -90,7 +90,7 @@ Python candidates are leads, not approved events. Claude researches official cal
 .github/workflows/  Collection, trusted PR validation, CI, parser smoke, finalization
 agents/             Canonical review, audit and maintenance contracts
 config/             Source configuration and editorial policy
-data/YYYY-MM-DD/    Immutable collection, review, audit, health, delivery, manifest, metrics
+data/YYYY-MM-DD/    Immutable collection, review handoff, findings, recovery request, health, delivery, manifest, metrics
 src/                Collection, validation, history, metrics, rendering, spreadsheet, delivery
 tests/fixtures/     Small public source-format regression samples
 tests/              Offline unit and integration tests
@@ -121,6 +121,6 @@ Manual preview: run finalization with send=false and test_email=false. For a lab
 
 ## Integrity and limitations
 
-PR validation never executes PR code. Only the independent auditor may accept the exact validated data PR, not maintenance changes. A reservation is committed before SMTP and binds the rendered files; ambiguous attempts require inspection, not automatic retry. Source failures, unavailable schedules, changing site formats, and approximate matching can leave gaps. A healthy workflow is not proof of exhaustive coverage or inbox receipt. No credentials or personal information belong in this public repository.
+PR validation never executes PR code. The finalizer reads the data-only Claude PR without merging it; independent findings are separate. Legacy audit records remain readable. Maintenance changes require owner approval. A reservation is committed before SMTP and binds the rendered files; ambiguous attempts require inspection, not automatic retry. Source failures, unavailable schedules, changing site formats, and approximate matching can leave gaps. A healthy workflow is not proof of exhaustive coverage or inbox receipt. No credentials or personal information belong in this public repository.
 
 See [architecture](docs/architecture.md), [review](agents/review.md), [audit](agents/audit.md) and [maintenance](agents/maintenance.md).

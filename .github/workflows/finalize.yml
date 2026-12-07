@@ -17,6 +17,8 @@ on:
     branches: [main]
     paths:
       - 'data/**/audit.json'
+      - 'data/**/audit-findings.json'
+      - 'data/**/recovery-request.json'
       # A trusted main-branch delivery repair can also recover the current edition.
       - '.github/workflows/finalize.yml'
   schedule:
