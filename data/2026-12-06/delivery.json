@@ -1,0 +1,13 @@
+{
+  "status": "reserved",
+  "token": "47814498475-1",
+  "at": "2026-12-07T12:53:26.293049+01:00",
+  "files": {
+    "report.html": "9ef8b40979b5bd88077b9d6ed1bb5e7c599e35bb3783a8dfa16cd5affa2af252",
+    "calendar.ics": "098db7b8092ae781a2bb8c7cf78b37e820bbc5abde71bdc96b23d11aa6bc7eba",
+    "full-calendar.xlsx": "2de8f40d6df6d0fd8641f91cf1b244a9071937c7a7b031cfe1b08d07d1708c0e",
+    "digest-events.json": "71aee2f6debf43565f8cd1749c8a33fbaeaa4166c9ba6379264725bb0ccc59f9",
+    "metrics.json": "81ee95ec630c7453171c724b8067b604acc8ae643759105539cdf3d523f4a4aa"
+  },
+  "subject": "[PARZIALE] Radar istituzionale | 07/12/2026 – 05/01/2027"
+}

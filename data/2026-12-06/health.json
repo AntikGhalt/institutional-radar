@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "run_date": "2026-12-06",
+  "stages": {
+    "python": {
+      "status": "ok",
+      "note": "16 fonti registrate; 150 candidati datati.",
+      "missed_weeks": 0
+    },
+    "parser_quality": {
+      "status": "partial",
+      "note": "5 parser specifici; anomalie: MLPS; zero date: nessuno; errori accesso generico: ILO, OECD.",
+      "missed_weeks": 0
+    },
+    "claude": {
+      "status": "ok",
+      "note": "PR Claude #3 validata.",
+      "missed_weeks": 0
+    },
+    "chatgpt": {
+      "status": "missing",
+      "note": "Audit indipendente non consegnato.",
+      "missed_weeks": 1
+    }
+  },
+  "critical": false,
+  "degraded": true,
+  "metrics": {
+    "python_candidates": 150,
+    "claude_selected": 23,
+    "claude_new_vs_python": 3,
+    "audit_added_selected": null,
+    "audit_removed_selected": null,
+    "audit_changed_fields": null,
+    "final_selected": 23,
+    "claude_baseline": "First PR commit (legacy/estimate): c34822aa5e05ba8947b5d19f6d83b179145b61af",
+    "method": "Exact normalized institution/date/title matches. A changed title/date can count as an addition and removal. Counts measure recorded differences, not correctness or causal contributions."
+  }
+}

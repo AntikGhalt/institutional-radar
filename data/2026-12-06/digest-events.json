@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "run_date": "2026-12-06",
+  "events": [
+    {
+      "institution": "Eurostat",
+      "title": "GDP main aggregates and employment",
+      "date": "2026-12-07",
+      "uid": "3e38c71d8cfd2d170fbe0c12b46d93f1"
+    },
+    {
+      "institution": "MLPS",
+      "title": "Nota sulle Comunicazioni Obbligatorie III trimestre 2026",
+      "date": "2026-12-07",
+      "uid": "b24666b6a027ecfa89ce69031cb76b6c"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Labour productivity",
+      "date": "2026-12-08",
+      "uid": "c72cb99199231b65a9984eace8d0da7f"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Research and development (R&D) - expenditure preliminary",
+      "date": "2026-12-08",
+      "uid": "85428821b7c841b6c510503f0685def2"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Subjective poverty",
+      "date": "2026-12-08",
+      "uid": "9e91a398e2aee93743ccc208f81501dd"
+    },
+    {
+      "institution": "Banca d’Italia",
+      "title": "L'economia italiana in breve",
+      "date": "2026-12-10",
+      "uid": "1268776d6a555328e6c704f5e107c290"
+    },
+    {
+      "institution": "INAPP",
+      "title": "Dalle politiche alle esperienze territoriali. Processi innovativi nei servizi sociali e nei centri per l’impiego",
+      "date": "2026-12-10",
+      "uid": "0dfe18fe54a4e6c516348e679fefad09"
+    },
+    {
+      "institution": "INPS",
+      "title": "Osservatorio sugli stranieri – 2016 - 2025",
+      "date": "2026-12-10",
+      "uid": "8031cd283bb0df57dd816cc0ff8a9807"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "EU labour market",
+      "date": "2026-12-11",
+      "uid": "a71195febab368648f1eecba6bbf49ad"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Labour market flow statistics in the EU",
+      "date": "2026-12-11",
+      "uid": "56ae14713c294c744d8a9c7ab2843556"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Il mercato del lavoro | III Trimestre 2026",
+      "date": "2026-12-11",
+      "uid": "501a3613290135c34504da3feb8a45ce"
+    },
+    {
+      "institution": "INPS",
+      "title": "Osservatorio Imprese – 2015 - 2025",
+      "date": "2026-12-14",
+      "uid": "17007075ed3ae004a9a33a567c52462c"
+    },
+    {
+      "institution": "INAPP",
+      "title": "Gender Policy Report 2026",
+      "date": "2026-12-15",
+      "uid": "02d63ef855e49c991af647e58427b5bc"
+    },
+    {
+      "institution": "INPS",
+      "title": "Osservatorio Lavoratori dipendenti e indipendenti – 2014 - 2025",
+      "date": "2026-12-15",
+      "uid": "35002ebeab8c0501182a762e66dce98e"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Job vacancy",
+      "date": "2026-12-16",
+      "uid": "316c95a0bff134841289b728ccb22e04"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Prezzi al consumo | Novembre 2026",
+      "date": "2026-12-16",
+      "uid": "ffd65ff186dd36e500790f6f9437a991"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Inflation (HICP)",
+      "date": "2026-12-17",
+      "uid": "f0a52f915234709e6d58ca6eff01959e"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Labour cost index",
+      "date": "2026-12-17",
+      "uid": "c1d6f6957e3cd9e88604bb4c7efe5249"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Popolazione residente e dinamica demografica | Anno 2025",
+      "date": "2026-12-17",
+      "uid": "b9f72465ab45dc059727e3f3407cd25e"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Job vacancy and unemployment rates - Beveridge curve",
+      "date": "2026-12-18",
+      "uid": "821235d98e5e1724e56f5600543a55cb"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Fatturato dell’industria e dei servizi | Ottobre 2026",
+      "date": "2026-12-18",
+      "uid": "d5da740ee9589e1da2fad22a387b17d3"
+    },
+    {
+      "institution": "INPS",
+      "title": "Osservatorio sul mercato del lavoro - Assunzioni, trasformazioni e cessazioni di rapporti di lavoro - Dati cartacei – 2025 – Settembre 2026",
+      "date": "2026-12-22",
+      "uid": "98740e3d1c791f86eec4acdd7580578c"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Fiducia dei consumatori e delle imprese | Dicembre 2026",
+      "date": "2026-12-30",
+      "uid": "51febb659732167400f6e7eb4f232d5b"
+    }
+  ]
+}

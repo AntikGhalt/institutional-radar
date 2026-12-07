@@ -1,0 +1,11 @@
+{
+  "python_candidates": 150,
+  "claude_selected": 23,
+  "claude_new_vs_python": 3,
+  "audit_added_selected": null,
+  "audit_removed_selected": null,
+  "audit_changed_fields": null,
+  "final_selected": 23,
+  "claude_baseline": "First PR commit (legacy/estimate): c34822aa5e05ba8947b5d19f6d83b179145b61af",
+  "method": "Exact normalized institution/date/title matches. A changed title/date can count as an addition and removal. Counts measure recorded differences, not correctness or causal contributions."
+}
