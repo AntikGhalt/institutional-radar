@@ -1,0 +1,4148 @@
+{
+  "schema": 1,
+  "run_date": "2026-12-13",
+  "mode": "live",
+  "created_at": "2026-12-13T10:00:52.125507+01:00",
+  "sources": [
+    {
+      "institution": "ISTAT",
+      "entry_url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "links": [
+        {
+          "title": "Vai al menù della testata",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/"
+        },
+        {
+          "title": "Eventi segnalati dalle società scientifiche",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/ricercatori/eventi-segnalati-dalle-societa-scientifiche/"
+        },
+        {
+          "title": "Statistica e Cittadinanza",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/studenti-e-docenti/statistica-e-cittadinanza/"
+        },
+        {
+          "title": "This Page",
+          "url": "https://www.istat.it/en/information-and-services-for-users/journalists/press-releases/press-calendar/"
+        },
+        {
+          "title": "Statistiche per temi",
+          "url": "https://www.istat.it/statistiche-per-temi/"
+        },
+        {
+          "title": "Popolazione",
+          "url": "https://www.istat.it/statistiche-per-temi/popolazione/"
+        },
+        {
+          "title": "Popolazione e Famiglie",
+          "url": "https://www.istat.it/statistiche-per-temi/popolazione/popolazione-e-famiglie/"
+        },
+        {
+          "title": "Condizioni economiche delle famiglie",
+          "url": "https://www.istat.it/statistiche-per-temi/popolazione/condizioni-economiche-delle-famiglie/"
+        },
+        {
+          "title": "Vita quotidiana e opinioni dei cittadini",
+          "url": "https://www.istat.it/statistiche-per-temi/popolazione/vita-quotidiana-e-opinioni-dei-cittadini/"
+        },
+        {
+          "title": "Società e Istituzioni",
+          "url": "https://www.istat.it/statistiche-per-temi/societa-e-istituzioni/"
+        },
+        {
+          "title": "Cultura, comunicazione e viaggi",
+          "url": "https://www.istat.it/statistiche-per-temi/societa-e-istituzioni/cultura-comunicazione-viaggi/"
+        },
+        {
+          "title": "Salute e Sanità",
+          "url": "https://www.istat.it/statistiche-per-temi/societa-e-istituzioni/salute-e-sanita/"
+        },
+        {
+          "title": "Assistenza e previdenza",
+          "url": "https://www.istat.it/statistiche-per-temi/societa-e-istituzioni/assistenza-e-previdenza/"
+        },
+        {
+          "title": "Giustizia e sicurezza",
+          "url": "https://www.istat.it/statistiche-per-temi/societa-e-istituzioni/giustizia-e-sicurezza/"
+        },
+        {
+          "title": "Pubbliche amministrazioni e istituzioni private",
+          "url": "https://www.istat.it/statistiche-per-temi/societa-e-istituzioni/pubbliche-amministrazioni-e-istituzioni-private/"
+        },
+        {
+          "title": "Istruzione e Lavoro",
+          "url": "https://www.istat.it/statistiche-per-temi/istruzione-e-lavoro/"
+        },
+        {
+          "title": "Istruzione e Formazione",
+          "url": "https://www.istat.it/statistiche-per-temi/istruzione-e-lavoro/istruzione-e-formazione/"
+        },
+        {
+          "title": "Lavoro e retribuzioni",
+          "url": "https://www.istat.it/statistiche-per-temi/istruzione-e-lavoro/lavoro-e-retribuzioni/"
+        },
+        {
+          "title": "Economia",
+          "url": "https://www.istat.it/statistiche-per-temi/economia/"
+        },
+        {
+          "title": "Conti nazionali",
+          "url": "https://www.istat.it/statistiche-per-temi/economia/conti-nazionali/"
+        },
+        {
+          "title": "Imprese",
+          "url": "https://www.istat.it/statistiche-per-temi/economia/imprese/"
+        },
+        {
+          "title": "Industria e costruzioni",
+          "url": "https://www.istat.it/statistiche-per-temi/economia/industria-e-costruzioni/"
+        },
+        {
+          "title": "Servizi",
+          "url": "https://www.istat.it/statistiche-per-temi/economia/servizi/"
+        },
+        {
+          "title": "Agricoltura",
+          "url": "https://www.istat.it/statistiche-per-temi/economia/agricoltura/"
+        },
+        {
+          "title": "Prezzi",
+          "url": "https://www.istat.it/statistiche-per-temi/economia/prezzi/"
+        },
+        {
+          "title": "Commercio estero",
+          "url": "https://www.istat.it/statistiche-per-temi/economia/commercio-estero/"
+        },
+        {
+          "title": "Ambiente e Territorio",
+          "url": "https://www.istat.it/statistiche-per-temi/ambiente-e-territorio/"
+        },
+        {
+          "title": "Ambiente ed energia",
+          "url": "https://www.istat.it/statistiche-per-temi/ambiente-e-territorio/ambiente-ed-energia/"
+        },
+        {
+          "title": "Territorio e cartografia",
+          "url": "https://www.istat.it/statistiche-per-temi/ambiente-e-territorio/territorio-e-cartografia/"
+        },
+        {
+          "title": "Censimenti",
+          "url": "https://www.istat.it/statistiche-per-temi/censimenti/"
+        },
+        {
+          "title": "Agricoltura",
+          "url": "https://www.istat.it/statistiche-per-temi/censimenti/agricoltura/"
+        },
+        {
+          "title": "Popolazione e abitazioni",
+          "url": "https://www.istat.it/statistiche-per-temi/censimenti/popolazione-e-abitazioni/"
+        },
+        {
+          "title": "Imprese",
+          "url": "https://www.istat.it/statistiche-per-temi/censimenti/imprese/"
+        },
+        {
+          "title": "Istituzioni pubbliche",
+          "url": "https://www.istat.it/statistiche-per-temi/censimenti/istituzioni-pubbliche/"
+        },
+        {
+          "title": "Istituzioni non profit",
+          "url": "https://www.istat.it/statistiche-per-temi/censimenti/istituzioni-non-profit/"
+        }
+      ],
+      "status": "candidates_only",
+      "calendar_parser": {
+        "status": "parsed_candidates",
+        "attempts": [
+          {
+            "method": "official_press_ical",
+            "status": "parsed",
+            "rows": 2368
+          },
+          {
+            "method": "additional_ical_discovery",
+            "status": "parsed",
+            "rows": 7871
+          }
+        ],
+        "candidate_count": 46
+      },
+      "dated_candidates": [
+        {
+          "institution": "ISTAT",
+          "title": "IstatData | Personale sanitario - Medici specialisti attivi | Anno 2025",
+          "date": "2026-12-14",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261214T100000Z; SUMMARY=IstatData | Personale sanitario - Medici specialisti attivi | Anno 2025",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "Vittime di omicidio | Anno 2025",
+          "date": "2026-12-14",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261214T110000Z; SUMMARY=Vittime di omicidio | Anno 2025",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "statData | Indicatori parco veicolare | Anno 2025",
+          "date": "2026-12-14",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261214T100000Z; SUMMARY=statData | Indicatori parco veicolare | Anno 2025",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "Imprese e Ict | Anno 2026",
+          "date": "2026-12-15",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261215T110000Z; SUMMARY=Imprese e Ict | Anno 2026",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "Incidenti stradali. Un quadro territoriale | Anno 2025",
+          "date": "2026-12-15",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261215T090000Z; SUMMARY=Incidenti stradali. Un quadro territoriale | Anno 2025",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "PNRR, aggiornato il cruscotto ISTAT-RGS Investimenti del PNRR e indicatori statistici di contesto",
+          "date": "2026-12-15",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261215T100000Z; SUMMARY=PNRR, aggiornato il cruscotto ISTAT-RGS Investimenti del PNRR e indicatori statistici di contesto",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "Sicurezza stradale e territori. Dati e strumenti per le decisioni",
+          "date": "2026-12-15",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261215T090000Z; SUMMARY=Sicurezza stradale e territori. Dati e strumenti per le decisioni",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "Commercio estero e prezzi all’import | Ottobre 2026",
+          "date": "2026-12-16",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261216T100000Z; SUMMARY=Commercio estero e prezzi all’import | Ottobre 2026",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "Consumer prices | November 2026",
+          "date": "2026-12-16",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261216T090000Z; SUMMARY=Consumer prices | November 2026",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "Foreign trade and import prices | October 2026",
+          "date": "2026-12-16",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261216T100000Z; SUMMARY=Foreign trade and import prices | October 2026",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "IstatData | Commercio estero e prezzi all’import | 10-2026",
+          "date": "2026-12-16",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261216T100000Z; SUMMARY=IstatData | Commercio estero e prezzi all’import | 10-2026",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "IstatData | Prezzi al consumo | 11-2026",
+          "date": "2026-12-16",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261216T090000Z; SUMMARY=IstatData | Prezzi al consumo | 11-2026",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "Istatalk Inflazione di fine anno e livello dei prezzi energetici per regione",
+          "date": "2026-12-16",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261216T110000Z; SUMMARY=Istatalk Inflazione di fine anno e livello dei prezzi energetici per regione",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "Prezzi al consumo | Novembre 2026",
+          "date": "2026-12-16",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261216T090000Z; SUMMARY=Prezzi al consumo | Novembre 2026",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "House prices | III Quarter 2026",
+          "date": "2026-12-17",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261217T100000Z; SUMMARY=House prices | III Quarter 2026",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "IstatData | tema Censimento permanente della popolazione e delle abitazioni Caratteristiche demografiche e cittadinanza (Anno 2025)",
+          "date": "2026-12-17",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261217T100000Z; SUMMARY=IstatData | tema Censimento permanente della popolazione e delle abitazioni Caratteristiche demografiche e cittadinanza (Anno 2025)",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "IstatData | tema: Censimento permanente della popolazione e delle abitazioni Istruzione, lavoro e spostamenti per studio o lavoro (Anno 2025)",
+          "date": "2026-12-17",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261217T100000Z; SUMMARY=IstatData | tema: Censimento permanente della popolazione e delle abitazioni Istruzione, lavoro e spostamenti per studio o lavoro (Anno 2025)",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "IstatData | tema: Popolazione e famiglie Bilancio demografico annuale - dati definitivi (Anno 2025",
+          "date": "2026-12-17",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261217T100000Z; SUMMARY=IstatData | tema: Popolazione e famiglie Bilancio demografico annuale - dati definitivi (Anno 2025",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "IstatData | tema: Popolazione e famiglie Bilancio popolazione residente straniera - dati definitivi (Anno 2025)",
+          "date": "2026-12-17",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261217T100000Z; SUMMARY=IstatData | tema: Popolazione e famiglie Bilancio popolazione residente straniera - dati definitivi (Anno 2025)",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "IstatData | tema: Popolazione e famiglie Decessi e Tavole di mortalità- dati definitivi (Anno 2025)",
+          "date": "2026-12-17",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261217T100000Z; SUMMARY=IstatData | tema: Popolazione e famiglie Decessi e Tavole di mortalità- dati definitivi (Anno 2025)",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "IstatData | tema: Popolazione e famiglie Indicatori demografici - dati definitivi (Anno 2025)",
+          "date": "2026-12-17",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261217T100000Z; SUMMARY=IstatData | tema: Popolazione e famiglie Indicatori demografici - dati definitivi (Anno 2025)",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "IstatData | tema: Popolazione e famiglie Migrazioni (Trasferimenti di residenza) - dati definitivi (Anno 2025)",
+          "date": "2026-12-17",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261217T100000Z; SUMMARY=IstatData | tema: Popolazione e famiglie Migrazioni (Trasferimenti di residenza) - dati definitivi (Anno 2025)",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "IstatData | tema: Popolazione e famiglie Popolazione residente al 1° gennaio 2026 - dati definitivi",
+          "date": "2026-12-17",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261217T100000Z; SUMMARY=IstatData | tema: Popolazione e famiglie Popolazione residente al 1° gennaio 2026 - dati definitivi",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "IstatData | tema: Popolazione e famiglie Stranieri residenti al 1°gennaio 2026 - (Cittadinanza) - dati definitivi",
+          "date": "2026-12-17",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261217T100000Z; SUMMARY=IstatData | tema: Popolazione e famiglie Stranieri residenti al 1°gennaio 2026 - (Cittadinanza) - dati definitivi",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "IstatData | tema: Popolazione e famiglie Stranieri residenti al 1°gennaio 2026 - dati definitivi",
+          "date": "2026-12-17",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261217T100000Z; SUMMARY=IstatData | tema: Popolazione e famiglie Stranieri residenti al 1°gennaio 2026 - dati definitivi",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "IstatData | tema: Prezzi Prezzi delle abitazioni (III trimestre 2026)",
+          "date": "2026-12-17",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261217T100000Z; SUMMARY=IstatData | tema: Prezzi Prezzi delle abitazioni (III trimestre 2026)",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "IstatData | tema:Popolazione e famiglie Bilancio demografico mensile - dati definitivi (gennaio-dicembre 2025)",
+          "date": "2026-12-17",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261217T100000Z; SUMMARY=IstatData | tema:Popolazione e famiglie Bilancio demografico mensile - dati definitivi (gennaio-dicembre 2025)",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "IstatData | tema:Popolazione e famiglie Bilancio demografico mensile – dati provvisori (gennaio-settembre 2026)",
+          "date": "2026-12-17",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261217T100000Z; SUMMARY=IstatData | tema:Popolazione e famiglie Bilancio demografico mensile – dati provvisori (gennaio-settembre 2026)",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "Istatalk Le dinamiche della popolazione italiana. Anno 2025",
+          "date": "2026-12-17",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261217T110000Z; SUMMARY=Istatalk Le dinamiche della popolazione italiana. Anno 2025",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "Matrimoni, unioni civili, separazioni e divorzi | Anno 2025",
+          "date": "2026-12-17",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261217T110000Z; SUMMARY=Matrimoni, unioni civili, separazioni e divorzi | Anno 2025",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "Popolazione residente e dinamica demografica | Anno 2025",
+          "date": "2026-12-17",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261217T090000Z; SUMMARY=Popolazione residente e dinamica demografica | Anno 2025",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "Prezzi delle abitazioni | III Trimestre 2026",
+          "date": "2026-12-17",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261217T100000Z; SUMMARY=Prezzi delle abitazioni | III Trimestre 2026",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "Resident population and demographic change | Year 2025",
+          "date": "2026-12-17",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261217T090000Z; SUMMARY=Resident population and demographic change | Year 2025",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "statData | tema: Popolazione e famiglie Fecondità - dati definitivi (Anno 2025)",
+          "date": "2026-12-17",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261217T100000Z; SUMMARY=statData | tema: Popolazione e famiglie Fecondità - dati definitivi (Anno 2025)",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "Dati meteoclimatici nelle città | Anni 1971-2024",
+          "date": "2026-12-18",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261218T110000Z; SUMMARY=Dati meteoclimatici nelle città | Anni 1971-2024",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "Fatturato dell’industria e dei servizi | Ottobre 2026",
+          "date": "2026-12-18",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261218T090000Z; SUMMARY=Fatturato dell’industria e dei servizi | Ottobre 2026",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "Industry and services turnover | October 2026",
+          "date": "2026-12-18",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261218T090000Z; SUMMARY=Industry and services turnover | October 2026",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "Production in the construction sector | October 2026",
+          "date": "2026-12-18",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261218T100000Z; SUMMARY=Production in the construction sector | October 2026",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "Produzione nelle costruzioni | Ottobre 2026",
+          "date": "2026-12-18",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261218T100000Z; SUMMARY=Produzione nelle costruzioni | Ottobre 2026",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "Temperatura e precipitazione nei Comuni capoluogo di provincia | Anno 2024 e Serie storica 2006-2024",
+          "date": "2026-12-18",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261218T113000Z; SUMMARY=Temperatura e precipitazione nei Comuni capoluogo di provincia | Anno 2024 e Serie storica 2006-2024",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "Industrial and construction producer prices | November 2026",
+          "date": "2026-12-22",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261222T090000Z; SUMMARY=Industrial and construction producer prices | November 2026",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "Prezzi alla produzione dell’industria e delle costruzioni | Novembre 2026",
+          "date": "2026-12-22",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261222T090000Z; SUMMARY=Prezzi alla produzione dell’industria e delle costruzioni | Novembre 2026",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "Commercio estero extra Ue | Novembre 2026",
+          "date": "2026-12-23",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261223T090000Z; SUMMARY=Commercio estero extra Ue | Novembre 2026",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "Foreign trade with non-Eu countries | November 2026",
+          "date": "2026-12-23",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261223T090000Z; SUMMARY=Foreign trade with non-Eu countries | November 2026",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "Consumer and business confidence | December 2026",
+          "date": "2026-12-30",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261230T090000Z; SUMMARY=Consumer and business confidence | December 2026",
+          "source_status": "confirmed"
+        },
+        {
+          "institution": "ISTAT",
+          "title": "Fiducia dei consumatori e delle imprese | Dicembre 2026",
+          "date": "2026-12-30",
+          "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+          "method": "ical",
+          "evidence": "DTSTART=20261230T090000Z; SUMMARY=Fiducia dei consumatori e delle imprese | Dicembre 2026",
+          "source_status": "confirmed"
+        }
+      ],
+      "cancelled_candidates": []
+    },
+    {
+      "institution": "Eurostat",
+      "entry_url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "links": [
+        {
+          "title": "Skip to Main Content",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar"
+        },
+        {
+          "title": "Statistical themes",
+          "url": "https://ec.europa.eu/eurostat/en/data/statistical-themes"
+        },
+        {
+          "title": "Statistics under development",
+          "url": "https://ec.europa.eu/eurostat/web/statistics-under-development/overview"
+        },
+        {
+          "title": "European statistics learning hub",
+          "url": "https://ec.europa.eu/eurostat/web/european-statistics-learning-hub/overview"
+        },
+        {
+          "title": "News",
+          "url": "https://ec.europa.eu/eurostat/en/news"
+        },
+        {
+          "title": "News articles",
+          "url": "https://ec.europa.eu/eurostat/en/news/news-articles"
+        },
+        {
+          "title": "Euro indicators",
+          "url": "https://ec.europa.eu/eurostat/en/news/euro-indicators"
+        },
+        {
+          "title": "Podcasts",
+          "url": "https://ec.europa.eu/eurostat/en/news/podcasts"
+        },
+        {
+          "title": "Events and webinars",
+          "url": "https://ec.europa.eu/eurostat/en/news/events-webinars"
+        },
+        {
+          "title": "Release calendar",
+          "url": "https://ec.europa.eu/eurostat/en/news/release-calendar"
+        },
+        {
+          "title": "Publications",
+          "url": "https://ec.europa.eu/eurostat/en/publications"
+        },
+        {
+          "title": "Flagship publications",
+          "url": "https://ec.europa.eu/eurostat/en/publications/flagship-publications"
+        },
+        {
+          "title": "Interactive publications",
+          "url": "https://ec.europa.eu/eurostat/en/publications/interactive-publications"
+        },
+        {
+          "title": "Key figures",
+          "url": "https://ec.europa.eu/eurostat/en/publications/key-figures"
+        },
+        {
+          "title": "Online reads",
+          "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Online_publications"
+        },
+        {
+          "title": "Manuals and guidelines",
+          "url": "https://ec.europa.eu/eurostat/en/publications/manuals-and-guidelines"
+        },
+        {
+          "title": "Statistical working papers",
+          "url": "https://ec.europa.eu/eurostat/en/publications/statistical-working-papers"
+        },
+        {
+          "title": "Statistical reports",
+          "url": "https://ec.europa.eu/eurostat/en/publications/statistical-reports"
+        },
+        {
+          "title": "Leaflets",
+          "url": "https://ec.europa.eu/eurostat/en/publications/leaflets"
+        },
+        {
+          "title": "Statistics Explained",
+          "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Main_Page"
+        },
+        {
+          "title": "Release calendar",
+          "url": "https://ec.europa.eu/eurostat/en/publications/link-to-release-calendar"
+        },
+        {
+          "title": "Producing statistics",
+          "url": "https://ec.europa.eu/eurostat/en/about-us/producing-statistics"
+        },
+        {
+          "title": "Communicating and disseminating statistics",
+          "url": "https://ec.europa.eu/eurostat/en/about-us/communicating-disseminating-statistics"
+        },
+        {
+          "title": "Innovating statistics",
+          "url": "https://ec.europa.eu/eurostat/en/about-us/innovating-statistics"
+        },
+        {
+          "title": "European Statistical System",
+          "url": "https://ec.europa.eu/eurostat/en/about-us/european-statistical-system"
+        },
+        {
+          "title": "Events and webinars",
+          "url": "https://ec.europa.eu/eurostat/en/about-us/link-to-events"
+        },
+        {
+          "title": "News",
+          "url": "https://ec.europa.eu/eurostat/news"
+        }
+      ],
+      "status": "candidates_only",
+      "calendar_parser": {
+        "status": "parsed_candidates",
+        "attempts": [
+          {
+            "method": "official_release_ical",
+            "status": "parsed",
+            "rows": 3303
+          }
+        ],
+        "candidate_count": 80
+      },
+      "dated_candidates": [
+        {
+          "institution": "Eurostat",
+          "title": "Enterprises in the sports sector",
+          "date": "2026-12-14",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261214; SUMMARY=Enterprises in the sports sector",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Eurostatistics - data for short-term economic analysis",
+          "date": "2026-12-14",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261214; SUMMARY=Eurostatistics - data for short-term economic analysis",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Occupational diseases",
+          "date": "2026-12-14",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261214; SUMMARY=Occupational diseases",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Personal transfers and compensation of employees",
+          "date": "2026-12-14",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261214; SUMMARY=Personal transfers and compensation of employees",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Quality of life indicators - overall experience of life",
+          "date": "2026-12-14",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261214; SUMMARY=Quality of life indicators - overall experience of life",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Agri-environmental indicator - tillage practices",
+          "date": "2026-12-15",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261215; SUMMARY=Agri-environmental indicator - tillage practices",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Chemical production and consumption",
+          "date": "2026-12-15",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261215; SUMMARY=Chemical production and consumption",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Community innovation survey - national data",
+          "date": "2026-12-15",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261215; SUMMARY=Community innovation survey - national data",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "ICT usage and e-commerce in enterprises",
+          "date": "2026-12-15",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261215; SUMMARY=ICT usage and e-commerce in enterprises",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Industrial production",
+          "date": "2026-12-15",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261215; SUMMARY=Industrial production",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Inland transport – infrastructure, equipment and expenditure",
+          "date": "2026-12-15",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261215; SUMMARY=Inland transport – infrastructure, equipment and expenditure",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Monthly energy",
+          "date": "2026-12-15",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261215; SUMMARY=Monthly energy",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Air pollutants",
+          "date": "2026-12-16",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261216; SUMMARY=Air pollutants",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Asylum applications",
+          "date": "2026-12-16",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261216; SUMMARY=Asylum applications",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Business registrations and bankruptcies",
+          "date": "2026-12-16",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261216; SUMMARY=Business registrations and bankruptcies",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Economic accounts for agriculture - first estimates",
+          "date": "2026-12-16",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261216; SUMMARY=Economic accounts for agriculture - first estimates",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Energy efficiency",
+          "date": "2026-12-16",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261216; SUMMARY=Energy efficiency",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Excess mortality",
+          "date": "2026-12-16",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261216; SUMMARY=Excess mortality",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "First instance asylum decisions",
+          "date": "2026-12-16",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261216; SUMMARY=First instance asylum decisions",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Greenhouse gases",
+          "date": "2026-12-16",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261216; SUMMARY=Greenhouse gases",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "International trade in goods",
+          "date": "2026-12-16",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261216; SUMMARY=International trade in goods",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Job vacancy",
+          "date": "2026-12-16",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261216; SUMMARY=Job vacancy",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Rail transport safety",
+          "date": "2026-12-16",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261216; SUMMARY=Rail transport safety",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Agricultural price indices early estimates",
+          "date": "2026-12-17",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261217; SUMMARY=Agricultural price indices early estimates",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "European Statistical Monitor",
+          "date": "2026-12-17",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261217; SUMMARY=European Statistical Monitor",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Inflation (HICP)",
+          "date": "2026-12-17",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261217; SUMMARY=Inflation (HICP)",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Labour cost index",
+          "date": "2026-12-17",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261217; SUMMARY=Labour cost index",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Purchasing power parities results",
+          "date": "2026-12-17",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261217; SUMMARY=Purchasing power parities results",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Quarterly estimates of greenhouse gas emissions",
+          "date": "2026-12-17",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261217; SUMMARY=Quarterly estimates of greenhouse gas emissions",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Use of ICT in households and by individuals",
+          "date": "2026-12-17",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261217; SUMMARY=Use of ICT in households and by individuals",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Balance of payments",
+          "date": "2026-12-18",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261218; SUMMARY=Balance of payments",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "EU imports of energy products",
+          "date": "2026-12-18",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261218; SUMMARY=EU imports of energy products",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "International trade in services",
+          "date": "2026-12-18",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261218; SUMMARY=International trade in services",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Job vacancy and unemployment rates - Beveridge curve",
+          "date": "2026-12-18",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261218; SUMMARY=Job vacancy and unemployment rates - Beveridge curve",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Migration and asylum in Europe",
+          "date": "2026-12-18",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261218; SUMMARY=Migration and asylum in Europe",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Non-EU nationals ordered to leave and returned",
+          "date": "2026-12-18",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261218; SUMMARY=Non-EU nationals ordered to leave and returned",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Production in construction",
+          "date": "2026-12-18",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261218; SUMMARY=Production in construction",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Residence permits – authorisations to reside and work",
+          "date": "2026-12-18",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261218; SUMMARY=Residence permits – authorisations to reside and work",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "European Forest Accounts, 2024, Joint Forest Sector Questionnaire",
+          "date": "2026-12-21",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261221; SUMMARY=European Forest Accounts, 2024, Joint Forest Sector Questionnaire",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "FIGARO national accounting matrices",
+          "date": "2026-12-21",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261221; SUMMARY=FIGARO national accounting matrices",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Share of renewable energy",
+          "date": "2026-12-21",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261221; SUMMARY=Share of renewable energy",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Cows' milk collection",
+          "date": "2026-12-22",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261222; SUMMARY=Cows' milk collection",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Fuel prices",
+          "date": "2026-12-22",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261222; SUMMARY=Fuel prices",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Renewables in electricity generation",
+          "date": "2026-12-23",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261223; SUMMARY=Renewables in electricity generation",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Temporary protection",
+          "date": "2026-12-23",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261223; SUMMARY=Temporary protection",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Trade in toys",
+          "date": "2026-12-23",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261223; SUMMARY=Trade in toys",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Trade in citruses",
+          "date": "2026-12-28",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261228; SUMMARY=Trade in citruses",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Trade in spices",
+          "date": "2026-12-29",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261229; SUMMARY=Trade in spices",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Trade in fireworks",
+          "date": "2026-12-31",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20261231; SUMMARY=Trade in fireworks",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Lithuania Presidency of the Council of the European Union",
+          "date": "2027-01-04",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20270104; SUMMARY=Lithuania Presidency of the Council of the European Union",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "2027 Release calendar is out",
+          "date": "2027-01-05",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20270105; SUMMARY=2027 Release calendar is out",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Building permits",
+          "date": "2027-01-06",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20270106; SUMMARY=Building permits",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Flash estimate inflation euro area",
+          "date": "2027-01-06",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20270106; SUMMARY=Flash estimate inflation euro area",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Industrial turnover",
+          "date": "2027-01-06",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20270106; SUMMARY=Industrial turnover",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "distribution and density of EV recharging points",
+          "date": "2027-01-06",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20270106; SUMMARY=distribution and density of EV recharging points",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Activity of hatcheries",
+          "date": "2027-01-07",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20270107; SUMMARY=Activity of hatcheries",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Industrial producer prices, domestic market",
+          "date": "2027-01-07",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20270107; SUMMARY=Industrial producer prices, domestic market",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Quality of life indicators – overall experience of life",
+          "date": "2027-01-07",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20270107; SUMMARY=Quality of life indicators – overall experience of life",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Short-stay accommodation offered via online platforms",
+          "date": "2027-01-07",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20270107; SUMMARY=Short-stay accommodation offered via online platforms",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Slaughtering in slaughterhouses",
+          "date": "2027-01-07",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20270107; SUMMARY=Slaughtering in slaughterhouses",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Slaughtering other than in slaughterhouses",
+          "date": "2027-01-07",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20270107; SUMMARY=Slaughtering other than in slaughterhouses",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Trade in chicks",
+          "date": "2027-01-07",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20270107; SUMMARY=Trade in chicks",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Unemployment",
+          "date": "2027-01-07",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20270107; SUMMARY=Unemployment",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "EU imports of energy products",
+          "date": "2027-01-08",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20270108; SUMMARY=EU imports of energy products",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Healthcare expenditure by function, provider and financing scheme",
+          "date": "2027-01-08",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20270108; SUMMARY=Healthcare expenditure by function, provider and financing scheme",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "ICT security in enterprises",
+          "date": "2027-01-08",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20270108; SUMMARY=ICT security in enterprises",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Industrial import prices",
+          "date": "2027-01-08",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20270108; SUMMARY=Industrial import prices",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Industrial producer prices, external & total",
+          "date": "2027-01-08",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20270108; SUMMARY=Industrial producer prices, external & total",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Retail trade",
+          "date": "2027-01-08",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20270108; SUMMARY=Retail trade",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Services producer prices",
+          "date": "2027-01-08",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20270108; SUMMARY=Services producer prices",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Air transport - number of commercial flights",
+          "date": "2027-01-11",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20270111; SUMMARY=Air transport - number of commercial flights",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "House price index",
+          "date": "2027-01-11",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20270111; SUMMARY=House price index",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "House sales",
+          "date": "2027-01-11",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20270111; SUMMARY=House sales",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Owner-occupied house price index",
+          "date": "2027-01-11",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20270111; SUMMARY=Owner-occupied house price index",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Services production",
+          "date": "2027-01-11",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20270111; SUMMARY=Services production",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Services turnover",
+          "date": "2027-01-11",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20270111; SUMMARY=Services turnover",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Total market production index",
+          "date": "2027-01-11",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20270111; SUMMARY=Total market production index",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Balance of payments",
+          "date": "2027-01-12",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20270112; SUMMARY=Balance of payments",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "First release sector accounts (households and businesses)",
+          "date": "2027-01-12",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20270112; SUMMARY=First release sector accounts (households and businesses)",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Eurostat",
+          "title": "Temporary protection",
+          "date": "2027-01-12",
+          "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+          "method": "ical",
+          "evidence": "DTSTART=20270112; SUMMARY=Temporary protection",
+          "source_status": "unknown"
+        }
+      ],
+      "cancelled_candidates": []
+    },
+    {
+      "institution": "INPS",
+      "entry_url": "https://www.inps.it/it/it/dati-e-bilanci/osservatori-statistici-e-altre-statistiche/calendario-osservatori-statistici.html",
+      "links": [
+        {
+          "title": "Vai al menu principale",
+          "url": "https://www.inps.it/it/it/dati-e-bilanci/osservatori-statistici-e-altre-statistiche/calendario-osservatori-statistici.html"
+        },
+        {
+          "title": "Contratti e rapporti di lavoro",
+          "url": "https://www.inps.it/it/it/lavoro/contratti-rapporti-lavoro.html"
+        },
+        {
+          "title": "Contributi figurativi/valorizzazione lavoro e studio",
+          "url": "https://www.inps.it/it/it/lavoro/contributi-figurativi-valorizzazione.html"
+        },
+        {
+          "title": "Studio e formazione",
+          "url": "https://www.inps.it/it/it/sostegni-sussidi-indennita/studio-e-formazione.html"
+        },
+        {
+          "title": "Eventi Straordinari",
+          "url": "https://www.inps.it/it/it/imprese-e-liberi-professionisti/eventi-straordinari.html"
+        },
+        {
+          "title": "Eventi e pubblicazioni del CIV",
+          "url": "https://www.inps.it/it/it/l-istituto/organi-istituzionali/consiglio-di-indirizzo-e-vigilanza--civ/eventi-e-pubblicazioni-del-civ.html"
+        },
+        {
+          "title": "Direzione Centrale Studi e Ricerche",
+          "url": "https://www.inps.it/it/it/l-istituto/struttura-organizzativa/direzioni-centrali/direzione-centrale-studi-e-ricerche.html"
+        },
+        {
+          "title": "Coordinamento generale Statistico attuariale",
+          "url": "https://www.inps.it/it/it/l-istituto/struttura-organizzativa/coordinamenti-professionali/coordinamento-generale-statistico-attuariale.html"
+        },
+        {
+          "title": "Pubblicazioni CUG",
+          "url": "https://www.inps.it/it/it/l-istituto/comitato-unico-di-garanzia/pubblicazioni-cug.html"
+        },
+        {
+          "title": "Comunicati Stampa",
+          "url": "https://www.inps.it/it/it/inps-comunica/ufficio-stampa/comunicati-stampa.html"
+        },
+        {
+          "title": "Notizie",
+          "url": "https://www.inps.it/it/it/inps-comunica/notizie.html"
+        },
+        {
+          "title": "Iscrizione Newsletter",
+          "url": "https://www.inps.it/it/it/inps-comunica/atti/iscrizione-newsletter.html"
+        },
+        {
+          "title": "Eventi",
+          "url": "https://www.inps.it/it/it/inps-comunica/eventi-e-convegni.html"
+        },
+        {
+          "title": "Rapporto annuale: tutte le tappe",
+          "url": "https://www.inps.it/it/it/inps-comunica/xxiii-rapporto-annuale--tutte-le-tappe.html"
+        },
+        {
+          "title": "Pubblicazioni",
+          "url": "https://www.inps.it/it/it/inps-comunica/patrimonio-artistico/pubblicazioni.html"
+        },
+        {
+          "title": "Esplora Pubblicazioni",
+          "url": "https://www.inps.it/it/it/inps-comunica/pubblicazioni.html"
+        },
+        {
+          "title": "“del FUTURO”: la rivista internazionale di INPS",
+          "url": "https://www.inps.it/it/it/inps-comunica/pubblicazioni/-del-futuro---la-rivista-internazionale-di-inps.html"
+        },
+        {
+          "title": "WorkInps papers",
+          "url": "https://www.inps.it/it/it/inps-comunica/pubblicazioni/workinps-papers.html"
+        },
+        {
+          "title": "Rivista di informazione previdenziale",
+          "url": "https://www.inps.it/it/it/inps-comunica/pubblicazioni/rivista-di-informazione-previdenziale.html"
+        },
+        {
+          "title": "Pubblicazioni patrimonio artistico",
+          "url": "https://www.inps.it/it/it/inps-comunica/pubblicazioni/pubblicazioni-patrimonio-artistico.html"
+        },
+        {
+          "title": "Rapporto WorldWideInps",
+          "url": "https://www.inps.it/it/it/inps-comunica/pubblicazioni/rapporto-worldwideinps.html"
+        },
+        {
+          "title": "Esplora Rassegna di Medicina Legale Previdenziale e Assistenziale",
+          "url": "https://www.inps.it/it/it/inps-comunica/pubblicazioni/rassegna-di-medicina-legale-previdenziale-e-assistenziale.html"
+        },
+        {
+          "title": "Numeri della rivista “Rassegna di Medicina Legale Previdenziale e Assistenziale\"",
+          "url": "https://www.inps.it/it/it/inps-comunica/pubblicazioni/rassegna-di-medicina-legale-previdenziale-e-assistenziale/numeri-della-rivista--rassegna-di-medicina-legale-previdenziale-.html"
+        },
+        {
+          "title": "Esplora Bilanci preventivi",
+          "url": "https://www.inps.it/it/it/dati-e-bilanci/bilanci--rendiconti-e-flussi-finanziari/bilanci-preventivi.html"
+        },
+        {
+          "title": "Bilanci preventivi 2026",
+          "url": "https://www.inps.it/it/it/dati-e-bilanci/bilanci--rendiconti-e-flussi-finanziari/bilanci-preventivi/2026.html"
+        },
+        {
+          "title": "Bilanci preventivi 2025",
+          "url": "https://www.inps.it/it/it/dati-e-bilanci/bilanci--rendiconti-e-flussi-finanziari/bilanci-preventivi/2025.html"
+        },
+        {
+          "title": "Bilanci preventivi 2024",
+          "url": "https://www.inps.it/it/it/dati-e-bilanci/bilanci--rendiconti-e-flussi-finanziari/bilanci-preventivi/2024.html"
+        },
+        {
+          "title": "Bilanci preventivi 2023",
+          "url": "https://www.inps.it/it/it/dati-e-bilanci/bilanci--rendiconti-e-flussi-finanziari/bilanci-preventivi/2023.html"
+        },
+        {
+          "title": "Bilanci preventivi 2022",
+          "url": "https://www.inps.it/it/it/dati-e-bilanci/bilanci--rendiconti-e-flussi-finanziari/bilanci-preventivi/2022.html"
+        },
+        {
+          "title": "Bilanci preventivi 2021",
+          "url": "https://www.inps.it/it/it/dati-e-bilanci/bilanci--rendiconti-e-flussi-finanziari/bilanci-preventivi/2021.html"
+        },
+        {
+          "title": "Bilanci preventivi 2020",
+          "url": "https://www.inps.it/it/it/dati-e-bilanci/bilanci--rendiconti-e-flussi-finanziari/bilanci-preventivi/2020.html"
+        },
+        {
+          "title": "Bilanci preventivi 2019",
+          "url": "https://www.inps.it/it/it/dati-e-bilanci/bilanci--rendiconti-e-flussi-finanziari/bilanci-preventivi/2019.html"
+        },
+        {
+          "title": "Bilanci preventivi 2018",
+          "url": "https://www.inps.it/it/it/dati-e-bilanci/bilanci--rendiconti-e-flussi-finanziari/bilanci-preventivi/2018.html"
+        },
+        {
+          "title": "Bilanci preventivi 2017",
+          "url": "https://www.inps.it/it/it/dati-e-bilanci/bilanci--rendiconti-e-flussi-finanziari/bilanci-preventivi/2017.html"
+        },
+        {
+          "title": "Bilanci preventivi 2016",
+          "url": "https://www.inps.it/it/it/dati-e-bilanci/bilanci--rendiconti-e-flussi-finanziari/bilanci-preventivi/2016.html"
+        }
+      ],
+      "status": "candidates_only",
+      "calendar_parser": {
+        "status": "parsed_candidates",
+        "attempts": [
+          {
+            "method": "observatory_table",
+            "status": "parsed",
+            "rows": 52
+          }
+        ],
+        "candidate_count": 5
+      },
+      "dated_candidates": [
+        {
+          "institution": "INPS",
+          "title": "Osservatorio Lavoratori dipendenti e indipendenti – 2014 - 2025",
+          "date": "2026-12-15",
+          "url": "https://www.inps.it/it/it/dati-e-bilanci/osservatori-statistici-e-altre-statistiche/calendario-osservatori-statistici.html",
+          "method": "html_table",
+          "evidence": "Osservatorio Lavoratori dipendenti e indipendenti | 2014 - 2025 | Martedì - 15",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "INPS",
+          "title": "Osservatorio Assegno Unico Universale - Appendice statistica – Gennaio 2025 - Ottobre 2026",
+          "date": "2026-12-16",
+          "url": "https://www.inps.it/it/it/dati-e-bilanci/osservatori-statistici-e-altre-statistiche/calendario-osservatori-statistici.html",
+          "method": "html_table",
+          "evidence": "Osservatorio Assegno Unico Universale - Appendice statistica | Gennaio 2025 - Ottobre 2026 | Mercoledì - 16",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "INPS",
+          "title": "Osservatorio sul mercato del lavoro - Assunzioni, trasformazioni e cessazioni di rapporti di lavoro - Dati cartacei – 2025 – Settembre 2026",
+          "date": "2026-12-22",
+          "url": "https://www.inps.it/it/it/dati-e-bilanci/osservatori-statistici-e-altre-statistiche/calendario-osservatori-statistici.html",
+          "method": "html_table",
+          "evidence": "Osservatorio sul mercato del lavoro - Assunzioni, trasformazioni e cessazioni di rapporti di lavoro - Dati cartacei | 2025 – Settembre 2026 | Martedì - 22",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "INPS",
+          "title": "Osservatorio sul mercato del lavoro - Assunzioni, trasformazioni e cessazioni di rapporti di lavoro - Dati navigabili – 2014 – Settembre 2026",
+          "date": "2026-12-22",
+          "url": "https://www.inps.it/it/it/dati-e-bilanci/osservatori-statistici-e-altre-statistiche/calendario-osservatori-statistici.html",
+          "method": "html_table",
+          "evidence": "Osservatorio sul mercato del lavoro - Assunzioni, trasformazioni e cessazioni di rapporti di lavoro - Dati navigabili | 2014 – Settembre 2026 | Martedì - 22",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "INPS",
+          "title": "Prestazioni a sostegno della famiglia (ANF, Maternità, L.104/92) – 2021 - 2025",
+          "date": "2026-12-23",
+          "url": "https://www.inps.it/it/it/dati-e-bilanci/osservatori-statistici-e-altre-statistiche/calendario-osservatori-statistici.html",
+          "method": "html_table",
+          "evidence": "Prestazioni a sostegno della famiglia (ANF, Maternità, L.104/92) | 2021 - 2025 | Mercoledì - 23",
+          "source_status": "unknown"
+        }
+      ],
+      "cancelled_candidates": []
+    },
+    {
+      "institution": "MLPS",
+      "entry_url": "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/Pagine/default",
+      "links": [
+        {
+          "title": "Salta al contenuto principale",
+          "url": "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/Pagine/default"
+        },
+        {
+          "title": "Comunicati",
+          "url": "https://www.lavoro.gov.it/stampa-e-media/Comunicati/Pagine/Comunicati"
+        },
+        {
+          "title": "Eventi e Fiere",
+          "url": "https://www.lavoro.gov.it/stampa-e-media/Eventi-e-Fiere/Pagine/notizie"
+        },
+        {
+          "title": "Rapporti di lavoro e relazioni industriali",
+          "url": "https://www.lavoro.gov.it/temi-e-priorita/rapporti-di-lavoro-e-relazioni-industriali/Pagine/default"
+        },
+        {
+          "title": "Studi rilevanti",
+          "url": "https://www.lavoro.gov.it/osservatorio-adozione-sistemi-intelligenza-artificiale/pagine/studi-rilevanti"
+        },
+        {
+          "title": "Rapporto periodico personale maschile e femminile",
+          "url": "https://www.lavoro.gov.it/strumenti-e-servizi/rapporto-periodico-situazione-personale/Pagine/default"
+        },
+        {
+          "title": "Calendario di diffusione dati di fonte SISCO",
+          "url": "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/calendario-diffusione-dati-sisco-2026"
+        },
+        {
+          "title": "Report sui premi di produttività al 16 novembre 2026",
+          "url": "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/report-sui-premi-di-produttivita-al-16-novembre-2026"
+        },
+        {
+          "title": "Nota CO II trimestre 2026",
+          "url": "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/nota-co-ii-trimestre-2026"
+        },
+        {
+          "title": "Sintesi nota CO II trimestre 2026",
+          "url": "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/sintesi-nota-co-ii-trimestre-2026"
+        },
+        {
+          "title": "Allegato II Trimestre 2026",
+          "url": "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/allegato-ii-trimestre-2026"
+        },
+        {
+          "title": "26-10-15_Monitoraggio_deposito_contratti_.pdf",
+          "url": "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/26-10-15_monitoraggio_deposito_contratti_.pdf"
+        },
+        {
+          "title": "Report sui premi di produttività al 15 settembre 2026",
+          "url": "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/report-sui-premi-di-produttivita-al-15-settembre-2026"
+        },
+        {
+          "title": "Rapporto annuale sulle Comunicazioni obbligatorie 2026",
+          "url": "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/rapporto-annuale-sulle-comunicazioni-obbligatorie-2026"
+        },
+        {
+          "title": "Appendice figure tavole rapporto annuale CO 2026",
+          "url": "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/appendice-figure-tavole-rapporto-annuale-co-2026"
+        },
+        {
+          "title": "Rapporto annuale CO 2026 figure tavole",
+          "url": "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/rapporto-annuale-co-2026-figure-tavole"
+        },
+        {
+          "title": "Nota CO I trimestre 2026",
+          "url": "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/nota-co-i-trimestre-2026"
+        },
+        {
+          "title": "Sintesi nota CO I trimestre 2026",
+          "url": "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/sintesi-nota-co-i-trimestre-2026"
+        },
+        {
+          "title": "Allegato I Trimestre 2026",
+          "url": "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/allegato-i-trimestre-2026"
+        },
+        {
+          "title": "Report sui premi di produttività al 15 luglio 2026",
+          "url": "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/report-sui-premi-di-produttivita-al-15-luglio-2026"
+        },
+        {
+          "title": "XVI Rapporto Gli stranieri nel mercato del lavoro in Italia 2026 - rev",
+          "url": "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/xvi-rapporto-mdl-stranieri-2026-rev"
+        },
+        {
+          "title": "Sintesi XVI Rapporto Gli stranieri nel mercato del lavoro in Italia 2026 - rev",
+          "url": "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/sintesi-xvi-rapporto-mdl-stranieri-2026-rev"
+        },
+        {
+          "title": "Report sui premi di produttività al 15 giugno 2026",
+          "url": "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/report-sui-premi-di-produttivita-al-15-giugno-2026"
+        },
+        {
+          "title": "Nota CO IV trimestre 2025",
+          "url": "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/nota-co-iv-trimestre-2025"
+        },
+        {
+          "title": "Sintesi nota CO IV trimestre 2025",
+          "url": "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/sintesi-nota-co-iv-trimestre-2025"
+        },
+        {
+          "title": "Allegato IV trimestre 2025",
+          "url": "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/allegato-iv-trimestre-2025"
+        },
+        {
+          "title": "Report sui premi di produttivita al 15 maggio 2026.pdf",
+          "url": "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/report-sui-premi-di-produttivita-al-15-maggio-2026.pdf"
+        },
+        {
+          "title": "Report sui premi di produttivita al 15 aprile 2026.pdf",
+          "url": "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/report-sui-premi-di-produttivita-al-15-aprile-2026.pdf"
+        },
+        {
+          "title": "Rapporto ISEE 2024",
+          "url": "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/rapporto-isee-2024"
+        },
+        {
+          "title": "Executive Summary Rapporto ISEE 2024",
+          "url": "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/executive-summary-rapporto-isee-2024"
+        },
+        {
+          "title": "Appendice Territoriale Rapporto ISEE 2024 - versione PDF",
+          "url": "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/appendice-territoriale-rapporto-isee-2024-versione-pdf"
+        },
+        {
+          "title": "Appendice Territoriale Rapporto ISEE 2024 - versione Excel",
+          "url": "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/appendice-territoriale-rapporto-isee-2024-versione-excel"
+        },
+        {
+          "title": "Report sui Premi di Produttività al 16 marzo 2026",
+          "url": "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/report-sui-premi-di-produttivita-al-16-marzo-2026"
+        },
+        {
+          "title": "La presenza dei migranti nelle aree metropolitane, anno 2025",
+          "url": "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/la-presenza-dei-migranti-nelle-aree-metropolitane-anno-2025"
+        },
+        {
+          "title": "Nota CO III trimestre 2025",
+          "url": "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/nota-co-iii-trimestre-2025"
+        }
+      ],
+      "status": "candidates_only",
+      "calendar_parser": {
+        "status": "no_dated_candidates",
+        "attempts": [
+          {
+            "method": "sisco_pdf_2026",
+            "status": "parsed",
+            "rows": 5
+          },
+          {
+            "method": "sisco_pdf_2027",
+            "status": "error",
+            "error": "HTTPError",
+            "http_status": 404
+          }
+        ],
+        "candidate_count": 0
+      },
+      "dated_candidates": [],
+      "cancelled_candidates": []
+    },
+    {
+      "institution": "INAPP",
+      "entry_url": "https://www.inapp.gov.it/eventi",
+      "links": [
+        {
+          "title": "Salta al contenuto",
+          "url": "https://www.inapp.gov.it/eventi"
+        },
+        {
+          "title": "EN",
+          "url": "https://www.inapp.gov.it/en/inapp-events"
+        },
+        {
+          "title": "Pubblicazioni",
+          "url": "https://www.inapp.gov.it/pubblicazioni"
+        },
+        {
+          "title": "Notizie",
+          "url": "https://www.inapp.gov.it/comunicazione/notizie"
+        },
+        {
+          "title": "Newsletter",
+          "url": "https://www.inapp.gov.it/comunicazione/newsletter"
+        },
+        {
+          "title": "eventi esterni",
+          "url": "https://www.inapp.gov.it/eventi-esterni-partecipazione-inapp"
+        },
+        {
+          "title": "Consulta l'archivio",
+          "url": "https://www.inapp.gov.it/archivio-eventi"
+        },
+        {
+          "title": "Vai al calendario",
+          "url": "https://www.inapp.gov.it/calendario"
+        },
+        {
+          "title": "18 Dic 2026 INFODAY KA220 - VET I Partenariati di cooperazione - Invito a presentare proposte 2027 10:00 - 12:00 Online",
+          "url": "https://www.inapp.gov.it/eventi/infoday-ka220"
+        },
+        {
+          "title": "16 Dic 2026 I settori con maggiore mismatch tra domanda e offerta: il contributo del Programma Erasmus+ VET Auditorium Inapp - Roma 09:30 - 14:30 In presenza",
+          "url": "https://www.inapp.gov.it/eventi/i-settori-con-maggiore-mismatch"
+        },
+        {
+          "title": "15 Dic 2026 Gender Policy Report 2026 Auditorium Inapp - Roma 10:00 - 13:00 In presenza e online",
+          "url": "https://www.inapp.gov.it/eventi/gender-policy-report-2026"
+        },
+        {
+          "title": "14 Dic 2026 IA e ambienti informativi strutturati Auditorium Inapp - Roma 10:00 - 12:00 In presenza e online",
+          "url": "https://www.inapp.gov.it/eventi/ia-e-ambienti-informativi-strutturati-la-valorizzazione-della-conoscenza-pubblica-e-il-supporto-allintelligenza-collettiva"
+        },
+        {
+          "title": "11 Dic 2026 INFODAY KA122 - VET I progetti a breve termine per la mobilità di discenti e personale nell’istruzione e formazione professionale 10:30 - 12:30 Online",
+          "url": "https://www.inapp.gov.it/eventi/infoday-ka122"
+        },
+        {
+          "title": "10 Dic 2026 Comunità di apprendimento con gli Enti del Terzo settore e con gli enti territoriali sull’amministrazione condivisa Roma 14:30 - 18:30 In presenza",
+          "url": "https://www.inapp.gov.it/eventi/comunita-di-apprendimento"
+        },
+        {
+          "title": "10 Dic 2026 INFODAY KA210 - VET I Partenariati su scala ridotta nell’istruzione e formazione professionale - Invito a presentare proposte 2027 10:00 - 12:00 Online",
+          "url": "https://www.inapp.gov.it/eventi/infoday-ka210"
+        },
+        {
+          "title": "10 Dic 2026 Dalle politiche alle esperienze territoriali. Processi innovativi nei servizi sociali e nei centri per l’impiego Auditorium Inapp - Roma 09:15 - 16:30 In presenza e online",
+          "url": "https://www.inapp.gov.it/eventi/dalle-politiche-alle-esperienze-territoriali-processi-innovativi-nei-servizi-sociali-e-nei-centri-per-limpiego"
+        },
+        {
+          "title": "Responsabile del procedimento di pubblicazione",
+          "url": "https://www.inapp.gov.it/responsabile-del-procedimento-di-pubblicazione/"
+        }
+      ],
+      "status": "candidates_only",
+      "calendar_parser": {
+        "status": "not_configured",
+        "attempts": []
+      },
+      "dated_candidates": [],
+      "cancelled_candidates": []
+    },
+    {
+      "institution": "Unioncamere",
+      "entry_url": "https://excelsior.unioncamere.net/",
+      "links": [
+        {
+          "title": "2026",
+          "url": "https://excelsior.unioncamere.net/pubblicazioni/2026"
+        },
+        {
+          "title": "2025",
+          "url": "https://excelsior.unioncamere.net/pubblicazioni/2025"
+        },
+        {
+          "title": "2024",
+          "url": "https://excelsior.unioncamere.net/pubblicazioni/2024"
+        },
+        {
+          "title": "2023",
+          "url": "https://excelsior.unioncamere.net/pubblicazioni/2023"
+        },
+        {
+          "title": "2022",
+          "url": "https://excelsior.unioncamere.net/pubblicazioni/2022"
+        },
+        {
+          "title": "2021",
+          "url": "https://excelsior.unioncamere.net/pubblicazioni/2021"
+        },
+        {
+          "title": "2020",
+          "url": "https://excelsior.unioncamere.net/pubblicazioni/2020"
+        },
+        {
+          "title": "2019",
+          "url": "https://excelsior.unioncamere.net/pubblicazioni/2019"
+        },
+        {
+          "title": "2018",
+          "url": "https://excelsior.unioncamere.net/pubblicazioni/2018"
+        },
+        {
+          "title": "2017",
+          "url": "https://excelsior.unioncamere.net/pubblicazioni/2017"
+        },
+        {
+          "title": "Classificazione dei titoli di studio",
+          "url": "https://excelsior.unioncamere.net/sites/default/files/documenti/Appendice_Livelli_Istruzione.pdf"
+        },
+        {
+          "title": "Tutte le notizie",
+          "url": "https://excelsior.unioncamere.net/tutte-le-notizie"
+        },
+        {
+          "title": "",
+          "url": "https://excelsior.unioncamere.net/pubblicazioni/2025/previsioni-dei-fabbisogni-occupazionali-e-professionali-italia-medio-termine2025"
+        },
+        {
+          "title": "",
+          "url": "https://excelsior.unioncamere.net/notizie/lavoro-452mila-entrate-programmate-dalle-imprese-novembre-21-il-mezzogiorno-cresce-del-36"
+        },
+        {
+          "title": "Tutte le pubblicazioni >",
+          "url": "https://excelsior.unioncamere.net/"
+        },
+        {
+          "title": "Lavoro 2026: crescono le richieste di laureati e diplomati, ma le competenze restano difficili da trovare",
+          "url": "https://excelsior.unioncamere.net/notizie/lavoro-2026-crescono-le-richieste-di-laureati-e-diplomati-ma-le-competenze-restano"
+        },
+        {
+          "title": "Scegliere il proprio futuro: la nuova sezione Orientamento di Excelsior",
+          "url": "https://excelsior.unioncamere.net/notizie/scegliere-il-proprio-futuro-la-nuova-sezione-orientamento-di-excelsior"
+        },
+        {
+          "title": "Anticipare i fabbisogni, costruire competenze: a Roma il Convegno Excelsior sul futuro del lavoro",
+          "url": "https://excelsior.unioncamere.net/notizie/anticipare-i-fabbisogni-costruire-competenze-roma-il-convegno-excelsior-sul-futuro-del"
+        },
+        {
+          "title": "Nasce “Excelsior Racconta”: la nuova rubrica video dedicata al mercato del lavoro e alle competenze del futuro.",
+          "url": "https://excelsior.unioncamere.net/notizie/nasce-excelsior-racconta-la-nuova-rubrica-video-dedicata-al-mercato-del-lavoro-e-alle"
+        },
+        {
+          "title": "Lavoro: 539mila entrate programmate dalle imprese a ottobre (+3,7%). Crescono turismo, agricoltura e servizi di supporto.",
+          "url": "https://excelsior.unioncamere.net/notizie/lavoro-539mila-entrate-programmate-dalle-imprese-ottobre-37-crescono-turismo-agricoltura-e"
+        }
+      ],
+      "status": "candidates_only",
+      "calendar_parser": {
+        "status": "not_configured",
+        "attempts": []
+      },
+      "dated_candidates": [],
+      "cancelled_candidates": []
+    },
+    {
+      "institution": "INAIL",
+      "entry_url": "https://dati.inail.it/portale/it/gli-open-data-inail/calendario-pubblicazioni.html",
+      "links": [
+        {
+          "title": "Vai al menu principale",
+          "url": "https://dati.inail.it/portale/it/gli-open-data-inail/calendario-pubblicazioni.html"
+        }
+      ],
+      "status": "candidates_only",
+      "calendar_parser": {
+        "status": "not_configured",
+        "attempts": []
+      },
+      "dated_candidates": [],
+      "cancelled_candidates": []
+    },
+    {
+      "institution": "ILO",
+      "entry_url": "https://ilostat.ilo.org/resources/calendar/",
+      "links": [],
+      "status": "error",
+      "error": "HTTPError",
+      "calendar_parser": {
+        "status": "not_configured",
+        "attempts": []
+      },
+      "dated_candidates": [],
+      "cancelled_candidates": []
+    },
+    {
+      "institution": "Banca d’Italia",
+      "entry_url": "https://www.bancaditalia.it/media/agenda/index.html",
+      "links": [
+        {
+          "title": "Vai al contenuto principale",
+          "url": "https://www.bancaditalia.it/media/agenda/index.html"
+        },
+        {
+          "title": "EN Go to english version",
+          "url": "https://www.bancaditalia.it/media/agenda/index.html?com.dotmarketing.htmlpage.language=1"
+        },
+        {
+          "title": "Relazione sulla gestione e sulla sostenibilità",
+          "url": "https://www.bancaditalia.it/pubblicazioni/relazione-gest-sostenibilita/index.html"
+        },
+        {
+          "title": "Ricerca, statistiche e relazioni internazionali",
+          "url": "https://www.bancaditalia.it/compiti/ricerca-economica/index.html"
+        },
+        {
+          "title": "Mostre ed eventi",
+          "url": "https://www.bancaditalia.it/servizi-cittadino/mostre-ed-eventi/index.html"
+        },
+        {
+          "title": "Vai alla pagina Pubblicazioni",
+          "url": "https://www.bancaditalia.it/pubblicazioni/index.html"
+        },
+        {
+          "title": "Agenda delle pubblicazioni (si apre in una nuova finestra)",
+          "url": "https://www.bancaditalia.it/media/agenda/index.html?agenda-filter=pubblicazioni&filter=pubblicazioni"
+        },
+        {
+          "title": "Pubblicazioni istituzionali",
+          "url": "https://www.bancaditalia.it/pubblicazioni/menu/pubblicazioni-istituzionali.html"
+        },
+        {
+          "title": "Interventi",
+          "url": "https://www.bancaditalia.it/pubblicazioni/menu/interventi-memorie.html"
+        },
+        {
+          "title": "Ricerca e analisi",
+          "url": "https://www.bancaditalia.it/pubblicazioni/menu/ricerca-analisi.html"
+        },
+        {
+          "title": "Educazione finanziaria",
+          "url": "https://www.bancaditalia.it/pubblicazioni/menu/educazione-finanziaria.html"
+        },
+        {
+          "title": "Pubblicazioni BCE",
+          "url": "https://www.bancaditalia.it/pubblicazioni/menu/pubblicazioni-bce.html"
+        },
+        {
+          "title": "Pubblicazioni statistiche",
+          "url": "https://www.bancaditalia.it/pubblicazioni/menu/statistiche.html"
+        },
+        {
+          "title": "Pubblicazioni dismesse",
+          "url": "https://www.bancaditalia.it/pubblicazioni/menu/pubblicazioni-dismesse.html"
+        },
+        {
+          "title": "Vai alla pagina Pubblicazioni",
+          "url": "https://www.bancaditalia.it/pubblicazioni/"
+        },
+        {
+          "title": "Ordinamento categorico",
+          "url": "https://www.bancaditalia.it/pubblicazioni/pubblicazioni-per-categoria.html"
+        },
+        {
+          "title": "Ordinamento alfabetico",
+          "url": "https://www.bancaditalia.it/pubblicazioni/elenco-alfabetico-pubblicazioni.html"
+        },
+        {
+          "title": "Vai alla pagina Statistiche",
+          "url": "https://www.bancaditalia.it/statistiche/"
+        },
+        {
+          "title": "Vai al Portale delle Statistiche (si apre in una nuova finestra)",
+          "url": "https://statistiche.bancaditalia.it/"
+        },
+        {
+          "title": "Banche, moneta e istituzioni finanziarie",
+          "url": "https://www.bancaditalia.it/statistiche/tematiche/moneta-intermediari-finanza/index.html"
+        },
+        {
+          "title": "Mercato finanziario",
+          "url": "https://www.bancaditalia.it/statistiche/tematiche/mercati/index.html"
+        },
+        {
+          "title": "Conti finanziari, patrimoniali e distributivi",
+          "url": "https://www.bancaditalia.it/statistiche/tematiche/conti-patrimoniali/index.html"
+        },
+        {
+          "title": "Rapporti con l'Estero",
+          "url": "https://www.bancaditalia.it/statistiche/tematiche/rapporti-estero/index.html"
+        },
+        {
+          "title": "Finanza pubblica",
+          "url": "https://www.bancaditalia.it/statistiche/tematiche/finanza-pubblica/index.html"
+        },
+        {
+          "title": "Famiglie",
+          "url": "https://www.bancaditalia.it/statistiche/tematiche/famiglie/index.html"
+        },
+        {
+          "title": "Imprese",
+          "url": "https://www.bancaditalia.it/statistiche/tematiche/imprese/index.html"
+        },
+        {
+          "title": "Attività economica e prezzi",
+          "url": "https://www.bancaditalia.it/statistiche/tematiche/attivita-economica-prezzi/index.html"
+        },
+        {
+          "title": "Sistema dei pagamenti",
+          "url": "https://www.bancaditalia.it/statistiche/tematiche/statistiche-sistema-pagamenti/index.html"
+        },
+        {
+          "title": "Informazioni generali sulla raccolta dati",
+          "url": "https://www.bancaditalia.it/statistiche/raccolta-dati/informazioni-generali/index.html"
+        },
+        {
+          "title": "Segnalazioni creditizie e finanziarie",
+          "url": "https://www.bancaditalia.it/statistiche/raccolta-dati/segnalazioni/index.html"
+        },
+        {
+          "title": "Centrale dei rischi",
+          "url": "https://www.bancaditalia.it/statistiche/raccolta-dati/centrale-rischi/index.html"
+        },
+        {
+          "title": "Direct reporting e altre statistiche sull'estero",
+          "url": "https://www.bancaditalia.it/statistiche/raccolta-dati/direct-reporting/index.html"
+        },
+        {
+          "title": "Indagini su famiglie",
+          "url": "https://www.bancaditalia.it/statistiche/raccolta-dati/indagini-famiglie/index.html"
+        },
+        {
+          "title": "Indagine triennale derivati",
+          "url": "https://www.bancaditalia.it/statistiche/raccolta-dati/indagine-derivati/index.html"
+        },
+        {
+          "title": "Sistema informativo statistico",
+          "url": "https://www.bancaditalia.it/statistiche/raccolta-dati/sistema-informativo-statistico/index.html"
+        }
+      ],
+      "status": "candidates_only",
+      "calendar_parser": {
+        "status": "parsed_candidates",
+        "attempts": [
+          {
+            "method": "monthly_agenda_2026_12",
+            "status": "parsed",
+            "rows": 31
+          },
+          {
+            "method": "monthly_agenda_2027_01",
+            "status": "parsed",
+            "rows": 41
+          }
+        ],
+        "candidate_count": 23
+      },
+      "dated_candidates": [
+        {
+          "institution": "Banca d’Italia",
+          "title": "Innovazione su misura: testare, scalare e finanziare le idee del futuro",
+          "date": "2026-12-14",
+          "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+          "method": "monthly_agenda",
+          "evidence": "14 Dicembre Convegni Innovazione su misura: testare, scalare e finanziare le idee del futuro Roma",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Banca d’Italia",
+          "title": "VI workshop di finanza pubblica locale",
+          "date": "2026-12-14",
+          "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+          "method": "monthly_agenda",
+          "evidence": "14 Dicembre Convegni VI workshop di finanza pubblica locale Roma",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Banca d’Italia",
+          "title": "Debito delle Amministrazioni centrali",
+          "date": "2026-12-15",
+          "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+          "method": "monthly_agenda",
+          "evidence": "15 Dicembre Statistiche Debito delle Amministrazioni centrali Roma",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Banca d’Italia",
+          "title": "Debito lordo delle Amministrazioni pubbliche",
+          "date": "2026-12-15",
+          "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+          "method": "monthly_agenda",
+          "evidence": "15 Dicembre Statistiche Debito lordo delle Amministrazioni pubbliche Roma",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Banca d’Italia",
+          "title": "Finanza pubblica: fabbisogno e debito",
+          "date": "2026-12-15",
+          "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+          "method": "monthly_agenda",
+          "evidence": "15 Dicembre Pubblicazioni Finanza pubblica: fabbisogno e debito Roma",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Banca d’Italia",
+          "title": "Le riserve ufficiali e la liquidità in valuta estera dell'Italia",
+          "date": "2026-12-15",
+          "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+          "method": "monthly_agenda",
+          "evidence": "15 Dicembre Statistiche Le riserve ufficiali e la liquidità in valuta estera dell'Italia Roma",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Banca d’Italia",
+          "title": "Mercato finanziario",
+          "date": "2026-12-15",
+          "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+          "method": "monthly_agenda",
+          "evidence": "15 Dicembre Pubblicazioni Mercato finanziario Roma",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Banca d’Italia",
+          "title": "Bilancia dei pagamenti della tecnologia",
+          "date": "2026-12-16",
+          "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+          "method": "monthly_agenda",
+          "evidence": "16 Dicembre Pubblicazioni Bilancia dei pagamenti della tecnologia Roma",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Banca d’Italia",
+          "title": "Riunione del Consiglio direttivo della BCE (politica monetaria)",
+          "date": "2026-12-16",
+          "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+          "method": "monthly_agenda",
+          "evidence": "16 Dic 17 Dic Appuntamenti Riunione del Consiglio direttivo della BCE (politica monetaria) Francoforte",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Banca d’Italia",
+          "title": "Bilancia dei pagamenti e posizione patrimoniale sull'estero",
+          "date": "2026-12-18",
+          "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+          "method": "monthly_agenda",
+          "evidence": "18 Dicembre Pubblicazioni Bilancia dei pagamenti e posizione patrimoniale sull'estero Roma",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Banca d’Italia",
+          "title": "Indicatori di solidità finanziaria",
+          "date": "2026-12-21",
+          "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+          "method": "monthly_agenda",
+          "evidence": "21 Dicembre Statistiche Indicatori di solidità finanziaria Roma",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Banca d’Italia",
+          "title": "Moneta e altre informazioni sul bilancio delle IFM residenti in Italia",
+          "date": "2026-12-30",
+          "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+          "method": "monthly_agenda",
+          "evidence": "30 Dicembre Statistiche Moneta e altre informazioni sul bilancio delle IFM residenti in Italia Roma",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Banca d’Italia",
+          "title": "Banche e istituzioni finanziarie: condizioni e rischiosità del credito per settori e territori",
+          "date": "2026-12-31",
+          "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+          "method": "monthly_agenda",
+          "evidence": "31 Dicembre Pubblicazioni Banche e istituzioni finanziarie: condizioni e rischiosità del credito per settori e territori Roma",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Banca d’Italia",
+          "title": "Banche e istituzioni finanziarie: finanziamenti e raccolta per settori e territori",
+          "date": "2026-12-31",
+          "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+          "method": "monthly_agenda",
+          "evidence": "31 Dicembre Pubblicazioni Banche e istituzioni finanziarie: finanziamenti e raccolta per settori e territori Roma",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Banca d’Italia",
+          "title": "Debito estero dell'Italia",
+          "date": "2026-12-31",
+          "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+          "method": "monthly_agenda",
+          "evidence": "31 Dicembre Statistiche Debito estero dell'Italia Roma",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Banca d’Italia",
+          "title": "Posizione patrimoniale sull'estero dell'Italia",
+          "date": "2026-12-31",
+          "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+          "method": "monthly_agenda",
+          "evidence": "31 Dicembre Statistiche Posizione patrimoniale sull'estero dell'Italia Roma",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Banca d’Italia",
+          "title": "Tavole mensili di Banche e istituzioni finanziarie: finanziamenti e raccolta per settori e territori",
+          "date": "2026-12-31",
+          "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+          "method": "monthly_agenda",
+          "evidence": "31 Dicembre Statistiche Tavole mensili di Banche e istituzioni finanziarie: finanziamenti e raccolta per settori e territori Roma",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Banca d’Italia",
+          "title": "Ita-coin",
+          "date": "2027-01-05",
+          "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2027&mese_pubblicazione=01",
+          "method": "monthly_agenda",
+          "evidence": "5 Gennaio Statistiche Ita-coin Roma",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Banca d’Italia",
+          "title": "€-coin",
+          "date": "2027-01-05",
+          "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2027&mese_pubblicazione=01",
+          "method": "monthly_agenda",
+          "evidence": "5 Gennaio Statistiche €-coin Roma",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Banca d’Italia",
+          "title": "Le riserve ufficiali della Banca d'Italia",
+          "date": "2027-01-07",
+          "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2027&mese_pubblicazione=01",
+          "method": "monthly_agenda",
+          "evidence": "7 Gennaio Statistiche Le riserve ufficiali della Banca d'Italia Roma",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Banca d’Italia",
+          "title": "Gli aggregati di bilancio della Banca d'Italia",
+          "date": "2027-01-11",
+          "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2027&mese_pubblicazione=01",
+          "method": "monthly_agenda",
+          "evidence": "11 Gennaio Statistiche Gli aggregati di bilancio della Banca d'Italia Roma",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Banca d’Italia",
+          "title": "Rimesse verso l'estero dei lavoratori stranieri",
+          "date": "2027-01-11",
+          "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2027&mese_pubblicazione=01",
+          "method": "monthly_agenda",
+          "evidence": "11 Gennaio Statistiche Rimesse verso l'estero dei lavoratori stranieri Roma",
+          "source_status": "unknown"
+        },
+        {
+          "institution": "Banca d’Italia",
+          "title": "Rimesse verso l'estero degli immigrati in Italia",
+          "date": "2027-01-12",
+          "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2027&mese_pubblicazione=01",
+          "method": "monthly_agenda",
+          "evidence": "12 Gennaio Statistiche Rimesse verso l'estero degli immigrati in Italia Roma",
+          "source_status": "unknown"
+        }
+      ],
+      "cancelled_candidates": []
+    },
+    {
+      "institution": "MEF",
+      "entry_url": "https://finanze.gov.it/",
+      "links": [
+        {
+          "title": "Documenti e report di economia e finanza",
+          "url": "https://www.finanze.gov.it/it/il-dipartimento/Documenti-e-report-di-economia-e-finanza/"
+        },
+        {
+          "title": "Borse di studio e formazione",
+          "url": "https://www.finanze.gov.it/it/il-dipartimento/concorsi-e-formazione/"
+        },
+        {
+          "title": "Eventi",
+          "url": "https://www.finanze.gov.it/it/il-dipartimento/Eventi/"
+        },
+        {
+          "title": "Dati e Statistiche",
+          "url": "https://www.finanze.gov.it/it/"
+        },
+        {
+          "title": "Vai alla sezione Dati e Statistiche",
+          "url": "https://www.finanze.gov.it/it/statistiche-fiscali/"
+        },
+        {
+          "title": "Agevolazioni fiscali di carattere ambientale",
+          "url": "https://www.finanze.gov.it/it/statistiche-fiscali/agevolazioni-fiscali-di-carattere-ambientale/"
+        },
+        {
+          "title": "Dichiarazioni fiscali",
+          "url": "https://www.finanze.gov.it/it/statistiche-fiscali/DichiarazioniFiscali-/"
+        },
+        {
+          "title": "Fiscalità ambientale nella UE",
+          "url": "https://www.finanze.gov.it/it/statistiche-fiscali/fiscalitaambientalenellaue/"
+        },
+        {
+          "title": "Open data comunali: principali variabili IRPEF",
+          "url": "https://www.finanze.gov.it/it/statistiche-fiscali/open-data-comunale-principali-variabili-irpef/"
+        },
+        {
+          "title": "Osservatorio sulle partite IVA",
+          "url": "https://www.finanze.gov.it/it/statistiche-fiscali/osservatorio-sulle-partite-iva-/"
+        },
+        {
+          "title": "Indici Sintetici di Affidabilità - ex Studi di Settore",
+          "url": "https://www.finanze.gov.it/it/statistiche-fiscali/studi_settore/"
+        },
+        {
+          "title": "Capacità fiscale dei Comuni",
+          "url": "https://www.finanze.gov.it/it/statistiche-fiscali/capacita-fiscale-dei-comuni/"
+        },
+        {
+          "title": "Statistiche sul contenzioso tributario",
+          "url": "https://www.finanze.gov.it/it/statistiche-fiscali/statistiche-sul-contenzioso-tributario/"
+        },
+        {
+          "title": "Calendario delle pubblicazioni",
+          "url": "https://www.finanze.gov.it/it/statistiche-fiscali/calendario-delle-pubblicazioni/"
+        },
+        {
+          "title": "Gli immobili in Italia",
+          "url": "https://www.finanze.gov.it/it/statistiche-fiscali/gli-immobili-in-italia/"
+        },
+        {
+          "title": "Informative sulla privacy",
+          "url": "https://www.finanze.gov.it/it/statistiche-fiscali/Informative-sulla-privacy/"
+        },
+        {
+          "title": "Entrate tributarie ottobre 2026",
+          "url": "https://www.finanze.gov.it/it/archivi/notizie/dettaglio-notizie/Entrate-tributarie-ottobre-2026-00002/"
+        },
+        {
+          "title": "Decreto 3 dicembre 2026",
+          "url": "https://www.finanze.gov.it/it/archivi/notizie/dettaglio-notizie/Decreto-del-Vice-Ministro-delleconomia-e-delle-finanze-3-dicembre-2026/"
+        },
+        {
+          "title": "Consultazione pubblica",
+          "url": "https://www.finanze.gov.it/it/archivi/notizie/dettaglio-notizie/Consultazione-pubblica-00003/"
+        },
+        {
+          "title": "Entrate tributarie e contributive luglio, agosto e settembre 2026",
+          "url": "https://www.finanze.gov.it/it/archivi/notizie/dettaglio-notizie/Entrate-tributarie-e-contributive-luglio-agosto-e-settembre-2026/"
+        },
+        {
+          "title": "Circolare n. 2/DF del 19 novembre 2026",
+          "url": "https://www.finanze.gov.it/it/archivi/notizie/dettaglio-notizie/Circolare-n.-2-DF-del-19-novembre-2026/"
+        },
+        {
+          "title": "Leggi tutte le Notizie",
+          "url": "https://www.finanze.gov.it/it/archivi/notizie/"
+        },
+        {
+          "title": "Entrate tributarie internazionali settembre 2026",
+          "url": "https://www.finanze.gov.it/it/archivi/notizie/dettaglio-notizie/Entrate-tributarie-internazionali-settembre-2026-00002/"
+        },
+        {
+          "title": "Osservatorio sulle Partite IVA - terzo trimestre 2026",
+          "url": "https://www.finanze.gov.it/it/archivi/notizie/dettaglio-notizie/Osservatorio-sulle-partite-IVA-terzo-trimestre-2026/"
+        },
+        {
+          "title": "Vai al calendario completo",
+          "url": "https://www.finanze.gov.it/it/archivi/calendario-pubblicazioni/"
+        },
+        {
+          "title": "Nota di Aggiornamento DEF e Relazione economia non osservata",
+          "url": "https://www.finanze.gov.it/it/il-dipartimento/Documenti-e-report-di-economia-e-finanza/nota-di-aggiornamento-def-e-relazione-economia-non-osservata/"
+        },
+        {
+          "title": "Pubblicazioni fiscali di tipo economico-statistico",
+          "url": "https://www.finanze.gov.it/it/il-dipartimento/Documenti-e-report-di-economia-e-finanza/pubblicazioni-internazionali/"
+        }
+      ],
+      "status": "candidates_only",
+      "calendar_parser": {
+        "status": "not_configured",
+        "attempts": []
+      },
+      "dated_candidates": [],
+      "cancelled_candidates": []
+    },
+    {
+      "institution": "OECD",
+      "entry_url": "https://www.oecd.org/en/data/insights/statistical-releases/release-dates-for-oecd-statistics-news-releases.html",
+      "links": [],
+      "status": "error",
+      "error": "HTTPError",
+      "calendar_parser": {
+        "status": "not_configured",
+        "attempts": []
+      },
+      "dated_candidates": [],
+      "cancelled_candidates": []
+    },
+    {
+      "institution": "World Bank",
+      "entry_url": "https://www.worldbank.org/en/events/all",
+      "links": [
+        {
+          "title": "News",
+          "url": "https://www.worldbank.org/ext/en/news"
+        },
+        {
+          "title": "Events",
+          "url": "https://www.worldbank.org/en/events/all"
+        }
+      ],
+      "status": "candidates_only",
+      "calendar_parser": {
+        "status": "not_configured",
+        "attempts": []
+      },
+      "dated_candidates": [],
+      "cancelled_candidates": []
+    },
+    {
+      "institution": "CNEL",
+      "entry_url": "https://www.cnel.it/home/attivit%C3%A0-cnel",
+      "links": [
+        {
+          "title": "Recidiva zero. Studio, formazione e lavoro in carcere: dalle esperienze progettuali alle azioni di sistema.",
+          "url": "https://www.cnel.it/chi-siamo/xi-consiliatura/progetti-e-iniziative-xi-consiliatura/recidiva-zero-studio-formazione-e-lavoro-in-carcere-dalle-esperienze-progettuali-alle-azioni-di-sistema"
+        },
+        {
+          "title": "Edizione 2025",
+          "url": "https://www.cnel.it/chi-siamo/xi-consiliatura/progetti-e-iniziative-xi-consiliatura/recidiva-zero-studio-formazione-e-lavoro-in-carcere-dalle-esperienze-progettuali-alle-azioni-di-sistema/edizione-2025"
+        },
+        {
+          "title": "Edizione 2025 - Materiali e documenti",
+          "url": "https://www.cnel.it/chi-siamo/xi-consiliatura/progetti-e-iniziative-xi-consiliatura/recidiva-zero-studio-formazione-e-lavoro-in-carcere-dalle-esperienze-progettuali-alle-azioni-di-sistema/edizione-2025-materiali-e-documenti"
+        },
+        {
+          "title": "Edizione 2025 - Interventi dei relatori",
+          "url": "https://www.cnel.it/chi-siamo/xi-consiliatura/progetti-e-iniziative-xi-consiliatura/recidiva-zero-studio-formazione-e-lavoro-in-carcere-dalle-esperienze-progettuali-alle-azioni-di-sistema/edizione-2025-interventi-dei-relatori"
+        },
+        {
+          "title": "Edizione 2024",
+          "url": "https://www.cnel.it/chi-siamo/xi-consiliatura/progetti-e-iniziative-xi-consiliatura/recidiva-zero-studio-formazione-e-lavoro-in-carcere-dalle-esperienze-progettuali-alle-azioni-di-sistema/edizione-2024"
+        },
+        {
+          "title": "Edizione 2024 - Materiali e documenti",
+          "url": "https://www.cnel.it/chi-siamo/xi-consiliatura/progetti-e-iniziative-xi-consiliatura/recidiva-zero-studio-formazione-e-lavoro-in-carcere-dalle-esperienze-progettuali-alle-azioni-di-sistema/edizione-2024-materiali-e-documenti"
+        },
+        {
+          "title": "Edizione 2024 - Interventi dei relatori",
+          "url": "https://www.cnel.it/chi-siamo/xi-consiliatura/progetti-e-iniziative-xi-consiliatura/recidiva-zero-studio-formazione-e-lavoro-in-carcere-dalle-esperienze-progettuali-alle-azioni-di-sistema/edizione-2024-interventi-dei-relatori"
+        },
+        {
+          "title": "Notizie",
+          "url": "https://www.cnel.it/chi-siamo/xi-consiliatura/xi-consiliatura-commissioni-e-organismi/commissioni/commissione-politiche-sociali-sviluppo-sostenibile-terzo-settore/consulta-nazionale-per-la-sicurezza-stradale-e-la-mobilita-sostenibile/notizie"
+        },
+        {
+          "title": "Attività e Notizie Conferenza",
+          "url": "https://www.cnel.it/chi-siamo/xi-consiliatura/xi-consiliatura-commissioni-e-organismi/commissioni/commissione-politiche-dell'unione-europea-e-cooperazione-internazionale/conferenza-sul-futuro-delleuropa/attivita-e-notizie-conferenza"
+        },
+        {
+          "title": "Patrocini e Eventi",
+          "url": "https://www.cnel.it/chi-siamo/patrocini-e-eventi"
+        },
+        {
+          "title": "Bilancio preventivo e consuntivo",
+          "url": "https://www.cnel.it/chi-siamo/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo"
+        },
+        {
+          "title": "Sovvenzioni, contributi, borse di studio, sussidi, tirocini, vantaggi economici",
+          "url": "https://www.cnel.it/chi-siamo/amministrazione-trasparente/sovvenzioni-contributi-borse-di-studio-sussidi-tirocini-vantaggi-economici"
+        },
+        {
+          "title": "Criteri e modalità",
+          "url": "https://www.cnel.it/chi-siamo/amministrazione-trasparente/sovvenzioni-contributi-borse-di-studio-sussidi-tirocini-vantaggi-economici/criteri-e-modalita"
+        },
+        {
+          "title": "Atti di concessione",
+          "url": "https://www.cnel.it/chi-siamo/amministrazione-trasparente/sovvenzioni-contributi-borse-di-studio-sussidi-tirocini-vantaggi-economici/atti-di-concessione"
+        },
+        {
+          "title": "Borse di studio e tirocini",
+          "url": "https://www.cnel.it/chi-siamo/amministrazione-trasparente/sovvenzioni-contributi-borse-di-studio-sussidi-tirocini-vantaggi-economici/borse-di-studio-e-tirocini"
+        },
+        {
+          "title": "Prospetti e report dei CCNL depositati",
+          "url": "https://www.cnel.it/archivio-contratti/prospetti-e-report-dei-ccnl-depositati"
+        },
+        {
+          "title": "Prospetti mensili dei CCNL depositati",
+          "url": "https://www.cnel.it/archivio-contratti/prospetti-e-report-dei-ccnl-depositati/prospetti-mensili-dei-ccnl-depositati"
+        },
+        {
+          "title": "Report CCNL vigenti",
+          "url": "https://www.cnel.it/archivio-contratti/prospetti-e-report-dei-ccnl-depositati/report-ccnl-vigenti"
+        },
+        {
+          "title": "Reports Contratti di Solidarietà",
+          "url": "https://www.cnel.it/archivio-contratti/prospetti-e-report-dei-ccnl-depositati/reports-contratti-di-solidarietà"
+        },
+        {
+          "title": "Rapporti istituzionali di Enti e Istituzioni pubbliche",
+          "url": "https://www.cnel.it/banca-dati-lavoro/banca-dati-sul-mercato-del-lavoro/rapporti-istituzionali-di-enti-e-istituzioni-pubbliche"
+        },
+        {
+          "title": "Rapporti istituzionali di Enti e Istituzioni private",
+          "url": "https://www.cnel.it/banca-dati-lavoro/banca-dati-sul-mercato-del-lavoro/rapporti-istituzionali-di-enti-e-istituzioni-private"
+        },
+        {
+          "title": "Studi internazionali e comparati",
+          "url": "https://www.cnel.it/banca-dati-lavoro/banca-dati-sul-mercato-del-lavoro/studi-internazionali-e-comparati"
+        },
+        {
+          "title": "Rapporti (legge 30 dicembre 1986, n. 936, articolo 10, comma 1, lettera c)",
+          "url": "https://www.cnel.it/documenti/rapporti-legge-30-dicembre-1986-n-936-articolo-10-comma-1-lettera-c"
+        },
+        {
+          "title": "Studi e indagini",
+          "url": "https://www.cnel.it/documenti/studi-e-indagini"
+        },
+        {
+          "title": "Notizie",
+          "url": "https://www.cnel.it/comunicazione-e-stampa/notizie"
+        },
+        {
+          "title": "Primo Piano",
+          "url": "https://www.cnel.it/comunicazione-e-stampa/notizie/primo-piano"
+        },
+        {
+          "title": "News",
+          "url": "https://www.cnel.it/comunicazione-e-stampa/notizie/news"
+        },
+        {
+          "title": "Detail",
+          "url": "https://www.cnel.it/comunicazione-e-stampa/notizie/news/detail"
+        },
+        {
+          "title": "Segnalazioni",
+          "url": "https://www.cnel.it/comunicazione-e-stampa/notizie/segnalazioni"
+        },
+        {
+          "title": "Comunicati stampa",
+          "url": "https://www.cnel.it/comunicazione-e-stampa/notizie/comunicati-stampa"
+        },
+        {
+          "title": "Eventi",
+          "url": "https://www.cnel.it/comunicazione-e-stampa/eventi"
+        },
+        {
+          "title": "Detail",
+          "url": "https://www.cnel.it/comunicazione-e-stampa/eventi/detail"
+        },
+        {
+          "title": "Comunicati Stampa",
+          "url": "https://www.cnel.it/comunicazione-e-stampa/comunicati-stampa"
+        },
+        {
+          "title": "Notiziario CNEL",
+          "url": "https://www.cnel.it/comunicazione-e-stampa/notiziario-cnel"
+        },
+        {
+          "title": "Kit stampa - 'Recidiva zero. Studio, formazione e lavoro in carcere: dalle esperienze progettuali alle azioni di sistema in carcere e fuori dal carcere' - 16.04.2024",
+          "url": "https://www.cnel.it/comunicazione-e-stampa/kit-stampa/kit-stampa-recidiva-zero-studio-formazione-e-lavoro-in-carcere-dalle-esperienze-progettuali-alle-azioni-di-sistema-in-carcere-e-fuori-dal-carcere-16042024"
+        }
+      ],
+      "status": "candidates_only",
+      "calendar_parser": {
+        "status": "not_configured",
+        "attempts": []
+      },
+      "dated_candidates": [],
+      "cancelled_candidates": []
+    },
+    {
+      "institution": "ADAPT",
+      "entry_url": "https://www.adapt.it/",
+      "links": [
+        {
+          "title": "Ricerca e pubblicazioni",
+          "url": "https://www.adapt.it/ricerca/"
+        },
+        {
+          "title": "Eventi e corsi",
+          "url": "https://www.bollettinoadapt.it/eventi/"
+        },
+        {
+          "title": "Servizi di consulenza, progettazione e traduzione sui temi del diritto del lavoro e delle relazioni industriali per orientarsi nelle complesse questioni giuridiche connesse alla gestione quotidiana dei rapporti di lavoro.",
+          "url": "https://www.adapt.it/consulenza/"
+        }
+      ],
+      "status": "candidates_only",
+      "calendar_parser": {
+        "status": "not_configured",
+        "attempts": []
+      },
+      "dated_candidates": [],
+      "cancelled_candidates": []
+    },
+    {
+      "institution": "Fondazione Studi CdL",
+      "entry_url": "https://www.consulentidellavoro.it/",
+      "links": [
+        {
+          "title": "Notizie dall'Europa",
+          "url": "https://www.consulentidellavoro.it/home/notizie-dall-europa"
+        },
+        {
+          "title": "Fondazione Studi",
+          "url": "https://www.consulentidellavoro.it/siti-istituzionali/fs"
+        },
+        {
+          "title": "Nell’ultimo numero dell’anno la presentazione del nuovo CNO, le novità del DDL Bilancio e il focus su SIISL e digitalizzazione dei rapporti di ...",
+          "url": "https://www.consulentidellavoro.it/multimedia/rivista-di-categoria/20079-online-il-n-6-2026-de-il-consulente-del-lavoro"
+        },
+        {
+          "title": "",
+          "url": "https://www.consulentidellavoro.it/fondazione-studi/20071-tredicesime-2026-tra-regole-e-particolarita"
+        }
+      ],
+      "status": "candidates_only",
+      "calendar_parser": {
+        "status": "not_configured",
+        "attempts": []
+      },
+      "dated_candidates": [],
+      "cancelled_candidates": []
+    },
+    {
+      "institution": "DG EMPL",
+      "entry_url": "https://employment-social-affairs.ec.europa.eu/",
+      "links": [],
+      "status": "no_candidates",
+      "calendar_parser": {
+        "status": "not_configured",
+        "attempts": []
+      },
+      "dated_candidates": [],
+      "cancelled_candidates": []
+    }
+  ],
+  "events": [
+    {
+      "institution": "ISTAT",
+      "title": "IstatData | Personale sanitario - Medici specialisti attivi | Anno 2025",
+      "date": "2026-12-14",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261214T100000Z; SUMMARY=IstatData | Personale sanitario - Medici specialisti attivi | Anno 2025",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Vittime di omicidio | Anno 2025",
+      "date": "2026-12-14",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261214T110000Z; SUMMARY=Vittime di omicidio | Anno 2025",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "statData | Indicatori parco veicolare | Anno 2025",
+      "date": "2026-12-14",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261214T100000Z; SUMMARY=statData | Indicatori parco veicolare | Anno 2025",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Imprese e Ict | Anno 2026",
+      "date": "2026-12-15",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261215T110000Z; SUMMARY=Imprese e Ict | Anno 2026",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Incidenti stradali. Un quadro territoriale | Anno 2025",
+      "date": "2026-12-15",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261215T090000Z; SUMMARY=Incidenti stradali. Un quadro territoriale | Anno 2025",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "PNRR, aggiornato il cruscotto ISTAT-RGS Investimenti del PNRR e indicatori statistici di contesto",
+      "date": "2026-12-15",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261215T100000Z; SUMMARY=PNRR, aggiornato il cruscotto ISTAT-RGS Investimenti del PNRR e indicatori statistici di contesto",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Sicurezza stradale e territori. Dati e strumenti per le decisioni",
+      "date": "2026-12-15",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261215T090000Z; SUMMARY=Sicurezza stradale e territori. Dati e strumenti per le decisioni",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Commercio estero e prezzi all’import | Ottobre 2026",
+      "date": "2026-12-16",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261216T100000Z; SUMMARY=Commercio estero e prezzi all’import | Ottobre 2026",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Consumer prices | November 2026",
+      "date": "2026-12-16",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261216T090000Z; SUMMARY=Consumer prices | November 2026",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Foreign trade and import prices | October 2026",
+      "date": "2026-12-16",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261216T100000Z; SUMMARY=Foreign trade and import prices | October 2026",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "IstatData | Commercio estero e prezzi all’import | 10-2026",
+      "date": "2026-12-16",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261216T100000Z; SUMMARY=IstatData | Commercio estero e prezzi all’import | 10-2026",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "IstatData | Prezzi al consumo | 11-2026",
+      "date": "2026-12-16",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261216T090000Z; SUMMARY=IstatData | Prezzi al consumo | 11-2026",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Istatalk Inflazione di fine anno e livello dei prezzi energetici per regione",
+      "date": "2026-12-16",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261216T110000Z; SUMMARY=Istatalk Inflazione di fine anno e livello dei prezzi energetici per regione",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Prezzi al consumo | Novembre 2026",
+      "date": "2026-12-16",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261216T090000Z; SUMMARY=Prezzi al consumo | Novembre 2026",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "House prices | III Quarter 2026",
+      "date": "2026-12-17",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261217T100000Z; SUMMARY=House prices | III Quarter 2026",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "IstatData | tema Censimento permanente della popolazione e delle abitazioni Caratteristiche demografiche e cittadinanza (Anno 2025)",
+      "date": "2026-12-17",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261217T100000Z; SUMMARY=IstatData | tema Censimento permanente della popolazione e delle abitazioni Caratteristiche demografiche e cittadinanza (Anno 2025)",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "IstatData | tema: Censimento permanente della popolazione e delle abitazioni Istruzione, lavoro e spostamenti per studio o lavoro (Anno 2025)",
+      "date": "2026-12-17",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261217T100000Z; SUMMARY=IstatData | tema: Censimento permanente della popolazione e delle abitazioni Istruzione, lavoro e spostamenti per studio o lavoro (Anno 2025)",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "IstatData | tema: Popolazione e famiglie Bilancio demografico annuale - dati definitivi (Anno 2025",
+      "date": "2026-12-17",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261217T100000Z; SUMMARY=IstatData | tema: Popolazione e famiglie Bilancio demografico annuale - dati definitivi (Anno 2025",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "IstatData | tema: Popolazione e famiglie Bilancio popolazione residente straniera - dati definitivi (Anno 2025)",
+      "date": "2026-12-17",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261217T100000Z; SUMMARY=IstatData | tema: Popolazione e famiglie Bilancio popolazione residente straniera - dati definitivi (Anno 2025)",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "IstatData | tema: Popolazione e famiglie Decessi e Tavole di mortalità- dati definitivi (Anno 2025)",
+      "date": "2026-12-17",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261217T100000Z; SUMMARY=IstatData | tema: Popolazione e famiglie Decessi e Tavole di mortalità- dati definitivi (Anno 2025)",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "IstatData | tema: Popolazione e famiglie Indicatori demografici - dati definitivi (Anno 2025)",
+      "date": "2026-12-17",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261217T100000Z; SUMMARY=IstatData | tema: Popolazione e famiglie Indicatori demografici - dati definitivi (Anno 2025)",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "IstatData | tema: Popolazione e famiglie Migrazioni (Trasferimenti di residenza) - dati definitivi (Anno 2025)",
+      "date": "2026-12-17",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261217T100000Z; SUMMARY=IstatData | tema: Popolazione e famiglie Migrazioni (Trasferimenti di residenza) - dati definitivi (Anno 2025)",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "IstatData | tema: Popolazione e famiglie Popolazione residente al 1° gennaio 2026 - dati definitivi",
+      "date": "2026-12-17",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261217T100000Z; SUMMARY=IstatData | tema: Popolazione e famiglie Popolazione residente al 1° gennaio 2026 - dati definitivi",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "IstatData | tema: Popolazione e famiglie Stranieri residenti al 1°gennaio 2026 - (Cittadinanza) - dati definitivi",
+      "date": "2026-12-17",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261217T100000Z; SUMMARY=IstatData | tema: Popolazione e famiglie Stranieri residenti al 1°gennaio 2026 - (Cittadinanza) - dati definitivi",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "IstatData | tema: Popolazione e famiglie Stranieri residenti al 1°gennaio 2026 - dati definitivi",
+      "date": "2026-12-17",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261217T100000Z; SUMMARY=IstatData | tema: Popolazione e famiglie Stranieri residenti al 1°gennaio 2026 - dati definitivi",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "IstatData | tema: Prezzi Prezzi delle abitazioni (III trimestre 2026)",
+      "date": "2026-12-17",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261217T100000Z; SUMMARY=IstatData | tema: Prezzi Prezzi delle abitazioni (III trimestre 2026)",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "IstatData | tema:Popolazione e famiglie Bilancio demografico mensile - dati definitivi (gennaio-dicembre 2025)",
+      "date": "2026-12-17",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261217T100000Z; SUMMARY=IstatData | tema:Popolazione e famiglie Bilancio demografico mensile - dati definitivi (gennaio-dicembre 2025)",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "IstatData | tema:Popolazione e famiglie Bilancio demografico mensile – dati provvisori (gennaio-settembre 2026)",
+      "date": "2026-12-17",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261217T100000Z; SUMMARY=IstatData | tema:Popolazione e famiglie Bilancio demografico mensile – dati provvisori (gennaio-settembre 2026)",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Istatalk Le dinamiche della popolazione italiana. Anno 2025",
+      "date": "2026-12-17",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261217T110000Z; SUMMARY=Istatalk Le dinamiche della popolazione italiana. Anno 2025",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Matrimoni, unioni civili, separazioni e divorzi | Anno 2025",
+      "date": "2026-12-17",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261217T110000Z; SUMMARY=Matrimoni, unioni civili, separazioni e divorzi | Anno 2025",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Popolazione residente e dinamica demografica | Anno 2025",
+      "date": "2026-12-17",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261217T090000Z; SUMMARY=Popolazione residente e dinamica demografica | Anno 2025",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Prezzi delle abitazioni | III Trimestre 2026",
+      "date": "2026-12-17",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261217T100000Z; SUMMARY=Prezzi delle abitazioni | III Trimestre 2026",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Resident population and demographic change | Year 2025",
+      "date": "2026-12-17",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261217T090000Z; SUMMARY=Resident population and demographic change | Year 2025",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "statData | tema: Popolazione e famiglie Fecondità - dati definitivi (Anno 2025)",
+      "date": "2026-12-17",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261217T100000Z; SUMMARY=statData | tema: Popolazione e famiglie Fecondità - dati definitivi (Anno 2025)",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Dati meteoclimatici nelle città | Anni 1971-2024",
+      "date": "2026-12-18",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261218T110000Z; SUMMARY=Dati meteoclimatici nelle città | Anni 1971-2024",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Fatturato dell’industria e dei servizi | Ottobre 2026",
+      "date": "2026-12-18",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261218T090000Z; SUMMARY=Fatturato dell’industria e dei servizi | Ottobre 2026",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Industry and services turnover | October 2026",
+      "date": "2026-12-18",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261218T090000Z; SUMMARY=Industry and services turnover | October 2026",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Production in the construction sector | October 2026",
+      "date": "2026-12-18",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261218T100000Z; SUMMARY=Production in the construction sector | October 2026",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Produzione nelle costruzioni | Ottobre 2026",
+      "date": "2026-12-18",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261218T100000Z; SUMMARY=Produzione nelle costruzioni | Ottobre 2026",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Temperatura e precipitazione nei Comuni capoluogo di provincia | Anno 2024 e Serie storica 2006-2024",
+      "date": "2026-12-18",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261218T113000Z; SUMMARY=Temperatura e precipitazione nei Comuni capoluogo di provincia | Anno 2024 e Serie storica 2006-2024",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Industrial and construction producer prices | November 2026",
+      "date": "2026-12-22",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261222T090000Z; SUMMARY=Industrial and construction producer prices | November 2026",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Prezzi alla produzione dell’industria e delle costruzioni | Novembre 2026",
+      "date": "2026-12-22",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261222T090000Z; SUMMARY=Prezzi alla produzione dell’industria e delle costruzioni | Novembre 2026",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Commercio estero extra Ue | Novembre 2026",
+      "date": "2026-12-23",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261223T090000Z; SUMMARY=Commercio estero extra Ue | Novembre 2026",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Foreign trade with non-Eu countries | November 2026",
+      "date": "2026-12-23",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261223T090000Z; SUMMARY=Foreign trade with non-Eu countries | November 2026",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Consumer and business confidence | December 2026",
+      "date": "2026-12-30",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261230T090000Z; SUMMARY=Consumer and business confidence | December 2026",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Fiducia dei consumatori e delle imprese | Dicembre 2026",
+      "date": "2026-12-30",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "method": "ical",
+      "evidence": "DTSTART=20261230T090000Z; SUMMARY=Fiducia dei consumatori e delle imprese | Dicembre 2026",
+      "source_status": "confirmed"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Enterprises in the sports sector",
+      "date": "2026-12-14",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261214; SUMMARY=Enterprises in the sports sector",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Eurostatistics - data for short-term economic analysis",
+      "date": "2026-12-14",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261214; SUMMARY=Eurostatistics - data for short-term economic analysis",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Occupational diseases",
+      "date": "2026-12-14",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261214; SUMMARY=Occupational diseases",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Personal transfers and compensation of employees",
+      "date": "2026-12-14",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261214; SUMMARY=Personal transfers and compensation of employees",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Quality of life indicators - overall experience of life",
+      "date": "2026-12-14",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261214; SUMMARY=Quality of life indicators - overall experience of life",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Agri-environmental indicator - tillage practices",
+      "date": "2026-12-15",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261215; SUMMARY=Agri-environmental indicator - tillage practices",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Chemical production and consumption",
+      "date": "2026-12-15",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261215; SUMMARY=Chemical production and consumption",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Community innovation survey - national data",
+      "date": "2026-12-15",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261215; SUMMARY=Community innovation survey - national data",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "ICT usage and e-commerce in enterprises",
+      "date": "2026-12-15",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261215; SUMMARY=ICT usage and e-commerce in enterprises",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Industrial production",
+      "date": "2026-12-15",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261215; SUMMARY=Industrial production",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Inland transport – infrastructure, equipment and expenditure",
+      "date": "2026-12-15",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261215; SUMMARY=Inland transport – infrastructure, equipment and expenditure",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Monthly energy",
+      "date": "2026-12-15",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261215; SUMMARY=Monthly energy",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Air pollutants",
+      "date": "2026-12-16",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261216; SUMMARY=Air pollutants",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Asylum applications",
+      "date": "2026-12-16",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261216; SUMMARY=Asylum applications",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Business registrations and bankruptcies",
+      "date": "2026-12-16",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261216; SUMMARY=Business registrations and bankruptcies",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Economic accounts for agriculture - first estimates",
+      "date": "2026-12-16",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261216; SUMMARY=Economic accounts for agriculture - first estimates",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Energy efficiency",
+      "date": "2026-12-16",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261216; SUMMARY=Energy efficiency",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Excess mortality",
+      "date": "2026-12-16",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261216; SUMMARY=Excess mortality",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "First instance asylum decisions",
+      "date": "2026-12-16",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261216; SUMMARY=First instance asylum decisions",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Greenhouse gases",
+      "date": "2026-12-16",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261216; SUMMARY=Greenhouse gases",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "International trade in goods",
+      "date": "2026-12-16",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261216; SUMMARY=International trade in goods",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Job vacancy",
+      "date": "2026-12-16",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261216; SUMMARY=Job vacancy",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Rail transport safety",
+      "date": "2026-12-16",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261216; SUMMARY=Rail transport safety",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Agricultural price indices early estimates",
+      "date": "2026-12-17",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261217; SUMMARY=Agricultural price indices early estimates",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "European Statistical Monitor",
+      "date": "2026-12-17",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261217; SUMMARY=European Statistical Monitor",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Inflation (HICP)",
+      "date": "2026-12-17",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261217; SUMMARY=Inflation (HICP)",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Labour cost index",
+      "date": "2026-12-17",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261217; SUMMARY=Labour cost index",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Purchasing power parities results",
+      "date": "2026-12-17",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261217; SUMMARY=Purchasing power parities results",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Quarterly estimates of greenhouse gas emissions",
+      "date": "2026-12-17",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261217; SUMMARY=Quarterly estimates of greenhouse gas emissions",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Use of ICT in households and by individuals",
+      "date": "2026-12-17",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261217; SUMMARY=Use of ICT in households and by individuals",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Balance of payments",
+      "date": "2026-12-18",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261218; SUMMARY=Balance of payments",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "EU imports of energy products",
+      "date": "2026-12-18",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261218; SUMMARY=EU imports of energy products",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "International trade in services",
+      "date": "2026-12-18",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261218; SUMMARY=International trade in services",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Job vacancy and unemployment rates - Beveridge curve",
+      "date": "2026-12-18",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261218; SUMMARY=Job vacancy and unemployment rates - Beveridge curve",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Migration and asylum in Europe",
+      "date": "2026-12-18",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261218; SUMMARY=Migration and asylum in Europe",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Non-EU nationals ordered to leave and returned",
+      "date": "2026-12-18",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261218; SUMMARY=Non-EU nationals ordered to leave and returned",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Production in construction",
+      "date": "2026-12-18",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261218; SUMMARY=Production in construction",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Residence permits – authorisations to reside and work",
+      "date": "2026-12-18",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261218; SUMMARY=Residence permits – authorisations to reside and work",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "European Forest Accounts, 2024, Joint Forest Sector Questionnaire",
+      "date": "2026-12-21",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261221; SUMMARY=European Forest Accounts, 2024, Joint Forest Sector Questionnaire",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "FIGARO national accounting matrices",
+      "date": "2026-12-21",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261221; SUMMARY=FIGARO national accounting matrices",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Share of renewable energy",
+      "date": "2026-12-21",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261221; SUMMARY=Share of renewable energy",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Cows' milk collection",
+      "date": "2026-12-22",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261222; SUMMARY=Cows' milk collection",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Fuel prices",
+      "date": "2026-12-22",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261222; SUMMARY=Fuel prices",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Renewables in electricity generation",
+      "date": "2026-12-23",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261223; SUMMARY=Renewables in electricity generation",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Temporary protection",
+      "date": "2026-12-23",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261223; SUMMARY=Temporary protection",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Trade in toys",
+      "date": "2026-12-23",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261223; SUMMARY=Trade in toys",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Trade in citruses",
+      "date": "2026-12-28",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261228; SUMMARY=Trade in citruses",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Trade in spices",
+      "date": "2026-12-29",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261229; SUMMARY=Trade in spices",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Trade in fireworks",
+      "date": "2026-12-31",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20261231; SUMMARY=Trade in fireworks",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Lithuania Presidency of the Council of the European Union",
+      "date": "2027-01-04",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20270104; SUMMARY=Lithuania Presidency of the Council of the European Union",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "2027 Release calendar is out",
+      "date": "2027-01-05",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20270105; SUMMARY=2027 Release calendar is out",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Building permits",
+      "date": "2027-01-06",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20270106; SUMMARY=Building permits",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Flash estimate inflation euro area",
+      "date": "2027-01-06",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20270106; SUMMARY=Flash estimate inflation euro area",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Industrial turnover",
+      "date": "2027-01-06",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20270106; SUMMARY=Industrial turnover",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "distribution and density of EV recharging points",
+      "date": "2027-01-06",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20270106; SUMMARY=distribution and density of EV recharging points",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Activity of hatcheries",
+      "date": "2027-01-07",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20270107; SUMMARY=Activity of hatcheries",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Industrial producer prices, domestic market",
+      "date": "2027-01-07",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20270107; SUMMARY=Industrial producer prices, domestic market",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Quality of life indicators – overall experience of life",
+      "date": "2027-01-07",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20270107; SUMMARY=Quality of life indicators – overall experience of life",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Short-stay accommodation offered via online platforms",
+      "date": "2027-01-07",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20270107; SUMMARY=Short-stay accommodation offered via online platforms",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Slaughtering in slaughterhouses",
+      "date": "2027-01-07",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20270107; SUMMARY=Slaughtering in slaughterhouses",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Slaughtering other than in slaughterhouses",
+      "date": "2027-01-07",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20270107; SUMMARY=Slaughtering other than in slaughterhouses",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Trade in chicks",
+      "date": "2027-01-07",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20270107; SUMMARY=Trade in chicks",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Unemployment",
+      "date": "2027-01-07",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20270107; SUMMARY=Unemployment",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "EU imports of energy products",
+      "date": "2027-01-08",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20270108; SUMMARY=EU imports of energy products",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Healthcare expenditure by function, provider and financing scheme",
+      "date": "2027-01-08",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20270108; SUMMARY=Healthcare expenditure by function, provider and financing scheme",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "ICT security in enterprises",
+      "date": "2027-01-08",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20270108; SUMMARY=ICT security in enterprises",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Industrial import prices",
+      "date": "2027-01-08",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20270108; SUMMARY=Industrial import prices",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Industrial producer prices, external & total",
+      "date": "2027-01-08",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20270108; SUMMARY=Industrial producer prices, external & total",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Retail trade",
+      "date": "2027-01-08",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20270108; SUMMARY=Retail trade",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Services producer prices",
+      "date": "2027-01-08",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20270108; SUMMARY=Services producer prices",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Air transport - number of commercial flights",
+      "date": "2027-01-11",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20270111; SUMMARY=Air transport - number of commercial flights",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "House price index",
+      "date": "2027-01-11",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20270111; SUMMARY=House price index",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "House sales",
+      "date": "2027-01-11",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20270111; SUMMARY=House sales",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Owner-occupied house price index",
+      "date": "2027-01-11",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20270111; SUMMARY=Owner-occupied house price index",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Services production",
+      "date": "2027-01-11",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20270111; SUMMARY=Services production",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Services turnover",
+      "date": "2027-01-11",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20270111; SUMMARY=Services turnover",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Total market production index",
+      "date": "2027-01-11",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20270111; SUMMARY=Total market production index",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Balance of payments",
+      "date": "2027-01-12",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20270112; SUMMARY=Balance of payments",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "First release sector accounts (households and businesses)",
+      "date": "2027-01-12",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20270112; SUMMARY=First release sector accounts (households and businesses)",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Temporary protection",
+      "date": "2027-01-12",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "method": "ical",
+      "evidence": "DTSTART=20270112; SUMMARY=Temporary protection",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "INPS",
+      "title": "Osservatorio Lavoratori dipendenti e indipendenti – 2014 - 2025",
+      "date": "2026-12-15",
+      "url": "https://www.inps.it/it/it/dati-e-bilanci/osservatori-statistici-e-altre-statistiche/calendario-osservatori-statistici.html",
+      "method": "html_table",
+      "evidence": "Osservatorio Lavoratori dipendenti e indipendenti | 2014 - 2025 | Martedì - 15",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "INPS",
+      "title": "Osservatorio Assegno Unico Universale - Appendice statistica – Gennaio 2025 - Ottobre 2026",
+      "date": "2026-12-16",
+      "url": "https://www.inps.it/it/it/dati-e-bilanci/osservatori-statistici-e-altre-statistiche/calendario-osservatori-statistici.html",
+      "method": "html_table",
+      "evidence": "Osservatorio Assegno Unico Universale - Appendice statistica | Gennaio 2025 - Ottobre 2026 | Mercoledì - 16",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "INPS",
+      "title": "Osservatorio sul mercato del lavoro - Assunzioni, trasformazioni e cessazioni di rapporti di lavoro - Dati cartacei – 2025 – Settembre 2026",
+      "date": "2026-12-22",
+      "url": "https://www.inps.it/it/it/dati-e-bilanci/osservatori-statistici-e-altre-statistiche/calendario-osservatori-statistici.html",
+      "method": "html_table",
+      "evidence": "Osservatorio sul mercato del lavoro - Assunzioni, trasformazioni e cessazioni di rapporti di lavoro - Dati cartacei | 2025 – Settembre 2026 | Martedì - 22",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "INPS",
+      "title": "Osservatorio sul mercato del lavoro - Assunzioni, trasformazioni e cessazioni di rapporti di lavoro - Dati navigabili – 2014 – Settembre 2026",
+      "date": "2026-12-22",
+      "url": "https://www.inps.it/it/it/dati-e-bilanci/osservatori-statistici-e-altre-statistiche/calendario-osservatori-statistici.html",
+      "method": "html_table",
+      "evidence": "Osservatorio sul mercato del lavoro - Assunzioni, trasformazioni e cessazioni di rapporti di lavoro - Dati navigabili | 2014 – Settembre 2026 | Martedì - 22",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "INPS",
+      "title": "Prestazioni a sostegno della famiglia (ANF, Maternità, L.104/92) – 2021 - 2025",
+      "date": "2026-12-23",
+      "url": "https://www.inps.it/it/it/dati-e-bilanci/osservatori-statistici-e-altre-statistiche/calendario-osservatori-statistici.html",
+      "method": "html_table",
+      "evidence": "Prestazioni a sostegno della famiglia (ANF, Maternità, L.104/92) | 2021 - 2025 | Mercoledì - 23",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Banca d’Italia",
+      "title": "Innovazione su misura: testare, scalare e finanziare le idee del futuro",
+      "date": "2026-12-14",
+      "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+      "method": "monthly_agenda",
+      "evidence": "14 Dicembre Convegni Innovazione su misura: testare, scalare e finanziare le idee del futuro Roma",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Banca d’Italia",
+      "title": "VI workshop di finanza pubblica locale",
+      "date": "2026-12-14",
+      "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+      "method": "monthly_agenda",
+      "evidence": "14 Dicembre Convegni VI workshop di finanza pubblica locale Roma",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Banca d’Italia",
+      "title": "Debito delle Amministrazioni centrali",
+      "date": "2026-12-15",
+      "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+      "method": "monthly_agenda",
+      "evidence": "15 Dicembre Statistiche Debito delle Amministrazioni centrali Roma",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Banca d’Italia",
+      "title": "Debito lordo delle Amministrazioni pubbliche",
+      "date": "2026-12-15",
+      "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+      "method": "monthly_agenda",
+      "evidence": "15 Dicembre Statistiche Debito lordo delle Amministrazioni pubbliche Roma",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Banca d’Italia",
+      "title": "Finanza pubblica: fabbisogno e debito",
+      "date": "2026-12-15",
+      "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+      "method": "monthly_agenda",
+      "evidence": "15 Dicembre Pubblicazioni Finanza pubblica: fabbisogno e debito Roma",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Banca d’Italia",
+      "title": "Le riserve ufficiali e la liquidità in valuta estera dell'Italia",
+      "date": "2026-12-15",
+      "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+      "method": "monthly_agenda",
+      "evidence": "15 Dicembre Statistiche Le riserve ufficiali e la liquidità in valuta estera dell'Italia Roma",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Banca d’Italia",
+      "title": "Mercato finanziario",
+      "date": "2026-12-15",
+      "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+      "method": "monthly_agenda",
+      "evidence": "15 Dicembre Pubblicazioni Mercato finanziario Roma",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Banca d’Italia",
+      "title": "Bilancia dei pagamenti della tecnologia",
+      "date": "2026-12-16",
+      "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+      "method": "monthly_agenda",
+      "evidence": "16 Dicembre Pubblicazioni Bilancia dei pagamenti della tecnologia Roma",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Banca d’Italia",
+      "title": "Riunione del Consiglio direttivo della BCE (politica monetaria)",
+      "date": "2026-12-16",
+      "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+      "method": "monthly_agenda",
+      "evidence": "16 Dic 17 Dic Appuntamenti Riunione del Consiglio direttivo della BCE (politica monetaria) Francoforte",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Banca d’Italia",
+      "title": "Bilancia dei pagamenti e posizione patrimoniale sull'estero",
+      "date": "2026-12-18",
+      "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+      "method": "monthly_agenda",
+      "evidence": "18 Dicembre Pubblicazioni Bilancia dei pagamenti e posizione patrimoniale sull'estero Roma",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Banca d’Italia",
+      "title": "Indicatori di solidità finanziaria",
+      "date": "2026-12-21",
+      "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+      "method": "monthly_agenda",
+      "evidence": "21 Dicembre Statistiche Indicatori di solidità finanziaria Roma",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Banca d’Italia",
+      "title": "Moneta e altre informazioni sul bilancio delle IFM residenti in Italia",
+      "date": "2026-12-30",
+      "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+      "method": "monthly_agenda",
+      "evidence": "30 Dicembre Statistiche Moneta e altre informazioni sul bilancio delle IFM residenti in Italia Roma",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Banca d’Italia",
+      "title": "Banche e istituzioni finanziarie: condizioni e rischiosità del credito per settori e territori",
+      "date": "2026-12-31",
+      "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+      "method": "monthly_agenda",
+      "evidence": "31 Dicembre Pubblicazioni Banche e istituzioni finanziarie: condizioni e rischiosità del credito per settori e territori Roma",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Banca d’Italia",
+      "title": "Banche e istituzioni finanziarie: finanziamenti e raccolta per settori e territori",
+      "date": "2026-12-31",
+      "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+      "method": "monthly_agenda",
+      "evidence": "31 Dicembre Pubblicazioni Banche e istituzioni finanziarie: finanziamenti e raccolta per settori e territori Roma",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Banca d’Italia",
+      "title": "Debito estero dell'Italia",
+      "date": "2026-12-31",
+      "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+      "method": "monthly_agenda",
+      "evidence": "31 Dicembre Statistiche Debito estero dell'Italia Roma",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Banca d’Italia",
+      "title": "Posizione patrimoniale sull'estero dell'Italia",
+      "date": "2026-12-31",
+      "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+      "method": "monthly_agenda",
+      "evidence": "31 Dicembre Statistiche Posizione patrimoniale sull'estero dell'Italia Roma",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Banca d’Italia",
+      "title": "Tavole mensili di Banche e istituzioni finanziarie: finanziamenti e raccolta per settori e territori",
+      "date": "2026-12-31",
+      "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2026&mese_pubblicazione=12",
+      "method": "monthly_agenda",
+      "evidence": "31 Dicembre Statistiche Tavole mensili di Banche e istituzioni finanziarie: finanziamenti e raccolta per settori e territori Roma",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Banca d’Italia",
+      "title": "Ita-coin",
+      "date": "2027-01-05",
+      "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2027&mese_pubblicazione=01",
+      "method": "monthly_agenda",
+      "evidence": "5 Gennaio Statistiche Ita-coin Roma",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Banca d’Italia",
+      "title": "€-coin",
+      "date": "2027-01-05",
+      "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2027&mese_pubblicazione=01",
+      "method": "monthly_agenda",
+      "evidence": "5 Gennaio Statistiche €-coin Roma",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Banca d’Italia",
+      "title": "Le riserve ufficiali della Banca d'Italia",
+      "date": "2027-01-07",
+      "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2027&mese_pubblicazione=01",
+      "method": "monthly_agenda",
+      "evidence": "7 Gennaio Statistiche Le riserve ufficiali della Banca d'Italia Roma",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Banca d’Italia",
+      "title": "Gli aggregati di bilancio della Banca d'Italia",
+      "date": "2027-01-11",
+      "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2027&mese_pubblicazione=01",
+      "method": "monthly_agenda",
+      "evidence": "11 Gennaio Statistiche Gli aggregati di bilancio della Banca d'Italia Roma",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Banca d’Italia",
+      "title": "Rimesse verso l'estero dei lavoratori stranieri",
+      "date": "2027-01-11",
+      "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2027&mese_pubblicazione=01",
+      "method": "monthly_agenda",
+      "evidence": "11 Gennaio Statistiche Rimesse verso l'estero dei lavoratori stranieri Roma",
+      "source_status": "unknown"
+    },
+    {
+      "institution": "Banca d’Italia",
+      "title": "Rimesse verso l'estero degli immigrati in Italia",
+      "date": "2027-01-12",
+      "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2027&mese_pubblicazione=01",
+      "method": "monthly_agenda",
+      "evidence": "12 Gennaio Statistiche Rimesse verso l'estero degli immigrati in Italia Roma",
+      "source_status": "unknown"
+    }
+  ]
+}
