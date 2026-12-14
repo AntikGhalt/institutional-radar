@@ -17,17 +17,17 @@ flowchart TD
     A["SAT 22:00 · GitHub Actions / Python<br/>SUN 10:20 · collection fallback<br/>Fetch 16 sources; extract dated candidates"] --> B[("collection.json<br/>Immutable snapshot + parser diagnostics")]
     B --> C["≈20:58 · Claude routine<br/>Official research + editorial selection<br/>Check previous edition and date changes"]
     C --> D["Same-repository data-only PR<br/>claude/ branch · review.json"]
-    D --> E["GitHub Actions · on PR/update<br/>Trusted main validates JSON, dates, domains, hash<br/>Read-only: never merges"]
+    D --> E["Ordinary CI · optional wake-up if Claude arrives late<br/>No separate validator workflow"]
     E --> F["22:00 · ChatGPT scheduler<br/>Independent research, coverage, dates and relevance<br/>Write audit-findings.json (partial accepted)"]
     F --> G{"Independent findings available?"}
     G -->|Yes| H[("main · audit-findings.json<br/>Python validates and integrates")]
     G -->|No / unavailable| I["No findings<br/>Validated Claude PR or raw fallback"]
     B -. "Raw candidates if review missing" .-> J
     E -. "Valid data-only PR fallback" .-> J
-    H --> J["On complete findings · immediate finalization<br/>SUN 23:30 · delivery deadline<br/>MON 07:15 / 10:25 · recovery<br/>Build once: compare editions, metrics, HTML, Excel, ICS"]
+    H --> J["On both valid handoffs · immediate finalization<br/>SUN 23:30 · delivery deadline<br/>MON 07:15 / 10:25 · recovery<br/>Trusted main validates both handoffs<br/>Build once: metrics, HTML, Excel, ICS"]
     I --> J
     F -. "Monday 05:45 recovery audit if still pending" .-> H
-    J --> K{"Both handoffs complete?"}
+    J --> K{"Coverage complete and handoffs healthy?"}
     K -->|Yes| L["Normal digest if stages healthy<br/>Per-event verification labels"]
     K -->|No| M["Partial / critical digest as appropriate<br/>Single-review ICS labelled da verificare"]
     L --> N["Commit delivery reservation<br/>Publish event files + manifest + metrics"]
@@ -53,15 +53,15 @@ flowchart TD
 | Saturday 22:00 | GitHub collection | Immutable candidate snapshot for the following Sunday |
 | Sunday 10:20 | GitHub collection fallback | Collect only if the current snapshot is missing |
 | Sunday ~20:58 | Claude routine | Reviewed data-only pull request |
-| On PR/update | GitHub validation and CI | Structural checks against trusted collection |
+| On PR/update | Ordinary CI | Software tests; finalizer independently validates PR data |
 | Sunday 22:00 | ChatGPT audit | Bounded independent research; single JSON handoff |
-| On complete findings + Claude handoff | GitHub finalization | Immediate digest with per-event verification labels |
+| On valid findings (partial or complete) + Claude handoff | GitHub finalization | Immediate digest with per-event verification labels |
 | Sunday 23:30 | GitHub finalization deadline | Deliver even if independent audit is missing; clearly label partial output |
 | Monday 05:45 | ChatGPT recovery audit | Only if findings are absent and edition is not reserved/delivered |
 | Monday 07:15 and 10:25 | GitHub recovery | Retry only an unreserved, undelivered edition; partial/critical if stages remain missing |
 | Monday ~09:00 | ChatGPT watchdog / maintenance | Request safe recovery on missing delivery; alert on actionable issue; separate maintenance PR if reproducible |
 
-External schedulers and GitHub jobs may start late or be skipped. Saturday collection targets the following Sunday; Sunday/Monday retries use the same ID. A complete findings commit with a valid Claude handoff can trigger delivery immediately, and scheduled finalization remains a fallback. The audit is optional for delivery after the Sunday 23:30 deadline: a validated Claude review is used if available, otherwise raw candidates and diagnostics. Missing independent findings means single-review dates and ICS are explicitly labelled da verificare. Monday 07:15 and 10:25 are independent scheduled recovery attempts for a missed delivery. The current edition's validated recovery request on main can trigger finalization after the deadline, subject to the same enable flags and reservation rules; code changes alone do not trigger production mail. Duplicate reservations are blocked, and the Monday watchdog covers even a finalizer that never started. The watchdog may create one recovery-request.json after the deadline when no receipt or active finalizer exists; this triggers GitHub without a server or code changes. Neither AI agent sends mail. Public research artifacts, not private email or personal calendars, are the handoff.
+External schedulers and GitHub jobs may start late or be skipped. Saturday collection targets the following Sunday; Sunday/Monday retries use the same ID. A findings commit (partial or complete) with a valid Claude handoff triggers early delivery. If Claude arrives later, completion of ordinary CI on the owner’s same-repository Claude PR wakes the same finalizer; CI is a signal only, not a validation gate. Scheduled finalization remains a fallback. The finalizer always runs trusted main, never PR code or artifacts, and verifies the exact review data and its origin itself. The audit is optional for delivery after the Sunday 23:30 deadline: a validated Claude review is used if available, otherwise raw candidates and diagnostics. Missing independent findings means single-review dates and ICS are explicitly labelled da verificare. Monday 07:15 and 10:25 are independent scheduled recovery attempts for a missed delivery. The current edition's validated recovery request on main can trigger finalization after the deadline, subject to the same enable flags and reservation rules; code changes alone do not trigger production mail. Duplicate reservations are blocked, and the Monday watchdog covers even a finalizer that never started. The watchdog may create one recovery-request.json after the deadline when no receipt or active finalizer exists; this triggers GitHub without a server or code changes. Neither AI agent sends mail. Public research artifacts, not private email or personal calendars, are the handoff.
 
 ## Data collection and editorial policy
 
@@ -82,12 +82,12 @@ Python candidates are leads, not approved events. Claude researches official cal
 - **Excel workbook (`calendario-completo.xlsx`):** three sheets — Calendario, Variazioni, Metriche — with real calendar dates, compact frozen first two columns and header, filters and native clickable source / Google Calendar / Outlook / individual ICS links where available. CSV remains a machine-readable workflow artifact, not a mail attachment.
 - **ICS:** confirmed high-relevance events in a bulk file; confirmed high/medium items have individual ICS downloads. Single-review dates are labelled da verificare in event titles and the attachment name. Unverified raw candidates have clearly labelled draft links only. Cancelled or superseded dates are not offered for import. A cancellation or reschedule is confirmed only with official evidence. Silence does not prove cancellation; exact-title date conflicts are flagged for verification. Previously imported items are not automatically deleted or modified in the recipient's calendar.
 - **Metrics:** distinct Python candidates, Claude selections and unmatched additions, final audit additions/removals/changed fields, final selected count. Original Claude data remain unchanged and integration differences are measured even for partial findings; unknown counts stay unknown. Matching uses normalized institution/date/title and measures recorded differences, not causal credit or truth.
-- **Health:** stage handoffs, parser quality, and coverage gaps. A missing/invalid stage produces a partial digest; two consecutive recorded missing handoffs trigger a critical header. Parser quality is reported separately, not misrepresented as a failed agent. No stale previous collection is substituted.
+- **Health:** stage handoffs, parser quality, and coverage gaps. A missing/invalid stage or limited research produces a partial digest; a valid partial handoff resets the missed-delivery streak. Two consecutive absent/invalid/unverifiable handoffs trigger a critical header. Parser quality is reported separately, not misrepresented as a failed agent. No stale previous collection is substituted.
 
 ## Repository layout
 
 ```
-.github/workflows/  Collection, trusted PR validation, CI, parser smoke, finalization
+.github/workflows/  Collection, CI, parser smoke, finalization, preview
 agents/             Canonical review, audit and maintenance contracts
 config/             Source configuration and editorial policy
 data/YYYY-MM-DD/    Immutable collection, review handoff, findings, recovery request, health, delivery, manifest, metrics
@@ -115,7 +115,7 @@ Use an unused Sunday ID for a demo, and never send synthetic events. Omit --demo
 
 ## Configuration and deployment
 
-Create repository Actions secrets SMTP_USER, SMTP_PASSWORD and NOTIFY_TO. Set repository variables ENABLE_SCHEDULE=true and ENABLE_EMAIL=true for scheduled collection/finalization and SMTP. SMTP_HOST and SMTP_PORT are optional (defaults smtp.gmail.com / 465, SSL). No automatic-merge variable is required; the trusted validation workflow is read-only. Configure the Claude routine to read agents/review.md and the ChatGPT audit to read agents/audit.md; the Monday watchdog follows agents/maintenance.md. The contracts in main are the source of truth.
+Create repository Actions secrets SMTP_USER, SMTP_PASSWORD and NOTIFY_TO. Set repository variables ENABLE_SCHEDULE=true and ENABLE_EMAIL=true for scheduled collection/finalization and SMTP. SMTP_HOST and SMTP_PORT are optional (defaults smtp.gmail.com / 465, SSL). No automatic-merge variable or separate PR validation workflow is required; the trusted finalizer checks PR data itself. Configure the Claude routine to read agents/review.md and the ChatGPT audit to read agents/audit.md; the Monday watchdog follows agents/maintenance.md. The contracts in main are the source of truth.
 
 Read-only real digest preview: [Preview real digest](.github/workflows/preview.yml) rebuilds the latest delivered live edition, checks calendar URLs, workbook freeze panes, and MIME attachments and publishes a preview artifact without sending mail. Manual preview: run finalization with send=false and test_email=false. For a labelled test email use an already reviewed live Sunday ID with send=false and test_email=true. Tests do not modify production receipts or publish individual ICS links. Production delivery is blocked for future Sunday IDs and never repeats a sent run.
 

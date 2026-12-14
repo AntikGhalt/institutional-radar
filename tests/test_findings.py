@@ -23,6 +23,44 @@ class FindingsTests(unittest.TestCase):
             self.assertEqual(len(merged["events"]),2)
             self.assertEqual(meta["verified_keys"],[list(key(self.e))])
             self.assertEqual(len(self.review["events"]),1)
+    def test_partial_handoff_releases_delivery_before_deadline(self):
+        import datetime as dt
+        from src.common import TZ,defer_delivery
+        with tempfile.TemporaryDirectory() as d,patch.object(radar,"ROOT",Path(d)):
+            date=dt.date.fromisoformat(self.raw["run_date"])
+            folder=Path(d)/"data"/str(date)
+            p=folder/"collection.json";radar.write(p,self.raw)
+            radar.write(folder/"audit-findings.json",self.record(p,[self.e]))
+            with patch("src.handoff.find_review",return_value=(self.review,"ok","Validated Claude data",self.review,"exact")):
+                raw,review,health,audited=radar.prepare(date,persist=False)
+            self.assertFalse(audited)
+            self.assertEqual(health["stages"]["chatgpt"]["status"],"partial")
+            self.assertTrue(radar.handoffs_ready(health,audited))
+            now=dt.datetime.combine(date,dt.time(22,34),tzinfo=TZ)
+            self.assertFalse(defer_delivery(now,date,radar.handoffs_ready(health,audited),prefer_audit=True))
+            self.assertFalse(health["critical"])
+            self.assertTrue(health["degraded"])
+            out,title=radar.render(raw,review,health,audited,publish_links=False)
+            self.assertTrue(title.startswith("[PARZIALE]"))
+            self.assertFalse((folder/"delivery.json").exists())
+            for stage in ("claude","python","chatgpt"):
+                bad={**health,"stages":{**health["stages"],stage:{"status":"invalid"}}}
+                self.assertFalse(radar.handoffs_ready(bad))
+                self.assertTrue(defer_delivery(now,date,radar.handoffs_ready(bad),prefer_audit=True))
+            self.assertFalse(radar.handoffs_ready({**health,"findings":{}}))
+            self.assertTrue(radar.handoffs_ready(None,True))
+    def test_invalid_findings_do_not_release_early_delivery(self):
+        import datetime as dt
+        with tempfile.TemporaryDirectory() as d,patch.object(radar,"ROOT",Path(d)):
+            date=dt.date.fromisoformat(self.raw["run_date"])
+            folder=Path(d)/"data"/str(date)
+            p=folder/"collection.json";radar.write(p,self.raw)
+            bad=self.record(p,[self.e]);bad["collection_blob_sha"]="wrong"
+            radar.write(folder/"audit-findings.json",bad)
+            with patch("src.handoff.find_review",return_value=(self.review,"ok","Validated Claude data",self.review,"exact")):
+                _,_,health,audited=radar.prepare(date,persist=False)
+            self.assertEqual(health["stages"]["chatgpt"]["status"],"invalid")
+            self.assertFalse(radar.handoffs_ready(health,audited))
     def test_conflicting_dates_not_importable(self):
         with tempfile.TemporaryDirectory() as d:
             p=Path(d)/"collection.json";radar.write(p,self.raw)

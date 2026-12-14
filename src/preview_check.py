@@ -5,7 +5,7 @@ from pathlib import Path
 from urllib.parse import urlsplit,parse_qs
 from openpyxl import load_workbook
 from src import radar
-from src.common import ROOT,load
+from src.common import ROOT,TZ,load,defer_delivery
 
 class Links(HTMLParser):
     def __init__(self): super().__init__(); self.hrefs=[]
@@ -25,6 +25,15 @@ def main():
     before=receipt.read_bytes()
     raw,review,health,audited=radar.prepare(date,persist=False)
     if review is None: raise ValueError("Live review not available for preview")
+    ready=radar.handoffs_ready(health,audited)
+    hypothetical=dt.datetime.combine(date,dt.time(22,34),tzinfo=TZ)
+    deferred=defer_delivery(hypothetical,date,ready,prefer_audit=True)
+    findings=health.get("findings",{})
+    if findings.get("status") in ("partial","complete") and health["stages"]["claude"]["status"]=="ok":
+        assert ready and not deferred
+        assert health["stages"]["chatgpt"]["missed_weeks"]==0
+        if all(v["missed_weeks"]==0 for v in health["stages"].values()): assert not health["critical"]
+    print(f"REPLAY {date} 22:34: Claude={health['stages']['claude']['status']}; ChatGPT={health['stages']['chatgpt']['status']}; early_ready={ready}; deferred={deferred}; critical={health['critical']}; missed_ChatGPT={health['stages']['chatgpt']['missed_weeks']}")
     out,title=radar.render(raw,review,health,audited,publish_links=False)
     links=Links();links.feed((out/"report.html").read_text())
     google=[u for u in links.hrefs if urlsplit(u).hostname=="calendar.google.com"]

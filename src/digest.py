@@ -24,7 +24,9 @@ def weekly_health(data,run,stages):
     for name,(state,note) in stages.items():
         old=previous.get(name,{})
         advisory=name=="parser_quality"
-        streak=0 if advisory or state=="ok" else 1+int(old.get("missed_weeks",0))
+        # A partial but valid handoff is a delivery, not a missing week.
+        # Reset legacy false streaks when the previous record was partial.
+        streak=0 if advisory or state in ("ok","partial") else 1+(int(old.get("missed_weeks",0)) if old.get("status") not in ("ok","partial") else 0)
         result[name]={"status":state,"note":note,"missed_weeks":streak}
     return {"schema":1,"run_date":run,"stages":result,"critical":any(v["missed_weeks"]>=2 for v in result.values()),"degraded":any(v["status"]!="ok" for k,v in result.items() if k!="parser_quality")}
 
@@ -79,9 +81,9 @@ def health_html(health):
     if not health: return ""
     lines=["<h2>Controlli di esecuzione</h2><table style='border-collapse:collapse;font-size:14px;width:100%'>"]
     labels={"python":"Raccolta Python","parser_quality":"Qualità dei parser","claude":"Revisione Claude","chatgpt":"Audit ChatGPT"}
-    names={"ok":"Completato","missing":"Consegna assente","invalid":"Consegna non valida","unknown":"Non verificabile","partial":"Parziale"}
+    names={"ok":"Completato","missing":"Consegna assente","invalid":"Consegna non valida","unknown":"Non verificabile","partial":"Consegna ricevuta – verifica parziale"}
     for k,v in health["stages"].items():
-        state=names.get(v["status"],v["status"])
+        state="Parziale" if k=="parser_quality" and v["status"]=="partial" else names.get(v["status"],v["status"])
         extra=f" – {v['missed_weeks']} settimane consecutive senza consegna verificata" if v["missed_weeks"] else ""
         lines.append(f"<tr><td style='padding:5px;border-bottom:1px solid #ddd'><strong>{esc(labels.get(k,k))}</strong></td><td style='padding:5px;border-bottom:1px solid #ddd'>{esc(state+extra)}<br><small>{esc(v['note'])}</small></td></tr>")
     lines.append("</table><p style='font-size:12px'>Lo stato indica consegne verificabili, non la causa di un eventuale mancato avvio. Le quote dei servizi AI non sono osservabili da GitHub.</p>")

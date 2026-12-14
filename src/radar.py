@@ -71,6 +71,14 @@ def prepare(date,persist=False):
     if persist and not (directory/"delivery.json").exists(): write(directory/"health.json",health)
     return raw,review,health,audit_ok
 
+def handoffs_ready(health,audited=False):
+    """Early delivery requires valid handoffs, not exhaustive research coverage."""
+    if audited: return True  # Preserve legacy approved-audit behavior.
+    return bool(health and health.get("findings",{}).get("status") in ("complete","partial")
+                and health["stages"]["python"]["status"]=="ok"
+                and health["stages"]["claude"]["status"]=="ok"
+                and health["stages"]["chatgpt"]["status"] in ("ok","partial"))
+
 def main():
     p=argparse.ArgumentParser(); p.add_argument("command",choices=["collect","demo-review","finalize","hash","validate"]); p.add_argument("--date",type=dt.date.fromisoformat,default=None); p.add_argument("--demo",action="store_true"); p.add_argument("--send",action="store_true"); p.add_argument("--reserve",action="store_true"); p.add_argument("--test-email",action="store_true"); p.add_argument("--review-file",type=Path); p.add_argument("--require-audit",action="store_true"); p.add_argument("--prefer-audit",action="store_true"); a=p.parse_args()
     if a.date is None:
@@ -101,8 +109,8 @@ def main():
     if a.reserve and (directory/"delivery.json").exists() and load(directory/"delivery.json").get("status")=="sent":
         print("Already delivered; no duplicate email."); return
     raw,review,health,audited=prepare(a.date,persist=False)
-    if a.reserve and defer_delivery(dt.datetime.now(TZ),a.date,audited or bool(health and health.get("findings",{}).get("status")=="complete" and health["stages"]["claude"]["status"]=="ok"),a.require_audit,a.prefer_audit):
-        print("Delivery deferred: independent audit not yet available; scheduled recovery remains eligible.")
+    if a.reserve and defer_delivery(dt.datetime.now(TZ),a.date,handoffs_ready(health,audited),a.require_audit,a.prefer_audit):
+        print("Delivery deferred: one or more valid handoffs missing before the delivery deadline; scheduled recovery remains eligible.")
         raise SystemExit(75)
     if health is not None and not a.test_email and (a.reserve or os.getenv("RADAR_SCHEDULED")=="true") and not (directory/"delivery.json").exists():
         write(directory/"health.json",health)

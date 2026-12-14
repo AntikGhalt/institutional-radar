@@ -19,6 +19,12 @@ on:
       - 'data/**/audit.json'
       - 'data/**/audit-findings.json'
       - 'data/**/recovery-request.json'
+  # A late Claude PR can wake the same trusted finalizer after ordinary CI.
+  # The CI result is only a signal, never proof that the review is valid.
+  workflow_run:
+    workflows: [Tests]
+    types: [completed]
+    branches: ['claude/**']
   schedule:
     - cron: '30 23 * * 0'
       timezone: Europe/Rome
@@ -34,7 +40,14 @@ concurrency:
   cancel-in-progress: false
 jobs:
   finalize:
-    if: github.ref_name == github.event.repository.default_branch && (github.event_name == 'workflow_dispatch' || vars.ENABLE_SCHEDULE == 'true')
+    if: >-
+      github.ref_name == github.event.repository.default_branch &&
+      (github.event_name == 'workflow_dispatch' || vars.ENABLE_SCHEDULE == 'true') &&
+      (github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.event == 'pull_request' &&
+      github.event.workflow_run.head_repository.full_name == github.repository &&
+      github.event.workflow_run.actor.login == github.repository_owner &&
+      startsWith(github.event.workflow_run.head_branch, 'claude/')))
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
@@ -80,6 +93,12 @@ jobs:
                 exit 0
               fi
             fi
+            # For a CI wake-up, require an existing current independent handoff.
+            # Never check out PR code, download its artifacts, or use its result as validation.
+            if [[ "$EVENT" == workflow_run && ! -f "data/$date/audit-findings.json" && ! -f "data/$date/audit.json" ]]; then
+              echo "skip=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
             echo "RUN_DATE=$date" >> "$GITHUB_ENV"
           fi
           echo "skip=false" >> "$GITHUB_OUTPUT"
@@ -103,8 +122,8 @@ jobs:
         run: |
           args=()
           if [[ -n "$RUN_DATE" ]]; then args+=(--date "$RUN_DATE"); fi
-          # Before the deadline only a valid audit can trigger delivery; after it,
-          # use the validated Claude handoff or a labelled raw-candidate fallback.
+          # Before the deadline both valid handoffs (partial findings accepted) can trigger delivery.
+          # After it, use whichever valid handoffs exist or a labelled raw-candidate fallback.
           if [[ "$EVENT" != workflow_dispatch ]]; then args+=(--prefer-audit); fi
           rc=0
           python -m src.radar finalize "${args[@]}" --reserve || rc=$?
