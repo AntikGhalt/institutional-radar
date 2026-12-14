@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "run_date": "2026-12-13",
+  "events": [
+    {
+      "institution": "INPS",
+      "title": "Osservatorio Imprese – 2015 - 2025",
+      "date": "2026-12-14",
+      "uid": "17007075ed3ae004a9a33a567c52462c"
+    },
+    {
+      "institution": "INAPP",
+      "title": "Gender Policy Report 2026",
+      "date": "2026-12-15",
+      "uid": "02d63ef855e49c991af647e58427b5bc"
+    },
+    {
+      "institution": "INPS",
+      "title": "Osservatorio Lavoratori dipendenti e indipendenti – 2014 - 2025",
+      "date": "2026-12-15",
+      "uid": "35002ebeab8c0501182a762e66dce98e"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Job vacancy",
+      "date": "2026-12-16",
+      "uid": "316c95a0bff134841289b728ccb22e04"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Prezzi al consumo | Novembre 2026",
+      "date": "2026-12-16",
+      "uid": "ffd65ff186dd36e500790f6f9437a991"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Inflation (HICP)",
+      "date": "2026-12-17",
+      "uid": "f0a52f915234709e6d58ca6eff01959e"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Labour cost index",
+      "date": "2026-12-17",
+      "uid": "c1d6f6957e3cd9e88604bb4c7efe5249"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Popolazione residente e dinamica demografica | Anno 2025",
+      "date": "2026-12-17",
+      "uid": "b9f72465ab45dc059727e3f3407cd25e"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Job vacancy and unemployment rates - Beveridge curve",
+      "date": "2026-12-18",
+      "uid": "821235d98e5e1724e56f5600543a55cb"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Fatturato dell’industria e dei servizi | Ottobre 2026",
+      "date": "2026-12-18",
+      "uid": "d5da740ee9589e1da2fad22a387b17d3"
+    },
+    {
+      "institution": "INPS",
+      "title": "Osservatorio sul mercato del lavoro - Assunzioni, trasformazioni e cessazioni di rapporti di lavoro - Dati cartacei – 2025 – Settembre 2026",
+      "date": "2026-12-22",
+      "uid": "98740e3d1c791f86eec4acdd7580578c"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Fiducia dei consumatori e delle imprese | Dicembre 2026",
+      "date": "2026-12-30",
+      "uid": "51febb659732167400f6e7eb4f232d5b"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Flash estimate inflation euro area",
+      "date": "2027-01-06",
+      "uid": "65697740719b317fc30a86969aaffc28"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Unemployment",
+      "date": "2027-01-07",
+      "uid": "13a86aace76965dac64309ce53802acc"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "First release sector accounts (households and businesses)",
+      "date": "2027-01-12",
+      "uid": "bb8b3507fb604c8d0de85c4dc9f91b3c"
+    }
+  ]
+}

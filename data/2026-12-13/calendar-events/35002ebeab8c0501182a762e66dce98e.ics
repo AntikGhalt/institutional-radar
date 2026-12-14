@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Institutional Radar//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:35002ebeab8c0501182a762e66dce98e@institutional-radar
+DTSTAMP:20261214T082420Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:INPS — Osservatorio Lavoratori dipendenti e indipendenti – 2014
+  - 2025
+DESCRIPTION:Occupazione dipendente e indipendente.\nhttps://www.inps.it/it/
+ it/dati-e-bilanci/osservatori-statistici-e-altre-statistiche/calendario-os
+ servatori-statistici.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

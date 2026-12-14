@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Institutional Radar//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:bb8b3507fb604c8d0de85c4dc9f91b3c@institutional-radar
+DTSTAMP:20261214T082420Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Eurostat — [Da verificare] First release sector accounts (househo
+ lds and businesses)
+DESCRIPTION:Data confermata da una sola revisione\; verifica indipendente a
+ ssente o incompleta. Prima stima trimestrale dei conti settoriali: reddito
+  disponibile\, potere d'acquisto e risparmio delle famiglie nell'area euro
+ /UE.\nhttps://ec.europa.eu/eurostat/news/release-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "run_date": "2026-12-13",
+  "stages": {
+    "python": {
+      "status": "ok",
+      "note": "16 fonti registrate; 154 candidati datati.",
+      "missed_weeks": 0
+    },
+    "parser_quality": {
+      "status": "partial",
+      "note": "5 parser specifici; anomalie: nessuna; zero date: MLPS; errori accesso generico: ILO, OECD.",
+      "missed_weeks": 0
+    },
+    "claude": {
+      "status": "ok",
+      "note": "PR Claude #4 validata.",
+      "missed_weeks": 0
+    },
+    "chatgpt": {
+      "status": "partial",
+      "note": "Riscontro indipendente di 12 appuntamenti della PR Claude #4 (head 253d329967c0417e9be2f327150a6e074f86d4d6) su quattro fonti ufficiali; confermate le date, incluso Gender Policy Report con scheda ufficiale. Nessuna nuova omissione accertata. | Limiti: Verifica circoscritta a quattro enti; non completata la ricerca fuori calendario, gennaio e confronto sistematico con il digest precedente. Nessuna cancellazione o variazione esplicita accertata. Eurostat: utilizzate le intestazioni giornaliere del calendario, non le date secondarie visualizzate dal renderer.",
+      "missed_weeks": 2
+    }
+  },
+  "critical": true,
+  "degraded": true,
+  "metrics": {
+    "python_candidates": 154,
+    "claude_selected": 15,
+    "claude_new_vs_python": 2,
+    "audit_added_selected": 0,
+    "audit_removed_selected": 0,
+    "audit_changed_fields": 12,
+    "final_selected": 15,
+    "claude_baseline": "Exact Claude handoff used before integration",
+    "method": "Exact normalized institution/date/title matches. A changed title/date can count as an addition and removal. Counts measure recorded differences, not correctness or causal contributions."
+  },
+  "findings": {
+    "status": "partial",
+    "summary": "Riscontro indipendente di 12 appuntamenti della PR Claude #4 (head 253d329967c0417e9be2f327150a6e074f86d4d6) su quattro fonti ufficiali; confermate le date, incluso Gender Policy Report con scheda ufficiale. Nessuna nuova omissione accertata.",
+    "limitations": "Verifica circoscritta a quattro enti; non completata la ricerca fuori calendario, gennaio e confronto sistematico con il digest precedente. Nessuna cancellazione o variazione esplicita accertata. Eurostat: utilizzate le intestazioni giornaliere del calendario, non le date secondarie visualizzate dal renderer.",
+    "verified_keys": [
+      [
+        "Eurostat",
+        "2026-12-16",
+        "job vacancy"
+      ],
+      [
+        "Eurostat",
+        "2026-12-17",
+        "inflation hicp"
+      ],
+      [
+        "Eurostat",
+        "2026-12-17",
+        "labour cost index"
+      ],
+      [
+        "Eurostat",
+        "2026-12-18",
+        "job vacancy and unemployment rates beveridge curve"
+      ],
+      [
+        "INAPP",
+        "2026-12-15",
+        "gender policy report 2026"
+      ],
+      [
+        "INPS",
+        "2026-12-14",
+        "osservatorio imprese 2015 2025"
+      ],
+      [
+        "INPS",
+        "2026-12-15",
+        "osservatorio lavoratori dipendenti e indipendenti 2014 2025"
+      ],
+      [
+        "INPS",
+        "2026-12-22",
+        "osservatorio sul mercato del lavoro assunzioni trasformazioni e cessazioni di rapporti di lavoro dati cartacei 2025 settembre 2026"
+      ],
+      [
+        "ISTAT",
+        "2026-12-16",
+        "prezzi al consumo novembre 2026"
+      ],
+      [
+        "ISTAT",
+        "2026-12-17",
+        "popolazione residente e dinamica demografica anno 2025"
+      ],
+      [
+        "ISTAT",
+        "2026-12-18",
+        "fatturato dell industria e dei servizi ottobre 2026"
+      ],
+      [
+        "ISTAT",
+        "2026-12-30",
+        "fiducia dei consumatori e delle imprese dicembre 2026"
+      ]
+    ],
+    "blocked_keys": [],
+    "agreed_changes": false,
+    "independent_events": 12
+  }
+}

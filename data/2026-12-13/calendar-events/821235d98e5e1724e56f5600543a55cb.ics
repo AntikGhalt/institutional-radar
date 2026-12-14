@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Institutional Radar//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:821235d98e5e1724e56f5600543a55cb@institutional-radar
+DTSTAMP:20261214T082420Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Eurostat — Job vacancy and unemployment rates - Beveridge curve
+DESCRIPTION:Matching tra domanda e offerta.\nhttps://ec.europa.eu/eurostat/
+ news/release-calendar?start=1797202800000&type=dayGridWeek
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

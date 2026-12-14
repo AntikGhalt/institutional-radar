@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Institutional Radar//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:c1d6f6957e3cd9e88604bb4c7efe5249@institutional-radar
+DTSTAMP:20261214T082420Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Eurostat — Labour cost index
+DESCRIPTION:Costo del lavoro UE.\nhttps://ec.europa.eu/eurostat/news/releas
+ e-calendar?start=1797202800000&type=dayGridWeek
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

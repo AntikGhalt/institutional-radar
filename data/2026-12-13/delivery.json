@@ -1,0 +1,28 @@
+{
+  "status": "reserved",
+  "token": "49243777834-1",
+  "at": "2026-12-14T09:24:20.178781+01:00",
+  "files": {
+    "report.html": "1c900c241e915fb505d9ef0e0944140f4c583315811975133ba49f5639c04634",
+    "calendar.ics": "520c6c52b993af42e37930bcb31c55a0e14e1adde2abbf61bfbc35d5409e2fcf",
+    "full-calendar.xlsx": "e08c3f0c2c8d80819c9b93ab1147b29484f665fcc0e37685b61bcb2f1264b7dd",
+    "digest-events.json": "0b6370ab83fe3b814312b39fc0fe9024ba080bf8ede6f53655b5db1bae0b2e23",
+    "metrics.json": "2d91795fefe7cb7f6088d10a7bd95bd846554a7972aa4fea26026dbaa361fceb",
+    "calendar-events/02d63ef855e49c991af647e58427b5bc.ics": "092dcc707c9adc3d663e208b92c7d63c2370b5cf46306db232f92edccbd4e402",
+    "calendar-events/13a86aace76965dac64309ce53802acc.ics": "55a5a6063fe1d4ab819070fef6d0e4cad0b97cf31c9257098bcc590750c7439c",
+    "calendar-events/17007075ed3ae004a9a33a567c52462c.ics": "564a9d571267fd511df0dd2d34d618e5b0b367937763584949be48c0636bb2e4",
+    "calendar-events/316c95a0bff134841289b728ccb22e04.ics": "cb748471c311ffb7a60715e95a65f13296b38ad3e0f3abff5c81af98b3f5d301",
+    "calendar-events/35002ebeab8c0501182a762e66dce98e.ics": "4c385de718d5066b69eae4fa3819dee052e9dd378aa6425bc60d2a6f393cedf0",
+    "calendar-events/51febb659732167400f6e7eb4f232d5b.ics": "d496b945734cd4a882d8ca78126b2a68a09e80ae3aac3c8937f8002edaec8731",
+    "calendar-events/65697740719b317fc30a86969aaffc28.ics": "690a7693239392e1731e872db15ccd3fbb13b311153a3783c2a568ab503081bd",
+    "calendar-events/821235d98e5e1724e56f5600543a55cb.ics": "f0efb75c264af30749699d32d626e1bba7e0d1f8f4f8ed0f9b00784d5db3c57f",
+    "calendar-events/98740e3d1c791f86eec4acdd7580578c.ics": "b45f29361a8dca3f04d8fddb9a9f7b1be8dbfc2fdc17a0e096916ce4a6001ea1",
+    "calendar-events/b9f72465ab45dc059727e3f3407cd25e.ics": "7ea2aa9547a4f055343ffe2870889c5177392680bb9930252ae2b5ae8b523647",
+    "calendar-events/bb8b3507fb604c8d0de85c4dc9f91b3c.ics": "2098639bedd25aefc885958336bc7385317433ea32c7003aaedb942abeb2fcec",
+    "calendar-events/c1d6f6957e3cd9e88604bb4c7efe5249.ics": "0d20e71b41a1506d7e82c56cb113714f3d319345417ef3eb67636de6a7f7be12",
+    "calendar-events/d5da740ee9589e1da2fad22a387b17d3.ics": "dc60de4b8693d8a5643398548f83ef10faf62139afaec09eca92d0ad17cbb89d",
+    "calendar-events/f0a52f915234709e6d58ca6eff01959e.ics": "7fbe199c735649e54377c3c980571168d29d53f7647b5aad8773890fd2eb0468",
+    "calendar-events/ffd65ff186dd36e500790f6f9437a991.ics": "63fc29937da2e574769f065efab3aa7d96cce3d6c66580aed5948f81a6b0c6e0"
+  },
+  "subject": "[CRITICO] Radar istituzionale | 14/12/2026 – 12/01/2027"
+}

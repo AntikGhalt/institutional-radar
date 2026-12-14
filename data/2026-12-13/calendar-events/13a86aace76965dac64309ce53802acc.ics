@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Institutional Radar//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:13a86aace76965dac64309ce53802acc@institutional-radar
+DTSTAMP:20261214T082420Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Eurostat — [Da verificare] Unemployment
+DESCRIPTION:Data confermata da una sola revisione\; verifica indipendente a
+ ssente o incompleta. Disoccupazione mensile di area euro e UE (novembre 20
+ 26)\, con confronto per Paese incluso l'Italia.\nhttps://ec.europa.eu/euro
+ stat/news/release-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

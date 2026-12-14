@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Institutional Radar//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:65697740719b317fc30a86969aaffc28@institutional-radar
+DTSTAMP:20261214T082420Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Eurostat — [Da verificare] Flash estimate inflation euro area
+DESCRIPTION:Data confermata da una sola revisione\; verifica indipendente a
+ ssente o incompleta. Stima flash dell'inflazione dell'area euro di dicembr
+ e 2026: primo dato sui prezzi di fine anno.\nhttps://ec.europa.eu/eurostat
+ /news/release-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
