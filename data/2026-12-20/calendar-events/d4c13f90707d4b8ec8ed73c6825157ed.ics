@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Institutional Radar//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:d4c13f90707d4b8ec8ed73c6825157ed@institutional-radar
+DTSTAMP:20261220T212346Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Eurostat — [Da verificare] Temporary and permanent employment
+DESCRIPTION:Data confermata da una sola revisione\; verifica indipendente a
+ ssente o incompleta. Composizione dell'occupazione per tipo di contratto n
+ ell'UE: confronto europeo sulla precarietà.\nhttps://ec.europa.eu/eurosta
+ t/news/release-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

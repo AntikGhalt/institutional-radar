@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Institutional Radar//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:bb8b3507fb604c8d0de85c4dc9f91b3c@institutional-radar
+DTSTAMP:20261220T212346Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Eurostat — [Da verificare] First release sector accounts (househo
+ lds and businesses)
+DESCRIPTION:Data confermata da una sola revisione\; verifica indipendente a
+ ssente o incompleta. Reddito disponibile\, potere d'acquisto e risparmio d
+ elle famiglie nell'area euro (III trimestre 2026).\nhttps://ec.europa.eu/e
+ urostat/news/release-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

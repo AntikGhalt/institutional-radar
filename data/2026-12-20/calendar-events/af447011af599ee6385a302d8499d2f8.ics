@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Institutional Radar//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:af447011af599ee6385a302d8499d2f8@institutional-radar
+DTSTAMP:20261220T212346Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:ISTAT — [Da verificare] Bes dei territori - Edizione 2026
+DESCRIPTION:Data confermata da una sola revisione\; verifica indipendente a
+ ssente o incompleta. Indicatori territoriali di benessere\, incluse dimens
+ ioni lavoro e benessere economico per provincia: utile confronto regionale
+ .\nhttps://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/
+ appuntamenti/calendario-delle-diffusioni-e-degli-eventi/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

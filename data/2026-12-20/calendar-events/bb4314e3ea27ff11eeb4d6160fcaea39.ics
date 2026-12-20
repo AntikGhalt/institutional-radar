@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Institutional Radar//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:bb4314e3ea27ff11eeb4d6160fcaea39@institutional-radar
+DTSTAMP:20261220T212346Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:INPS — [Da verificare] Prestazioni a sostegno della famiglia (ANF
+ \, Maternità\, L.104/92) – 2021 - 2025
+DESCRIPTION:Data confermata da una sola revisione\; verifica indipendente a
+ ssente o incompleta. Prestazioni familiari e congedi.\nhttps://www.inps.it
+ /it/it/dati-e-bilanci/osservatori-statistici-e-altre-statistiche/calendari
+ o-osservatori-statistici.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "run_date": "2026-12-20",
+  "stages": {
+    "python": {
+      "status": "ok",
+      "note": "16 fonti registrate; 80 candidati datati.",
+      "missed_weeks": 0
+    },
+    "parser_quality": {
+      "status": "partial",
+      "note": "5 parser specifici; anomalie: Banca d’Italia; zero date: MLPS; errori accesso generico: ILO, OECD.",
+      "missed_weeks": 0
+    },
+    "claude": {
+      "status": "ok",
+      "note": "PR Claude #5 validata.",
+      "missed_weeks": 0
+    },
+    "chatgpt": {
+      "status": "partial",
+      "note": "Riscontro indipendente dei calendari INPS e ISTAT: flussi del lavoro, prestazioni familiari e fiducia. | Limiti: Non completate altre istituzioni, variazioni e gennaio. Calendario Eurostat con date testuali discordanti dalle intestazioni; nessuna nuova data confermata. Nessuna cancellazione dedotta da assenza.",
+      "missed_weeks": 0
+    }
+  },
+  "critical": false,
+  "degraded": true,
+  "metrics": {
+    "python_candidates": 80,
+    "claude_selected": 9,
+    "claude_new_vs_python": 1,
+    "audit_added_selected": 1,
+    "audit_removed_selected": 0,
+    "audit_changed_fields": 2,
+    "final_selected": 10,
+    "claude_baseline": "Exact Claude handoff used before integration",
+    "method": "Exact normalized institution/date/title matches. A changed title/date can count as an addition and removal. Counts measure recorded differences, not correctness or causal contributions."
+  },
+  "findings": {
+    "status": "partial",
+    "summary": "Riscontro indipendente dei calendari INPS e ISTAT: flussi del lavoro, prestazioni familiari e fiducia.",
+    "limitations": "Non completate altre istituzioni, variazioni e gennaio. Calendario Eurostat con date testuali discordanti dalle intestazioni; nessuna nuova data confermata. Nessuna cancellazione dedotta da assenza.",
+    "verified_keys": [
+      [
+        "INPS",
+        "2026-12-22",
+        "osservatorio sul mercato del lavoro assunzioni trasformazioni e cessazioni di rapporti di lavoro dati cartacei 2025 settembre 2026"
+      ],
+      [
+        "ISTAT",
+        "2026-12-30",
+        "fiducia dei consumatori e delle imprese dicembre 2026"
+      ]
+    ],
+    "blocked_keys": [],
+    "agreed_changes": false,
+    "independent_events": 3
+  }
+}

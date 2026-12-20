@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Institutional Radar//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:51febb659732167400f6e7eb4f232d5b@institutional-radar
+DTSTAMP:20261220T212346Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:ISTAT — Fiducia dei consumatori e delle imprese | Dicembre 2026
+DESCRIPTION:Indicatore anticipatore di consumi e aspettative occupazionali.
+ \nhttps://www.istat.it/wp-content/uploads/2026/01/CALENDARIO-COMUNICATI-20
+ 26_10.11.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

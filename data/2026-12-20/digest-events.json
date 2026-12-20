@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "run_date": "2026-12-20",
+  "events": [
+    {
+      "institution": "INAPP",
+      "title": "Dinamiche della domanda e dell'offerta",
+      "date": "2026-12-21",
+      "uid": "b87546654794852553028c62a2b4fb49"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Bes dei territori - Edizione 2026",
+      "date": "2026-12-21",
+      "uid": "af447011af599ee6385a302d8499d2f8"
+    },
+    {
+      "institution": "INPS",
+      "title": "Osservatorio sul mercato del lavoro - Assunzioni, trasformazioni e cessazioni di rapporti di lavoro - Dati cartacei – 2025 – Settembre 2026",
+      "date": "2026-12-22",
+      "uid": "98740e3d1c791f86eec4acdd7580578c"
+    },
+    {
+      "institution": "INPS",
+      "title": "Prestazioni a sostegno della famiglia (ANF, Maternità, L.104/92) – 2021 - 2025",
+      "date": "2026-12-23",
+      "uid": "bb4314e3ea27ff11eeb4d6160fcaea39"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Fiducia dei consumatori e delle imprese | Dicembre 2026",
+      "date": "2026-12-30",
+      "uid": "51febb659732167400f6e7eb4f232d5b"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Flash estimate inflation euro area",
+      "date": "2027-01-06",
+      "uid": "65697740719b317fc30a86969aaffc28"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Unemployment",
+      "date": "2027-01-07",
+      "uid": "13a86aace76965dac64309ce53802acc"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "First release sector accounts (households and businesses)",
+      "date": "2027-01-12",
+      "uid": "bb8b3507fb604c8d0de85c4dc9f91b3c"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Temporary and permanent employment",
+      "date": "2027-01-15",
+      "uid": "d4c13f90707d4b8ec8ed73c6825157ed"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "GDP main aggregates and employment - update",
+      "date": "2027-01-19",
+      "uid": "5b4b689c314ebdf68a8907832ab3d78a"
+    }
+  ]
+}

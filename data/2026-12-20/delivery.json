@@ -1,0 +1,23 @@
+{
+  "status": "reserved",
+  "token": "50681794573-1",
+  "at": "2026-12-20T22:23:46.363642+01:00",
+  "files": {
+    "report.html": "5599e5f7480fa8eeedfeb30f8756a2f6412dcb9c53b6cb8d405c9d3655e7c315",
+    "calendar.ics": "d06655cf0edfd01e37b07f80c160c56f8a57823b062dd8add31af2a4b3451264",
+    "full-calendar.xlsx": "21ab15b75a701a96b26ec01dd4c795bfddcf77a329318bef40f080f81a60388f",
+    "digest-events.json": "ccfd1abd37a7a83238fe6a1fccb3892c9d8f6c595234b81a1b7f9fe9e8986a12",
+    "metrics.json": "267fb61f3eecda34feb9f4ccc6901ebcd66b43073aa18423069caad2e1e1574f",
+    "calendar-events/13a86aace76965dac64309ce53802acc.ics": "5063d9382f459181b88b89299e8e7d1bf83fb490c25cbe08d8ce7076a50f204d",
+    "calendar-events/51febb659732167400f6e7eb4f232d5b.ics": "d5c054464de39f8ece3dad9ec5fde815d77fd077584aa5c3b4d69c45481fc630",
+    "calendar-events/5b4b689c314ebdf68a8907832ab3d78a.ics": "cdab15e847b27de41bdc9d28ed7387b1b6ed32dd709e7eab5432a3b185d8d0c1",
+    "calendar-events/65697740719b317fc30a86969aaffc28.ics": "105ec99330cb4d48dcd0b1cfed8a833a60fe8d9ac5d38d667e996815f288ccaf",
+    "calendar-events/98740e3d1c791f86eec4acdd7580578c.ics": "d771a78939c4ebe5d853793e13788ea18d6d2f7462420b3f119936af8a42daf6",
+    "calendar-events/af447011af599ee6385a302d8499d2f8.ics": "9699a592b582a5252fac026e7430d76a25e0320db622eb86face829950f885f1",
+    "calendar-events/b87546654794852553028c62a2b4fb49.ics": "69bf54068661abfb655af1a046a01638617c8bb3bd7d8e24b19f2df9650efb7f",
+    "calendar-events/bb4314e3ea27ff11eeb4d6160fcaea39.ics": "ae574d8ff1bc5793ebd0679e578a51963a4733f7f1773e002c5264768e2e698a",
+    "calendar-events/bb8b3507fb604c8d0de85c4dc9f91b3c.ics": "369831116de460ae7d03fe414485b31d5a4856b9ca03d7fe1ac8c53f8e322523",
+    "calendar-events/d4c13f90707d4b8ec8ed73c6825157ed.ics": "50d1aadad9fd85da8e556a6b37f0fc31467825797a2baa33f0711da8f8794701"
+  },
+  "subject": "[PARZIALE] Radar istituzionale | 21/12/2026 – 19/01/2027"
+}

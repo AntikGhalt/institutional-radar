@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Institutional Radar//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:98740e3d1c791f86eec4acdd7580578c@institutional-radar
+DTSTAMP:20261220T212346Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:INPS — Osservatorio sul mercato del lavoro - Assunzioni\, trasfor
+ mazioni e cessazioni di rapporti di lavoro - Dati cartacei – 2025 – Se
+ ttembre 2026
+DESCRIPTION:Flussi di lavoro dipendente.\nhttps://www.inps.it/it/it/dati-e-
+ bilanci/osservatori-statistici-e-altre-statistiche/calendario-osservatori-
+ statistici.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

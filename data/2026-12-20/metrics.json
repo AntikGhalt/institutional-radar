@@ -1,0 +1,11 @@
+{
+  "python_candidates": 80,
+  "claude_selected": 9,
+  "claude_new_vs_python": 1,
+  "audit_added_selected": 1,
+  "audit_removed_selected": 0,
+  "audit_changed_fields": 2,
+  "final_selected": 10,
+  "claude_baseline": "Exact Claude handoff used before integration",
+  "method": "Exact normalized institution/date/title matches. A changed title/date can count as an addition and removal. Counts measure recorded differences, not correctness or causal contributions."
+}

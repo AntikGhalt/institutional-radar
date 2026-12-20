@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Institutional Radar//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:13a86aace76965dac64309ce53802acc@institutional-radar
+DTSTAMP:20261220T212346Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Eurostat — [Da verificare] Unemployment
+DESCRIPTION:Data confermata da una sola revisione\; verifica indipendente a
+ ssente o incompleta. Disoccupazione mensile nell'UE e nell'area euro con c
+ onfronto per paese\, incluso il dato italiano.\nhttps://ec.europa.eu/euros
+ tat/news/release-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

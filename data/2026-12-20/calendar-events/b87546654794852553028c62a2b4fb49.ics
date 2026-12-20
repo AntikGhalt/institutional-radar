@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Institutional Radar//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:b87546654794852553028c62a2b4fb49@institutional-radar
+DTSTAMP:20261220T212346Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:INAPP — [Da verificare] Dinamiche della domanda e dell'offerta
+DESCRIPTION:Data confermata da una sola revisione\; verifica indipendente a
+ ssente o incompleta. Incontro INAPP su macrotendenze di domanda e offerta 
+ di competenze e politiche di formazione continua degli adulti.\nhttps://ww
+ w.inapp.gov.it/eventi/dinamiche-della-domanda-e-dellofferta-macrotendenze-
+ e-possibili-piste-di-lavoro-per-lo-sviluppo-delle-politiche-di-formazione-
+ continua-e-apprendimento-degli-adulti
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
