@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "run_date": "2026-12-20",
+  "collection_blob_sha": "01093db1cab7f5594f340e22b97f9212c551a428",
+  "status": "partial",
+  "summary": "Riscontro indipendente dei calendari INPS e ISTAT: flussi del lavoro, prestazioni familiari e fiducia.",
+  "limitations": "Non completate altre istituzioni, variazioni e gennaio. Calendario Eurostat con date testuali discordanti dalle intestazioni; nessuna nuova data confermata. Nessuna cancellazione dedotta da assenza.",
+  "coverage": [
+    {
+      "institution": "INPS",
+      "status": "partial",
+      "note": "Tabella dicembre: flussi 22, prestazioni familiari 23."
+    },
+    {
+      "institution": "ISTAT",
+      "status": "partial",
+      "note": "Calendario PDF e comunicato fiducia novembre: prossima diffusione 30 dicembre."
+    },
+    {
+      "institution": "Eurostat",
+      "status": "partial",
+      "note": "Calendario settimana 21 dicembre: manuale LFS sotto intestazione 21 ma testo 20 dicembre."
+    }
+  ],
+  "events": [
+    {
+      "institution": "INPS",
+      "title": "Osservatorio sul mercato del lavoro - Assunzioni, trasformazioni e cessazioni di rapporti di lavoro - Dati cartacei – 2025 – Settembre 2026",
+      "date": "2026-12-22",
+      "url": "https://www.inps.it/it/it/dati-e-bilanci/osservatori-statistici-e-altre-statistiche/calendario-osservatori-statistici.html",
+      "relevance": "high",
+      "certainty": "confirmed",
+      "why": "Flussi di lavoro dipendente.",
+      "evidence": "Tabella ufficiale dicembre 2026: dati cartacei 2025–settembre 2026, martedì 22."
+    },
+    {
+      "institution": "INPS",
+      "title": "Prestazioni a sostegno della famiglia (ANF, Maternità, L.104/92) – 2021 - 2025",
+      "date": "2026-12-23",
+      "url": "https://www.inps.it/it/it/dati-e-bilanci/osservatori-statistici-e-altre-statistiche/calendario-osservatori-statistici.html",
+      "relevance": "medium",
+      "certainty": "confirmed",
+      "why": "Prestazioni familiari e congedi.",
+      "evidence": "Tabella ufficiale dicembre 2026: periodo 2021–2025, mercoledì 23."
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Fiducia dei consumatori e delle imprese | Dicembre 2026",
+      "date": "2026-12-30",
+      "url": "https://www.istat.it/wp-content/uploads/2026/01/CALENDARIO-COMUNICATI-2026_10.11.pdf",
+      "relevance": "high",
+      "certainty": "confirmed",
+      "why": "Indicatore anticipatore di consumi e aspettative occupazionali.",
+      "evidence": "Calendario comunicati stampa dicembre: mercoledì 30 ore 10; prossima diffusione confermata nel comunicato di novembre https://www.istat.it/wp-content/uploads/2026/11/CS-fiducia-delle-imprese-e-dei-consumatori-NOVEMBRE-2026.pdf"
+    }
+  ],
+  "changes": []
+}
