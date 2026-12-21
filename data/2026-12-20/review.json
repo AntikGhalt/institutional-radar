@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "mode": "live",
+  "run_date": "2026-12-20",
+  "collection_sha256": "f1b44fcd109a7bcc67786ed8ae91169c2244fd78007120cfa43fc776dd7969ce",
+  "coverage": [
+    {
+      "institution": "ISTAT",
+      "status": "checked",
+      "note": "PDF «Calendario dei comunicati stampa 2026» (agg. 10/11/2026) e sei feed iCal ufficiali (comunicati, prodotti editoriali, banche dati, note per la stampa, eventi, comunicati EN) scaricati il 20/12/2026: date del 21–30/12 coincidenti con la raccolta. Calendario comunicati 2027 non ancora pubblicato e nessuna voce iCal di gennaio 2027: le uscite ISTAT di gennaio (es. occupati e disoccupati, prezzi al consumo) non hanno data ufficiale e non sono inserite."
+    },
+    {
+      "institution": "Eurostat",
+      "status": "checked",
+      "note": "Feed iCal ufficiale (eventsIcal) scaricato il 20/12/2026 e confrontato con la raccolta per 21/12/2026–19/01/2027: 80 rilasci identici. Escluse dall'email serie di settore, energia, commercio di singoli prodotti, prezzi alla produzione, turismo e il dato HICP definitivo del 19/01 (ripetizione della stima flash)."
+    },
+    {
+      "institution": "INPS",
+      "status": "checked",
+      "note": "Calendario Osservatori statistici (agg. 17/11/2026) consultato direttamente: confermati Osservatorio mercato del lavoro (cartacei e navigabili) 22/12 e Prestazioni a sostegno della famiglia 23/12. Gennaio 2027 non ancora calendarizzato."
+    },
+    {
+      "institution": "MLPS",
+      "status": "partial",
+      "note": "PDF calendario SISCO 2026 consultato: ultima diffusione la Nota CO III trimestre (07/12/2026), nessuna data nell'orizzonte. Calendario SISCO 2027 in HTTP 404. Report sui premi di produttività senza data di uscita annunciata."
+    },
+    {
+      "institution": "INAPP",
+      "status": "partial",
+      "note": "Pagine eventi e calendario in HTTP 403 alla verifica diretta (nessun aggiramento); ricerche indicizzate senza esiti nell'orizzonte. Date tratte dall'elenco eventi ufficiale acquisito dalla raccolta del 20/12/2026: 21/12 «Dinamiche della domanda e dell'offerta» e 22/12 Infoday KA122. Nessun evento INAPP datato a gennaio individuato."
+    },
+    {
+      "institution": "Unioncamere",
+      "status": "partial",
+      "note": "Portale Excelsior consultato: bollettino di dicembre 2026 già pubblicato (notizia 14/12, 353mila entrate programmate). Il bollettino di gennaio 2027 non ha data annunciata; nessuna data inserita."
+    },
+    {
+      "institution": "INAIL",
+      "status": "checked",
+      "note": "Calendario open data consultato: solo periodicità indicative («Luglio / Dicembre», mensili «entro il mese successivo»). Nessuna data puntuale nell'orizzonte."
+    },
+    {
+      "institution": "ILO",
+      "status": "unavailable",
+      "note": "Calendario ILOSTAT in HTTP 403 (raccolta e verifica). Nessuna data ufficiale trovata per il rapporto Employment and Social Trends 2027 (edizioni precedenti a metà gennaio): nessun evento inserito."
+    },
+    {
+      "institution": "Banca d’Italia",
+      "status": "checked",
+      "note": "Parser della raccolta in errore; agenda ufficiale con filtri mensili (dicembre 2026, gennaio 2027) consultata direttamente il 20/12/2026. Inserite come calendar_only alcune uscite di gennaio assenti dalla raccolta; escluse statistiche monetarie, creditizie, riserve, €-coin/Ita-coin e bilancia dei pagamenti. Bollettino economico il 22/01/2027, fuori orizzonte."
+    },
+    {
+      "institution": "MEF",
+      "status": "partial",
+      "note": "Notizie e calendario pubblicazioni del Dipartimento Finanze consultati tramite la raccolta: solo pubblicazioni già uscite (entrate tributarie ottobre 2026, fatturazione elettronica); nessuna nuova voce datata nell'orizzonte pertinente al lavoro."
+    },
+    {
+      "institution": "OECD",
+      "status": "unavailable",
+      "note": "Calendario OCSE in HTTP 403. Da pagine ufficiali indicizzate: prossimo rilascio dei tassi di disoccupazione l'11/02/2027 (fuori orizzonte); Labour Market Situation atteso a gennaio 2027 senza giorno indicato; nessuna data inserita."
+    },
+    {
+      "institution": "World Bank",
+      "status": "partial",
+      "note": "Elenco eventi generato via JavaScript, nessun candidato estraibile. Global Economic Prospects di gennaio 2027 senza data annunciata (edizione 2026 uscita il 13/01): nessuna data inventata."
+    },
+    {
+      "institution": "CNEL",
+      "status": "partial",
+      "note": "Pagine eventi e notizie consultate: assemblea del 17/12/2026 ha approvato il programma 2027 e la relazione sulla contrattazione collettiva nelle PA (già avvenuta); nessuna presentazione di rapporti datata nell'orizzonte."
+    },
+    {
+      "institution": "ADAPT",
+      "status": "partial",
+      "note": "Home e pagina eventi bollettinoadapt.it consultate: nessun evento con data nell'orizzonte individuato."
+    },
+    {
+      "institution": "Fondazione Studi CdL",
+      "status": "partial",
+      "note": "Home e sezione Fondazione Studi consultate: solo approfondimenti già pubblicati (tredicesime 2026), nessuna pubblicazione o evento con data nell'orizzonte."
+    },
+    {
+      "institution": "DG EMPL",
+      "status": "partial",
+      "note": "Nessun candidato dalla raccolta e nessuna data ufficiale individuata nell'orizzonte per iniziative o rapporti DG EMPL rilevanti."
+    }
+  ],
+  "events": [
+    {
+      "institution": "INPS",
+      "title": "Osservatorio sul mercato del lavoro - Assunzioni, trasformazioni e cessazioni di rapporti di lavoro - Dati cartacei – 2025 – Settembre 2026",
+      "date": "2026-12-22",
+      "url": "https://www.inps.it/it/it/dati-e-bilanci/osservatori-statistici-e-altre-statistiche/calendario-osservatori-statistici.html",
+      "relevance": "high",
+      "certainty": "confirmed",
+      "why": "Flussi trimestrali di assunzioni, trasformazioni e cessazioni fino a settembre 2026: dinamica della domanda di lavoro dipendente privata.",
+      "evidence": "Calendario Osservatori statistici INPS, sezione dicembre 2026: «Martedì - 22»."
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Bes dei territori - Edizione 2026",
+      "date": "2026-12-21",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "relevance": "medium",
+      "certainty": "confirmed",
+      "why": "Indicatori territoriali di benessere, incluse dimensioni lavoro e benessere economico per provincia: utile confronto regionale.",
+      "evidence": "Feed iCal ufficiale ISTAT «Prodotti editoriali», evento del 21/12/2026."
+    },
+    {
+      "institution": "INAPP",
+      "title": "Dinamiche della domanda e dell'offerta",
+      "date": "2026-12-21",
+      "url": "https://www.inapp.gov.it/eventi/dinamiche-della-domanda-e-dellofferta-macrotendenze-e-possibili-piste-di-lavoro-per-lo-sviluppo-delle-politiche-di-formazione-continua-e-apprendimento-degli-adulti",
+      "relevance": "medium",
+      "certainty": "confirmed",
+      "why": "Incontro INAPP su macrotendenze di domanda e offerta di competenze e politiche di formazione continua degli adulti.",
+      "evidence": "Elenco eventi ufficiale INAPP acquisito dalla raccolta del 20/12/2026: «21 Dic 2026 … Roma 10:00 - 12:30»; pagina diretta in HTTP 403."
+    },
+    {
+      "institution": "INAPP",
+      "title": "INFODAY KA122 - VET I progetti a breve termine per la mobilità di discenti e personale nell’istruzione e formazione professionale",
+      "date": "2026-12-22",
+      "url": "https://www.inapp.gov.it/eventi/infoday-ka122",
+      "relevance": "calendar_only",
+      "certainty": "confirmed",
+      "why": "Sessione informativa Erasmus+ VET, di interesse operativo e non analitico.",
+      "evidence": "Elenco eventi ufficiale INAPP acquisito dalla raccolta del 20/12/2026: «22 Dic 2026 … 10:30 - 12:30 Online»."
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Fiducia dei consumatori e delle imprese | Dicembre 2026",
+      "date": "2026-12-30",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "relevance": "high",
+      "certainty": "confirmed",
+      "why": "Principale indicatore anticipatore del clima di famiglie e imprese italiane, con attese sull'occupazione.",
+      "evidence": "PDF calendario comunicati stampa ISTAT 2026 e feed iCal: mercoledì 30 dicembre, ore 10."
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Flash estimate inflation euro area",
+      "date": "2027-01-06",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "relevance": "high",
+      "certainty": "confirmed",
+      "why": "Stima flash dell'inflazione dell'area euro di dicembre: riferimento per salari reali e potere d'acquisto.",
+      "evidence": "Feed iCal ufficiale Eurostat scaricato il 20/12/2026: 06/01/2027."
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Unemployment",
+      "date": "2027-01-07",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "relevance": "high",
+      "certainty": "confirmed",
+      "why": "Disoccupazione mensile nell'UE e nell'area euro con confronto per paese, incluso il dato italiano.",
+      "evidence": "Feed iCal ufficiale Eurostat scaricato il 20/12/2026: 07/01/2027."
+    },
+    {
+      "institution": "Banca d’Italia",
+      "title": "Rimesse verso l'estero dei lavoratori stranieri",
+      "date": "2027-01-11",
+      "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2027&mese_pubblicazione=01",
+      "relevance": "calendar_only",
+      "certainty": "confirmed",
+      "why": "Statistiche sulle rimesse dei lavoratori stranieri: complemento sul lavoro immigrato, non prioritario per l'email.",
+      "evidence": "Agenda ufficiale Banca d'Italia, filtro gennaio 2027: 11 gennaio, Statistiche."
+    },
+    {
+      "institution": "Banca d’Italia",
+      "title": "Rimesse verso l'estero degli immigrati in Italia",
+      "date": "2027-01-12",
+      "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2027&mese_pubblicazione=01",
+      "relevance": "calendar_only",
+      "certainty": "confirmed",
+      "why": "Pubblicazione collegata sulle rimesse degli immigrati, utile solo come riferimento.",
+      "evidence": "Agenda ufficiale Banca d'Italia, filtro gennaio 2027: 12 gennaio, Statistiche."
+    },
+    {
+      "institution": "Eurostat",
+      "title": "First release sector accounts (households and businesses)",
+      "date": "2027-01-12",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "relevance": "medium",
+      "certainty": "confirmed",
+      "why": "Reddito disponibile, potere d'acquisto e risparmio delle famiglie nell'area euro (III trimestre 2026).",
+      "evidence": "Feed iCal ufficiale Eurostat scaricato il 20/12/2026: 12/01/2027."
+    },
+    {
+      "institution": "Banca d’Italia",
+      "title": "L'economia italiana in breve",
+      "date": "2027-01-13",
+      "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2027&mese_pubblicazione=01",
+      "relevance": "calendar_only",
+      "certainty": "confirmed",
+      "why": "Sintesi mensile di indicatori congiunturali italiani, di riferimento.",
+      "evidence": "Agenda ufficiale Banca d'Italia, filtro gennaio 2027: 13 gennaio, Pubblicazioni."
+    },
+    {
+      "institution": "Banca d’Italia",
+      "title": "Finanza pubblica: fabbisogno e debito",
+      "date": "2027-01-15",
+      "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2027&mese_pubblicazione=01",
+      "relevance": "calendar_only",
+      "certainty": "confirmed",
+      "why": "Fabbisogno e debito delle Amministrazioni pubbliche: contesto di finanza pubblica.",
+      "evidence": "Agenda ufficiale Banca d'Italia, filtro gennaio 2027: 15 gennaio, Pubblicazioni."
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Temporary and permanent employment",
+      "date": "2027-01-15",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "relevance": "medium",
+      "certainty": "confirmed",
+      "why": "Composizione dell'occupazione per tipo di contratto nell'UE: confronto europeo sulla precarietà.",
+      "evidence": "Feed iCal ufficiale Eurostat scaricato il 20/12/2026: 15/01/2027."
+    },
+    {
+      "institution": "Eurostat",
+      "title": "GDP main aggregates and employment - update",
+      "date": "2027-01-19",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "relevance": "medium",
+      "certainty": "confirmed",
+      "why": "Aggiornamento di PIL e occupazione dell'area euro (III trimestre 2026), con dettaglio per paese.",
+      "evidence": "Feed iCal ufficiale Eurostat scaricato il 20/12/2026: 19/01/2027."
+    }
+  ],
+  "changes": []
+}
