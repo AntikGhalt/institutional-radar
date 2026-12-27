@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Institutional Radar//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:814c6294baf4383b0cece2a6a3b86912@institutional-radar
+DTSTAMP:20261227T211144Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:ISTAT — Conto trimestrale AP\, reddito e risparmio delle famiglie
+  e profitti delle società | III trimestre 2026
+DESCRIPTION:Reddito disponibile\, risparmio e profitti\nhttps://www.istat.i
+ t/comunicato-stampa/conto-trimestrale-ap-reddito-famiglie-profitti-societa
+ -ii-trimestre-2026/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

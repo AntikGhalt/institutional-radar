@@ -1,0 +1,27 @@
+{
+  "status": "reserved",
+  "token": "52172141414-1",
+  "at": "2026-12-27T22:11:44.442235+01:00",
+  "files": {
+    "report.html": "f1551eaacdc0df39699c0ddba10bdcfe334d88270ac4b2402c958315400c1db2",
+    "calendar.ics": "b2a2b9bae4800f99f1f5e74a79fe4789b6805295dae2ce81e89f8b804e1bbd2b",
+    "full-calendar.xlsx": "d5265a5253a1aebda9e5ad1f8a531c0b606d137fdbaae6912e8372b47f759293",
+    "digest-events.json": "8caefd17b886a1e7f868355552eaa72e2fc728d230cf3666cd6ac6df3ac999b2",
+    "metrics.json": "16231ebd21e41f482e1e6a543eb35fda452d1e9761f9704e94886b991fa03c33",
+    "calendar-events/0a95e8000b63c6f0e597e238dbd12f2f.ics": "c5be645fe8c84b6e27dabcf77ba4331661f1b077e16fc2279fa5f21d993c191c",
+    "calendar-events/108c89ab845bb02aeb72014cd7f69075.ics": "73b33456942840d716cbbd7187aa7508b55e8e12f319214c20798cba15cb770e",
+    "calendar-events/13a86aace76965dac64309ce53802acc.ics": "5c393daa7ab6b348707b645d5edae7a7d1cc97c822763df209e045e60a1dae29",
+    "calendar-events/1f46b09c8e450a0229bf6b4d39e5e2a0.ics": "b9a0cf4380e6ea06bbc925479a8528aed75ed632129e2498fbe0950b80e05a0b",
+    "calendar-events/3dcd02cae6d36c770298815e57dbc71e.ics": "e0185f9071c8eacba6fd6a4b80f4a26feb0bcca75fa5b3bda3a1e093037a35e8",
+    "calendar-events/51febb659732167400f6e7eb4f232d5b.ics": "3eeeb22d1c558c8c7503a7bcc706d86efd9e0b7b3f4fbf673771760285729e9e",
+    "calendar-events/5709fe672ace30aa22f1a722581adb88.ics": "a95ea8686fdfd2c52c7473b75f99b0f1847b17ae624bad547aa2ee8c08a4df2e",
+    "calendar-events/5b4b689c314ebdf68a8907832ab3d78a.ics": "e4fe8729663045d28ccaad853d957c27f0a6fb3dd4ba7b302bf77c2fc7133bda",
+    "calendar-events/65697740719b317fc30a86969aaffc28.ics": "d94d4a604ffc565787c5594c68ba7d01762f49db57004f9b67aa1505e5bdc459",
+    "calendar-events/7a49148efc55362230df5b82ee5c541c.ics": "9c612421d7141365fc623cab66bc733c091bf7042e78cc4a2edcae285aad124d",
+    "calendar-events/814c6294baf4383b0cece2a6a3b86912.ics": "1089a35a0a4300dbd51f24576a54843b382d91a4ddbfe1885495d986e038933e",
+    "calendar-events/bb8b3507fb604c8d0de85c4dc9f91b3c.ics": "c0f0a789602a8a24e7f9032e12a68244b444b8741c01f3184915a134bb6f2301",
+    "calendar-events/d4c13f90707d4b8ec8ed73c6825157ed.ics": "f16233da76520bcb2fa08530fda7013b3849b75fd35a8585086a0c5baca4897a",
+    "calendar-events/fba99846bf7f346c1cf8877c6ce0c84a.ics": "e990f442ff284eaf4aa71050c35f50cb96311d99fcdd2222c9ff5a307c0530bd"
+  },
+  "subject": "[PARZIALE] Radar istituzionale | 28/12/2026 – 26/01/2027"
+}

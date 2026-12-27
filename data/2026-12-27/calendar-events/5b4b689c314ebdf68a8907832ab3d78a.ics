@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Institutional Radar//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:5b4b689c314ebdf68a8907832ab3d78a@institutional-radar
+DTSTAMP:20261227T211144Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Eurostat — [Da verificare] GDP main aggregates and employment - u
+ pdate
+DESCRIPTION:Data confermata da una sola revisione\; verifica indipendente a
+ ssente o incompleta. Aggiornamento di PIL e occupazione nell'area euro\, c
+ on dettaglio per paese.\nhttps://ec.europa.eu/eurostat/news/release-calend
+ ar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Institutional Radar//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:51febb659732167400f6e7eb4f232d5b@institutional-radar
+DTSTAMP:20261227T211144Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:ISTAT — Fiducia dei consumatori e delle imprese | Dicembre 2026
+DESCRIPTION:Clima di famiglie e imprese\nhttps://www.istat.it/comunicato-st
+ ampa/fiducia-dei-consumatori-e-delle-imprese-novembre-2026/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

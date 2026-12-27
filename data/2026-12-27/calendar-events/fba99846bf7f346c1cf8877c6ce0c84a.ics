@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Institutional Radar//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:fba99846bf7f346c1cf8877c6ce0c84a@institutional-radar
+DTSTAMP:20261227T211144Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Banca d’Italia — [Da verificare] Bollettino Economico Banca d'I
+ talia - Roma\, ore 15:00
+DESCRIPTION:Data confermata da una sola revisione\; verifica indipendente a
+ ssente o incompleta. Analisi trimestrale dell'economia italiana\, con sezi
+ oni su mercato del lavoro\, salari\, famiglie e previsioni.\nhttps://www.b
+ ancaditalia.it/media/agenda/index.html?anno_pubblicazione=2027&mese_pubbli
+ cazione=1
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

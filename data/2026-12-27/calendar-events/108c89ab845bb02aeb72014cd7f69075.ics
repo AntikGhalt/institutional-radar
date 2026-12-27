@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Institutional Radar//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:108c89ab845bb02aeb72014cd7f69075@institutional-radar
+DTSTAMP:20261227T211144Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:INAPP — [Da verificare] Piattaforme digitali e Innovazione social
+ e
+DESCRIPTION:Data confermata da una sola revisione\; verifica indipendente a
+ ssente o incompleta. Incontro INAPP in presenza a Roma sulle piattaforme d
+ igitali\, tema collegato alle trasformazioni del lavoro.\nhttps://www.inap
+ p.gov.it/eventi/piattaforme-digitali-e-innovazione-sociale
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Institutional Radar//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:5709fe672ace30aa22f1a722581adb88@institutional-radar
+DTSTAMP:20261227T211144Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:ADAPT — [Da verificare] Negotiating the Future of an Ageing Workf
+ orce
+DESCRIPTION:Data confermata da una sola revisione\; verifica indipendente a
+ ssente o incompleta. Conferenza finale del progetto PROMISE (FIM-CISL\, Fo
+ ndazione ADAPT) su invecchiamento della forza lavoro e contrattazione\, a 
+ Bergamo.\nhttps://www.bollettinoadapt.it/invecchiamento-forza-lavoro-relaz
+ ioni-industriali-progetto-promise/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

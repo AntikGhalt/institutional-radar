@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "run_date": "2026-12-27",
+  "stages": {
+    "python": {
+      "status": "ok",
+      "note": "16 fonti registrate; 107 candidati datati.",
+      "missed_weeks": 0
+    },
+    "parser_quality": {
+      "status": "partial",
+      "note": "5 parser specifici; anomalie: MLPS; zero date: INPS; errori accesso generico: MLPS, ILO, OECD.",
+      "missed_weeks": 0
+    },
+    "claude": {
+      "status": "ok",
+      "note": "PR Claude #6 validata.",
+      "missed_weeks": 0
+    },
+    "chatgpt": {
+      "status": "partial",
+      "note": "Riscontro indipendente di quattro date ISTAT nei comunicati precedenti, coincidenti con la PR Claude #6. Consultato calendario INPS 2026. | Limiti: Non ottenuto riscontro indipendente della struttura del costo del lavoro del 28 dicembre; non implica cancellazione. Calendario INPS 2027 non reperito. Altre 14 istituzioni e variazioni storiche non verificate; nessuna modifica di data documentata in questa ricerca.",
+      "missed_weeks": 0
+    }
+  },
+  "critical": false,
+  "degraded": true,
+  "metrics": {
+    "python_candidates": 107,
+    "claude_selected": 15,
+    "claude_new_vs_python": 4,
+    "audit_added_selected": 0,
+    "audit_removed_selected": 0,
+    "audit_changed_fields": 4,
+    "final_selected": 15,
+    "claude_baseline": "Exact Claude handoff used before integration",
+    "method": "Exact normalized institution/date/title matches. A changed title/date can count as an addition and removal. Counts measure recorded differences, not correctness or causal contributions."
+  },
+  "findings": {
+    "status": "partial",
+    "summary": "Riscontro indipendente di quattro date ISTAT nei comunicati precedenti, coincidenti con la PR Claude #6. Consultato calendario INPS 2026.",
+    "limitations": "Non ottenuto riscontro indipendente della struttura del costo del lavoro del 28 dicembre; non implica cancellazione. Calendario INPS 2027 non reperito. Altre 14 istituzioni e variazioni storiche non verificate; nessuna modifica di data documentata in questa ricerca.",
+    "verified_keys": [
+      [
+        "ISTAT",
+        "2026-12-30",
+        "fiducia dei consumatori e delle imprese dicembre 2026"
+      ],
+      [
+        "ISTAT",
+        "2027-01-05",
+        "prezzi al consumo p 12 2026"
+      ],
+      [
+        "ISTAT",
+        "2027-01-07",
+        "conto trimestrale ap reddito e risparmio delle famiglie e profitti delle società iii trimestre 2026"
+      ],
+      [
+        "ISTAT",
+        "2027-01-07",
+        "occupati e disoccupati p 11 2026"
+      ]
+    ],
+    "blocked_keys": [],
+    "agreed_changes": false,
+    "independent_events": 4
+  }
+}

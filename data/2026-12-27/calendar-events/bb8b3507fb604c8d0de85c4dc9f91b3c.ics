@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Institutional Radar//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:bb8b3507fb604c8d0de85c4dc9f91b3c@institutional-radar
+DTSTAMP:20261227T211144Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Eurostat — [Da verificare] First release sector accounts (househo
+ lds and businesses)
+DESCRIPTION:Data confermata da una sola revisione\; verifica indipendente a
+ ssente o incompleta. Risparmio e investimenti delle famiglie e profitti de
+ lle imprese nell'area euro: confronto con i conti italiani.\nhttps://ec.eu
+ ropa.eu/eurostat/news/release-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

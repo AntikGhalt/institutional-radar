@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Institutional Radar//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:1f46b09c8e450a0229bf6b4d39e5e2a0@institutional-radar
+DTSTAMP:20261227T211144Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:ISTAT — Occupati e disoccupati P | 11-2026
+DESCRIPTION:Dinamica mensile del mercato del lavoro\nhttps://www.istat.it/c
+ omunicato-stampa/occupati-e-disoccupati-dati-provvisori-ottobre-2026/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

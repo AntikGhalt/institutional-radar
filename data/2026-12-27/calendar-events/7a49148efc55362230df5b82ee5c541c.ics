@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Institutional Radar//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:7a49148efc55362230df5b82ee5c541c@institutional-radar
+DTSTAMP:20261227T211144Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:ISTAT — [Da verificare] La struttura del costo del lavoro in Ital
+ ia | Anno 2024
+DESCRIPTION:Data confermata da una sola revisione\; verifica indipendente a
+ ssente o incompleta. Rilevazione quadriennale su livello e composizione de
+ l costo del lavoro nelle imprese e negli enti pubblici con almeno 10 dipen
+ denti.\nhttps://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornal
+ isti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

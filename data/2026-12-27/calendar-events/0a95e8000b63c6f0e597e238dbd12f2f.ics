@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Institutional Radar//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:0a95e8000b63c6f0e597e238dbd12f2f@institutional-radar
+DTSTAMP:20261227T211144Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:ISTAT — Prezzi al consumo P | 12-2026
+DESCRIPTION:Inflazione e potere d'acquisto\nhttps://www.istat.it/comunicato
+ -stampa/prezzi-al-consumo-novembre-2026/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

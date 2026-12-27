@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Institutional Radar//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:3dcd02cae6d36c770298815e57dbc71e@institutional-radar
+DTSTAMP:20261227T211144Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:ISTAT — [Da verificare] Commercio al dettaglio | Novembre 2026
+DESCRIPTION:Data confermata da una sola revisione\; verifica indipendente a
+ ssente o incompleta. Vendite al dettaglio italiane in valore e volume: seg
+ nale tempestivo sui consumi delle famiglie.\nhttps://www.istat.it/comunica
+ to-stampa/commercio-al-dettaglio-ottobre-2026/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

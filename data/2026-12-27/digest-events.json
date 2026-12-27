@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "run_date": "2026-12-27",
+  "events": [
+    {
+      "institution": "ISTAT",
+      "title": "La struttura del costo del lavoro in Italia | Anno 2024",
+      "date": "2026-12-28",
+      "uid": "7a49148efc55362230df5b82ee5c541c"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Fiducia dei consumatori e delle imprese | Dicembre 2026",
+      "date": "2026-12-30",
+      "uid": "51febb659732167400f6e7eb4f232d5b"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Prezzi al consumo P | 12-2026",
+      "date": "2027-01-05",
+      "uid": "0a95e8000b63c6f0e597e238dbd12f2f"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Flash estimate inflation euro area",
+      "date": "2027-01-06",
+      "uid": "65697740719b317fc30a86969aaffc28"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Unemployment",
+      "date": "2027-01-07",
+      "uid": "13a86aace76965dac64309ce53802acc"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Conto trimestrale AP, reddito e risparmio delle famiglie e profitti delle società | III trimestre 2026",
+      "date": "2027-01-07",
+      "uid": "814c6294baf4383b0cece2a6a3b86912"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Occupati e disoccupati P | 11-2026",
+      "date": "2027-01-07",
+      "uid": "1f46b09c8e450a0229bf6b4d39e5e2a0"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "First release sector accounts (households and businesses)",
+      "date": "2027-01-12",
+      "uid": "bb8b3507fb604c8d0de85c4dc9f91b3c"
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Commercio al dettaglio | Novembre 2026",
+      "date": "2027-01-13",
+      "uid": "3dcd02cae6d36c770298815e57dbc71e"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Temporary and permanent employment",
+      "date": "2027-01-15",
+      "uid": "d4c13f90707d4b8ec8ed73c6825157ed"
+    },
+    {
+      "institution": "ADAPT",
+      "title": "Negotiating the Future of an Ageing Workforce",
+      "date": "2027-01-18",
+      "uid": "5709fe672ace30aa22f1a722581adb88"
+    },
+    {
+      "institution": "Eurostat",
+      "title": "GDP main aggregates and employment - update",
+      "date": "2027-01-19",
+      "uid": "5b4b689c314ebdf68a8907832ab3d78a"
+    },
+    {
+      "institution": "INAPP",
+      "title": "Piattaforme digitali e Innovazione sociale",
+      "date": "2027-01-19",
+      "uid": "108c89ab845bb02aeb72014cd7f69075"
+    },
+    {
+      "institution": "OECD",
+      "title": "Shaping future support to jobseekers, workers and employers: From evidence to action",
+      "date": "2027-01-20",
+      "uid": "d3e9b4a51084a73421c2421610c87180"
+    },
+    {
+      "institution": "Banca d’Italia",
+      "title": "Bollettino Economico Banca d'Italia - Roma, ore 15:00",
+      "date": "2027-01-22",
+      "uid": "fba99846bf7f346c1cf8877c6ce0c84a"
+    }
+  ]
+}
