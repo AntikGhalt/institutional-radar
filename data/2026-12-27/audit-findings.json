@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "run_date": "2026-12-27",
+  "collection_blob_sha": "6ff86094ce504dd3637739a0e1bf406401e42bb5",
+  "status": "partial",
+  "summary": "Riscontro indipendente di quattro date ISTAT nei comunicati precedenti, coincidenti con la PR Claude #6. Consultato calendario INPS 2026.",
+  "limitations": "Non ottenuto riscontro indipendente della struttura del costo del lavoro del 28 dicembre; non implica cancellazione. Calendario INPS 2027 non reperito. Altre 14 istituzioni e variazioni storiche non verificate; nessuna modifica di data documentata in questa ricerca.",
+  "coverage": [
+    {
+      "institution": "ISTAT",
+      "status": "partial",
+      "note": "Consultati calendario annuale 2026 e quattro comunicati ufficiali con prossima diffusione esplicita; non verificato l'intero orizzonte."
+    },
+    {
+      "institution": "INPS",
+      "status": "partial",
+      "note": "Calendario osservatori aggiornato al 17 novembre 2026: ultima uscita indicata 23 dicembre; nessuna data 2027 nella pagina consultata."
+    }
+  ],
+  "events": [
+    {
+      "institution": "ISTAT",
+      "title": "Fiducia dei consumatori e delle imprese | Dicembre 2026",
+      "date": "2026-12-30",
+      "url": "https://www.istat.it/comunicato-stampa/fiducia-dei-consumatori-e-delle-imprese-novembre-2026/",
+      "relevance": "high",
+      "certainty": "confirmed",
+      "why": "Clima di famiglie e imprese",
+      "evidence": "Comunicato del 30 novembre: prossima diffusione 30 dicembre 2026; concorda con calendario annuale."
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Prezzi al consumo P | 12-2026",
+      "date": "2027-01-05",
+      "url": "https://www.istat.it/comunicato-stampa/prezzi-al-consumo-novembre-2026/",
+      "relevance": "high",
+      "certainty": "confirmed",
+      "why": "Inflazione e potere d'acquisto",
+      "evidence": "Comunicato definitivo del 16 dicembre: prossima diffusione 5 gennaio 2027."
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Occupati e disoccupati P | 11-2026",
+      "date": "2027-01-07",
+      "url": "https://www.istat.it/comunicato-stampa/occupati-e-disoccupati-dati-provvisori-ottobre-2026/",
+      "relevance": "high",
+      "certainty": "confirmed",
+      "why": "Dinamica mensile del mercato del lavoro",
+      "evidence": "Comunicato del 2 dicembre: prossima diffusione 7 gennaio 2027."
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Conto trimestrale AP, reddito e risparmio delle famiglie e profitti delle società | III trimestre 2026",
+      "date": "2027-01-07",
+      "url": "https://www.istat.it/comunicato-stampa/conto-trimestrale-ap-reddito-famiglie-profitti-societa-ii-trimestre-2026/",
+      "relevance": "high",
+      "certainty": "confirmed",
+      "why": "Reddito disponibile, risparmio e profitti",
+      "evidence": "Comunicato del 5 ottobre: prossima diffusione 7 gennaio 2027."
+    }
+  ],
+  "changes": []
+}
