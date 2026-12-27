@@ -1,0 +1,301 @@
+{
+  "schema": 1,
+  "mode": "live",
+  "run_date": "2026-12-27",
+  "collection_sha256": "f38fe80b5fd1e1065e0dd0344ab5a8534e37133a2b64a7663c289e6829122564",
+  "coverage": [
+    {
+      "institution": "ISTAT",
+      "status": "checked",
+      "note": "Feed iCal ufficiali riletti il 27/12/2026: 14 voci identiche alla raccolta, ma il feed si ferma all'8/1. Calendario 2027 non trovato. Date successive ricavate dalla «Prossima diffusione» nelle pagine dei comunicati: dettaglio 13/1, produzione industriale ed estero 15/1, costruzioni 20/1. Per la produzione industriale la pagina inglese indica 15/12/2027, in contrasto con quella italiana. Fuori orizzonte: fatturato 27/1, retribuzioni contrattuali 28/1. Possibili altre uscite del 9-26/1 non individuate."
+    },
+    {
+      "institution": "Eurostat",
+      "status": "checked",
+      "note": "Feed iCal ufficiale riletto il 27/12/2026: 68 voci identiche alla raccolta; nessuna uscita prima del 4/1. Escluse dall'email serie settoriali, prezzi alla produzione, turismo e HICP definitivo del 19/1."
+    },
+    {
+      "institution": "INPS",
+      "status": "partial",
+      "note": "Calendario Osservatori consultato: ultima data 23/12/2026, gennaio 2027 non ancora pubblicato. Notizie consultate senza date utili nell'orizzonte."
+    },
+    {
+      "institution": "MLPS",
+      "status": "unavailable",
+      "note": "Sito e calendari SISCO 2026 e 2027 in HTTP 403, senza aggiramenti. Le ricerche indicizzate non hanno restituito un calendario 2027 né date nell'orizzonte."
+    },
+    {
+      "institution": "INAPP",
+      "status": "partial",
+      "note": "Verifica diretta in HTTP 403. Dall'elenco ufficiale acquisito dalla raccolta: un solo evento nell'orizzonte, il 19/1. Le ricerche indicizzate non hanno aggiunto altri eventi di gennaio."
+    },
+    {
+      "institution": "Unioncamere",
+      "status": "partial",
+      "note": "Portale Excelsior non raggiungibile alla verifica diretta (errore di connessione e HTTP 503); usati i link della raccolta e la ricerca. Bollettino di dicembre già uscito; nessuna data annunciata per quello di gennaio 2027."
+    },
+    {
+      "institution": "INAIL",
+      "status": "checked",
+      "note": "Calendario open data consultato: solo periodicità indicative («Luglio / Dicembre»), nessuna data puntuale nell'orizzonte."
+    },
+    {
+      "institution": "ILO",
+      "status": "partial",
+      "note": "Calendario ILOSTAT in HTTP 403; pagine ILO su ricerca consultate. Una pagina ONU (sdgs.un.org) indica il nuovo World of Work Report a gennaio 2027 senza giorno: non inserito. Primo evento datato trovato: 28/1, fuori orizzonte."
+    },
+    {
+      "institution": "Banca d’Italia",
+      "status": "checked",
+      "note": "Agenda ufficiale di dicembre e gennaio riletta il 27/12/2026: 25 voci identiche alla raccolta. Selezionato il Bollettino Economico; escluse statistiche monetarie, creditizie, finanziarie e di bilancia dei pagamenti."
+    },
+    {
+      "institution": "MEF",
+      "status": "partial",
+      "note": "Home e statistiche fiscali del Dipartimento Finanze consultate: nessuna nuova pubblicazione con data nell'orizzonte. Non verificato l'intero sito MEF."
+    },
+    {
+      "institution": "OECD",
+      "status": "partial",
+      "note": "Sito in HTTP 403, incluso il calendario delle statistiche. Due eventi (20/1 e 25/1) ricavati da estratti indicizzati di pagine ufficiali e quindi provvisori. Prossimi tassi di disoccupazione l'11/2/2027, fuori orizzonte."
+    },
+    {
+      "institution": "World Bank",
+      "status": "partial",
+      "note": "Elenco eventi dinamico, senza voci estraibili. Pagina Global Economic Prospects consultata: nessuna data annunciata per gennaio 2027."
+    },
+    {
+      "institution": "CNEL",
+      "status": "partial",
+      "note": "Home e attività consultate: nessun evento datato nell'orizzonte. Il testo delle pagine Notizie ed Eventi non conteneva voci datate estraibili. Nessuna data trovata per il Rapporto nazionale sulle retribuzioni."
+    },
+    {
+      "institution": "ADAPT",
+      "status": "partial",
+      "note": "Home, pagina eventi e ricerca sui siti ADAPT: individuata la conferenza finale PROMISE del 18/1. Nessun calendario completo degli eventi disponibile."
+    },
+    {
+      "institution": "Fondazione Studi CdL",
+      "status": "partial",
+      "note": "Home e pagina del 39° Forum Lavoro/Fiscale (21/1) consultate; la sezione Fondazione Studi all'indirizzo provato risponde HTTP 404."
+    },
+    {
+      "institution": "DG EMPL",
+      "status": "partial",
+      "note": "Notizie consultate (fino al 23/12/2026) e ricerca indicizzata: nessuna data nell'orizzonte. La pagina eventi all'indirizzo provato risponde HTTP 404."
+    }
+  ],
+  "events": [
+    {
+      "institution": "ISTAT",
+      "title": "La struttura del costo del lavoro in Italia | Anno 2024",
+      "date": "2026-12-28",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "relevance": "high",
+      "certainty": "confirmed",
+      "why": "Rilevazione quadriennale su livello e composizione del costo del lavoro nelle imprese e negli enti pubblici con almeno 10 dipendenti.",
+      "evidence": "Feed iCal ufficiale ISTAT riletto il 27/12/2026: 28/12/2026, STATUS=CONFIRMED."
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Fiducia dei consumatori e delle imprese | Dicembre 2026",
+      "date": "2026-12-30",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "relevance": "high",
+      "certainty": "confirmed",
+      "why": "Indicatore anticipatore del clima di famiglie e imprese, con attese sull'occupazione.",
+      "evidence": "Feed iCal ufficiale ISTAT riletto il 27/12/2026: 30/12/2026, STATUS=CONFIRMED."
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Prezzi al consumo P | 12-2026",
+      "date": "2027-01-05",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "relevance": "high",
+      "certainty": "confirmed",
+      "why": "Stima provvisoria dell'inflazione italiana di dicembre: riferimento per salari reali e potere d'acquisto.",
+      "evidence": "Feed iCal ufficiale ISTAT riletto il 27/12/2026: 05/01/2027, STATUS=CONFIRMED. Data coincidente con la «Prossima diffusione» nel comunicato di novembre."
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Flash estimate inflation euro area",
+      "date": "2027-01-06",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "relevance": "high",
+      "certainty": "confirmed",
+      "why": "Stima flash dell'inflazione dell'area euro di dicembre, confrontabile con il dato italiano.",
+      "evidence": "Feed iCal ufficiale Eurostat riletto il 27/12/2026: 06/01/2027."
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Occupati e disoccupati P | 11-2026",
+      "date": "2027-01-07",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "relevance": "high",
+      "certainty": "confirmed",
+      "why": "Occupazione, disoccupazione e inattività mensili in Italia: uscita centrale del periodo.",
+      "evidence": "Feed iCal ufficiale ISTAT riletto il 27/12/2026: 07/01/2027, STATUS=CONFIRMED. Data coincidente con la «Prossima diffusione» nel comunicato di ottobre."
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Conto trimestrale AP, reddito e risparmio delle famiglie e profitti delle società | III trimestre 2026",
+      "date": "2027-01-07",
+      "url": "https://www.istat.it/attivita-e-servizi-per-tipo-di-utenti/giornalisti/appuntamenti/calendario-delle-diffusioni-e-degli-eventi/",
+      "relevance": "high",
+      "certainty": "confirmed",
+      "why": "Reddito disponibile, potere d'acquisto e propensione al risparmio delle famiglie italiane, con quota di profitto delle società.",
+      "evidence": "Feed iCal ufficiale ISTAT riletto il 27/12/2026: 07/01/2027, STATUS=CONFIRMED."
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Unemployment",
+      "date": "2027-01-07",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "relevance": "high",
+      "certainty": "confirmed",
+      "why": "Disoccupazione mensile nell'UE e nell'area euro, con confronto per paese.",
+      "evidence": "Feed iCal ufficiale Eurostat riletto il 27/12/2026: 07/01/2027."
+    },
+    {
+      "institution": "Eurostat",
+      "title": "First release sector accounts (households and businesses)",
+      "date": "2027-01-12",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "relevance": "medium",
+      "certainty": "confirmed",
+      "why": "Risparmio e investimenti delle famiglie e profitti delle imprese nell'area euro: confronto con i conti italiani.",
+      "evidence": "Feed iCal ufficiale Eurostat riletto il 27/12/2026: 12/01/2027."
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Commercio al dettaglio | Novembre 2026",
+      "date": "2027-01-13",
+      "url": "https://www.istat.it/comunicato-stampa/commercio-al-dettaglio-ottobre-2026/",
+      "relevance": "medium",
+      "certainty": "confirmed",
+      "why": "Vendite al dettaglio italiane in valore e volume: segnale tempestivo sui consumi delle famiglie.",
+      "evidence": "Pagina ufficiale del comunicato di ottobre 2026: «Prossima diffusione: 13 Gennaio 2027». Voce non ancora presente nel feed iCal. Titolo ricavato dalla serie mensile."
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Produzione industriale | Novembre 2026",
+      "date": "2027-01-15",
+      "url": "https://www.istat.it/comunicato-stampa/produzione-industriale-ottobre-2026/",
+      "relevance": "calendar_only",
+      "certainty": "tentative",
+      "why": "Congiuntura industriale italiana, contesto di riferimento.",
+      "evidence": "Pagina ufficiale del comunicato di ottobre 2026: «Prossima diffusione: 15 Gennaio 2027». Voce non ancora presente nel feed iCal. La versione inglese indica «15 December 2027», apparente refuso. Titolo ricavato dalla serie mensile."
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Commercio con l'estero e prezzi all'import | Novembre 2026",
+      "date": "2027-01-15",
+      "url": "https://www.istat.it/comunicato-stampa/commercio-con-lestero-e-prezzi-allimport-ottobre-2026/",
+      "relevance": "calendar_only",
+      "certainty": "confirmed",
+      "why": "Scambi con l'estero, contesto di riferimento.",
+      "evidence": "Pagina ufficiale del comunicato di ottobre 2026: «Prossima diffusione: 15 Gennaio 2027». Voce non ancora presente nel feed iCal. Titolo ricavato dalla serie mensile."
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Indice dei prezzi al consumo per le rivalutazioni monetarie | Dicembre 2026",
+      "date": "2027-01-15",
+      "url": "https://www.istat.it/notizia/indice-dei-prezzi-per-le-rivalutazioni-monetarie/",
+      "relevance": "calendar_only",
+      "certainty": "confirmed",
+      "why": "Indice FOI usato per rivalutazioni e adeguamenti monetari; riferimento operativo.",
+      "evidence": "Pagina ufficiale ISTAT dell'indice FOI: «Prossima diffusione: 15 Gennaio 2027». Mese di riferimento ricavato dalla serie mensile."
+    },
+    {
+      "institution": "Eurostat",
+      "title": "Temporary and permanent employment",
+      "date": "2027-01-15",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "relevance": "medium",
+      "certainty": "confirmed",
+      "why": "Composizione dell'occupazione per tipo di contratto: confronto europeo.",
+      "evidence": "Feed iCal ufficiale Eurostat riletto il 27/12/2026: 15/01/2027."
+    },
+    {
+      "institution": "ADAPT",
+      "title": "Negotiating the Future of an Ageing Workforce",
+      "date": "2027-01-18",
+      "url": "https://www.bollettinoadapt.it/invecchiamento-forza-lavoro-relazioni-industriali-progetto-promise/",
+      "relevance": "medium",
+      "certainty": "confirmed",
+      "why": "Conferenza finale del progetto PROMISE (FIM-CISL, Fondazione ADAPT) su invecchiamento della forza lavoro e contrattazione, a Bergamo.",
+      "evidence": "Bollettino ADAPT del 2 novembre 2026, n. 39: la conferenza finale «si terrà il 18 gennaio 2027, a Bergamo»."
+    },
+    {
+      "institution": "INAPP",
+      "title": "Piattaforme digitali e Innovazione sociale",
+      "date": "2027-01-19",
+      "url": "https://www.inapp.gov.it/eventi/piattaforme-digitali-e-innovazione-sociale",
+      "relevance": "medium",
+      "certainty": "confirmed",
+      "why": "Incontro INAPP in presenza a Roma sulle piattaforme digitali, tema collegato alle trasformazioni del lavoro.",
+      "evidence": "Elenco eventi ufficiale INAPP acquisito dalla raccolta del 27/12/2026: «19 Gen 2027 … Auditorium Inapp - Roma 10:00 - 15:00». Pagina di dettaglio non verificata (HTTP 403)."
+    },
+    {
+      "institution": "Eurostat",
+      "title": "GDP main aggregates and employment - update",
+      "date": "2027-01-19",
+      "url": "https://ec.europa.eu/eurostat/news/release-calendar",
+      "relevance": "medium",
+      "certainty": "confirmed",
+      "why": "Aggiornamento di PIL e occupazione nell'area euro, con dettaglio per paese.",
+      "evidence": "Feed iCal ufficiale Eurostat riletto il 27/12/2026: 19/01/2027."
+    },
+    {
+      "institution": "ISTAT",
+      "title": "Produzione nelle costruzioni | Novembre 2026",
+      "date": "2027-01-20",
+      "url": "https://www.istat.it/comunicato-stampa/produzione-nelle-costruzioni-ottobre-2026/",
+      "relevance": "calendar_only",
+      "certainty": "confirmed",
+      "why": "Serie settoriale, di riferimento.",
+      "evidence": "Pagina ufficiale del comunicato di ottobre 2026: «Prossima diffusione: 20 Gennaio 2027». Voce non ancora presente nel feed iCal. Titolo ricavato dalla serie mensile."
+    },
+    {
+      "institution": "OECD",
+      "title": "Shaping future support to jobseekers, workers and employers: From evidence to action",
+      "date": "2027-01-20",
+      "url": "https://www.oecd.org/en/topics/employment-services.html",
+      "relevance": "medium",
+      "certainty": "tentative",
+      "why": "Workshop OCSE su evidenze e politiche attive del lavoro.",
+      "evidence": "Data indicata solo negli estratti indicizzati di due pagine ufficiali OCSE (servizi per l'impiego e direzione ELS): «20 January 2027». Pagine in HTTP 403."
+    },
+    {
+      "institution": "Fondazione Studi CdL",
+      "title": "39° Forum Lavoro/Fiscale",
+      "date": "2027-01-21",
+      "url": "https://www.consulentidellavoro.it/home/storico-articoli/20093-39-forum-lavoro-fiscale-il-21-gennaio-2027",
+      "relevance": "calendar_only",
+      "certainty": "confirmed",
+      "why": "Analisi della Manovra 2027 su lavoro, previdenza e fisco: taglio professionale e operativo.",
+      "evidence": "Pagina ufficiale: «Giovedì 21 gennaio 2027, dalle ore 14:30 alle 18:30», Web Tv e webinar."
+    },
+    {
+      "institution": "Banca d’Italia",
+      "title": "Bollettino Economico Banca d'Italia - Roma, ore 15:00",
+      "date": "2027-01-22",
+      "url": "https://www.bancaditalia.it/media/agenda/index.html?anno_pubblicazione=2027&mese_pubblicazione=1",
+      "relevance": "high",
+      "certainty": "confirmed",
+      "why": "Analisi trimestrale dell'economia italiana, con sezioni su mercato del lavoro, salari, famiglie e previsioni.",
+      "evidence": "Agenda ufficiale Banca d'Italia, filtro gennaio 2027, riletta il 27/12/2026: 22 gennaio."
+    },
+    {
+      "institution": "OECD",
+      "title": "Improving employment support for young people with mild-to-moderate mental health issues",
+      "date": "2027-01-25",
+      "url": "https://www.oecd.org/en/topics/youth-employment-and-social-policies.html",
+      "relevance": "calendar_only",
+      "certainty": "tentative",
+      "why": "Webinar OCSE su inserimento lavorativo dei giovani e salute mentale: tema specialistico.",
+      "evidence": "Data indicata solo nell'estratto indicizzato della pagina ufficiale OCSE sull'occupazione giovanile: «25 January 2027». Accesso diretto al sito in HTTP 403."
+    }
+  ],
+  "changes": []
+}
